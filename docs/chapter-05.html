@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>MCP Servers and Plugins · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="05">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav active" href="chapter-05.html" aria-current="page"><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 05</span></div><h1>MCP Servers and Plugins</h1><p>Retrieve documentation, compare it locally, and use a packaged guidance skill.</p><div class="lesson-meta"><span>45 min estimate</span><span>Connect</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/05-mcp-plugins/README.md">View source</a><a href="instructor.html#05">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Show tool and source evidence without sending repository content to an external service.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if the agent could look up the documentation it needs instead of relying only on what it already knows?</strong></p>
+</blockquote>
+<p>Chapter 04 introduced skills and custom agents: reusable instructions and defined roles. This chapter extends what the GitHub Copilot app can access through <strong>Model Context Protocol (MCP) servers</strong> and <strong>plugins</strong>.</p>
+<p>You'll use Context7 to retrieve up-to-date documentation, then install a plugin that supplies a web-guidance skill.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Explain what an MCP server is and how it differs from a plugin</li>
+<li>Connect an MCP server and confirm that its tools return useful information</li>
+<li>Install a plugin and invoke one of its skills</li>
+<li>Compare retrieved guidance with local code without sending that code to an external service</li>
+<li>Review permissions and distinguish completed tool activity from an agent's unsupported claims</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~45 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>Complete <a href="chapter-04.html">Chapter 04</a> so you're familiar with skills, custom agents, and the <strong>Customize</strong> view. Use your course fork and the Node.js setup from Chapter 00. You don't need to merge Chapter 04's changes into this chapter.</p>
+<p>The Context7 exercise needs internet access and permission to add an MCP server. The plugin exercise needs permission to install a plugin and use its documentation tool, which runs through Node.js. No cloud-provider subscription or deployment is required.</p>
+<p>If your organization blocks an integration, read its example and expected output, note that you couldn't run it, and continue with the other exercise. Neither exercise depends on the other.</p>
+<h2 id="from-the-studio-connecting-the-gear">From the Studio: Connecting the Gear<a class="heading-link" href="#from-the-studio-connecting-the-gear" aria-label="Link to From the Studio: Connecting the Gear">#</a></h2>
+<p>A song chart tells musicians what to play, but it doesn't connect a microphone or add an effect to the mixing desk. You choose and connect equipment when the session needs another capability.</p>
+<p>An MCP server is like a connection to that equipment: it exposes tools the agent can use. A plugin is like a packaged set of additions you can install. Check what's included and what access it needs before enabling it.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/extending-copilot-app.webp" alt="Skills and agents customize the Copilot app's work; MCP servers and plugins extend its capabilities">
+<h2 id="core-concepts">Core Concepts<a class="heading-link" href="#core-concepts" aria-label="Link to Core Concepts">#</a></h2>
+<h3 id="mcp-server-versus-plugin">MCP Server Versus Plugin<a class="heading-link" href="#mcp-server-versus-plugin" aria-label="Link to MCP Server Versus Plugin">#</a></h3>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What it adds</th>
+<th>Example in this chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCP server</td>
+<td>Tools that connect the Copilot app to a service or data source</td>
+<td>Retrieve React's input-label guidance with Context7</td>
+</tr>
+<tr>
+<td>Plugin</td>
+<td>An installable package of skills, agents, or other capabilities</td>
+<td>Use Modern Web Guidance to plan a small CSS improvement</td>
+</tr>
+</tbody>
+</table></div>
+<p>A plugin can include an MCP server, but the two aren't interchangeable. You can connect a server directly, and a plugin can supply a skill without adding a server.</p>
+<p>Find both in the <strong>Customize</strong> view in the sidebar. Start with the tools you already have; add an integration only when it supplies something the task needs. Every extra tool is more noise for the agent and more access to review.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/least-tool-principle.webp" alt="A toolbox where only Repo, Docs, and Skill are highlighted: give the agent only what it needs for less noise">
+<h2 id="create-a-practice-session">Create a Practice Session<a class="heading-link" href="#create-a-practice-session" aria-label="Link to Create a Practice Session">#</a></h2>
+<ol>
+<li>
+<p>Select <strong>Create from</strong> next to your course project.</p>
+</li>
+<li>
+<p>Select <strong>Branches</strong>, then <code>main</code>, to start a session in a new worktree.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Interactive</strong>. If an agent picker appears below the prompt box, confirm that it shows <strong>Default agent</strong>, not the read-only explainer agent from Chapter 04.</p>
+</li>
+<li>
+<p>Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Show this session's branch and worktree path. Confirm that samples/book-app-web/src/components/BookFilters.tsx, samples/book-app-web/src/components/BookCard.tsx, and samples/book-app-web/src/styles/app.css exist here. Do not edit files, run app checks, commit, or push.
+</code></pre>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The session identifies its worktree and finds the three files.</p>
+<p>Keep this session for both exercises and the assignment. You don't need to install the Book App's dependencies or run its development server for these read-only comparisons.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+A worktree separates file changes, not installed tools. MCP connections and plugins can affect other sessions. Before adding either, check whether it's already installed and enabled; don't create a duplicate.</p>
+</blockquote>
+<h2 id="mcp-servers-get-information-from-another-service">MCP Servers: Get Information from Another Service<a class="heading-link" href="#mcp-servers-get-information-from-another-service" aria-label="Link to MCP Servers: Get Information from Another Service">#</a></h2>
+<p>A browser extension can connect your browser to a service, such as a password vault. An MCP server gives the Copilot app a similar connection to tools and data. Here, Context7 provides access to React documentation.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/browser-extensions-analogy.webp" alt="Browser extensions connect a browser to services, just as MCP servers connect the Copilot app to GitHub, files, and Context7 documentation">
+<p>Model Context Protocol defines how an AI application connects to tools and data. An <strong>MCP server</strong> supplies those tools. The server can run on your machine or at a remote service.</p>
+<p>The graphic shows example connections, not required installations. The app already has tools to read and search local files. Configure MCP connections in <strong>Customize</strong> with the type filter set to <strong>MCP</strong>, not <strong>Extensions</strong>.</p>
+<p>Use MCP when the task needs information or actions that the current tools don't supply. You don't need to add another GitHub server for the issue and pull request work from Chapter 03.</p>
+<p><a href="https://github.com/upstash/context7">Context7</a> is a documentation service with an MCP server. In this example, it supplies React documentation. It doesn't become a dependency of the Book App.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/app-customize-mcp.webp" alt="Customize Installed tab with the MCP filter and a context7 search, showing one connected and enabled Context7 server">
+<p>The screenshot shows one Context7 connection after setup. Your <strong>MCP Servers</strong> list on the <strong>Installed</strong> tab can be empty before this exercise. Use one connection per service.</p>
+<h3 id="exercise-check-the-book-apps-input-labels-with-context7">Exercise: Check the Book App's Input Labels with Context7<a class="heading-link" href="#exercise-check-the-book-apps-input-labels-with-context7" aria-label="Link to Exercise: Check the Book App's Input Labels with Context7">#</a></h3>
+<p>In React, a label's <code>htmlFor</code> value can match an input's <code>id</code> to connect the label to that input.</p>
+<p>Start by getting the Context7 MCP server configured in the GitHub Copilot app. If it's already connected, skip the add-server steps.</p>
+<ol>
+<li>
+<p>Open <strong>Customize</strong>, then select the <strong>Browse</strong> tab. Set the type filter (<strong>All types</strong>) to <strong>MCP</strong>.</p>
+</li>
+<li>
+<p>Search for <code>context7</code>, then select <strong>Add server</strong> on the <strong>Context7</strong> row.</p>
+</li>
+<li>
+<p>Review the values in the <strong>Context7</strong> configuration dialog:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server name</td>
+<td><code>context7</code></td>
+</tr>
+<tr>
+<td>Server type</td>
+<td><code>HTTP</code></td>
+</tr>
+<tr>
+<td>URL</td>
+<td><code>https://mcp.context7.com/mcp</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The <code>HTTP</code> server type means the Copilot app connects to a hosted server instead of starting a local process.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/app-context7-configuration.webp" alt="Context7 MCP server dialog with server name context7, HTTP selected, and URL https://mcp.context7.com/mcp">
+</li>
+<li>
+<p>Select <strong>Add server</strong>.</p>
+</li>
+<li>
+<p>Select the <strong>Installed</strong> tab. Confirm that <strong>Context7</strong> appears under <strong>MCP Servers</strong>, with its connected icon and enabled toggle.</p>
+</li>
+<li>
+<p>Return to the chapter session you created earlier. Use <strong>Interactive</strong> mode with the default agent.</p>
+</li>
+<li>
+<p>Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use the Context7 MCP tools to find the official React documentation for input labels.
+
+Ask only this general question: How do nested labels compare with htmlFor and id when labeling an input?
+
+Summarize both patterns and include the source links. Do not send repository code or paths to Context7. If the MCP tools are unavailable, report that and stop.
+</code></pre>
+</li>
+<li>
+<p>Expand the tool activity. Confirm that a <strong>Context7</strong> tool returned documentation. Open a source link and compare it with the summary.</p>
+</li>
+<li>
+<p>Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Compare the retrieved guidance with @samples/book-app-web/src/components/BookFilters.tsx. Keep this comparison local. Explain whether Search, Genre, and Status have associated labels. Do not edit files or make more external requests.
+</code></pre>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The MCP activity contains documentation results. The local comparison identifies the inputs and selects nested inside <code>&lt;label&gt;</code> elements. Missing <code>htmlFor</code> isn't a defect when a control is inside its label. No source files should change.</p>
+<p><strong>How It Works:</strong> The server supplies documentation through a tool call. The agent then compares that result with local code. Keeping the external question general lets you use the documentation without sending repository content to the service.</p>
+<h2 id="plugins-use-a-packaged-capability">Plugins: Use a Packaged Capability<a class="heading-link" href="#plugins-use-a-packaged-capability" aria-label="Link to Plugins: Use a Packaged Capability">#</a></h2>
+<p>You can add skills and MCP servers separately, or install them as part of a <strong>plugin</strong>. A plugin can include skills, custom agents, MCP servers, or canvas extensions. A <strong>marketplace</strong> is a catalog of plugins. Installing a plugin is different from invoking one of the skills or agents inside it.</p>
+<p>Choose a maintained plugin that provides the capability you need. Read its contents, not only the marketplace description. Some plugins start processes, call services, or run hooks, which are commands triggered by agent events.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+<strong>Optional exploration:</strong> After you complete this chapter's exercise, browse the <a href="https://awesome-copilot.github.com/plugins/">Awesome Copilot plugin directory</a> to find other community plugins. Use <code>modern-web-guidance</code> for this exercise. Before you install another plugin, review its source, included capabilities, and required access.</p>
+</blockquote>
+<h3 id="exercise-plan-a-css-improvement-with-modern-web-guidance">Exercise: Plan a CSS Improvement with Modern Web Guidance<a class="heading-link" href="#exercise-plan-a-css-improvement-with-modern-web-guidance" aria-label="Link to Exercise: Plan a CSS Improvement with Modern Web Guidance">#</a></h3>
+<p>The <code>modern-web-guidance</code> plugin from <a href="https://github.com/GoogleChrome/modern-web-guidance">GoogleChrome/modern-web-guidance</a> supplies a skill that searches web-platform guides. You'll use it for one book-title layout question, not a redesign. This exercise doesn't require the Context7 exercise.</p>
+<p>The skill uses <code>npx</code> to download and run its documentation tool. Node.js and internet access are required. Review the <a href="https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/SKILL.md">skill instructions</a> and any command approval before use.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+Enterprise-managed settings can restrict which plugins and marketplaces are available in the GitHub Copilot app. If you cannot install <code>modern-web-guidance</code> or access the <code>awesome-copilot</code> marketplace, read the example and expected output, record the exercise as blocked, and continue. Do not change company-managed settings to complete the exercise.</p>
+</blockquote>
+<ol>
+<li>
+<p>In <strong>Customize</strong>, select the <strong>Browse</strong> tab (callout 1). Set the type filter to <strong>Plugins</strong> (callout 2).</p>
+</li>
+<li>
+<p>Search for <code>modern-web-guidance</code> (callout 3). If no result appears, select <strong>Add</strong> &gt; <strong>Manage marketplaces…</strong>. Confirm that <strong>awesome-copilot</strong> is in the <strong>Marketplaces</strong> list. If it's missing and your policy permits it, enter <code>github/awesome-copilot</code> in <strong>Source</strong> and select <strong>Add</strong>.</p>
+<img decoding="async" loading="lazy" src="media/05-mcp-plugins/assets/app-customize-plugins.webp" alt="Customize Browse tab with callouts for Browse, the Plugins type filter, the modern-web-guidance search, and Install">
+<p>The screenshot shows the plugin before installation. After installation, the plugin appears under <strong>Plugins</strong> on the <strong>Installed</strong> tab with its enabled toggle on.</p>
+</li>
+<li>
+<p>Select <strong>modern-web-guidance</strong> to open its details and review the description. The details don't show the source, so compare them with the <a href="https://github.com/GoogleChrome/modern-web-guidance">plugin repository</a> (<code>GoogleChrome/modern-web-guidance</code>). Then select <strong>Install</strong> (callout 4) if it isn't already installed.</p>
+</li>
+<li>
+<p>Select the <strong>Installed</strong> tab. Confirm that the plugin appears under <strong>Plugins</strong> with its enabled toggle on.</p>
+</li>
+<li>
+<p>Return to the project session in <strong>Interactive</strong> mode with the default agent. Submit <code>/skills reload</code>, then type <code>/</code> and select the installed <code>modern-web-guidance</code> skill. The displayed command can include a plugin prefix. Add this prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use the modern-web-guidance skill from the installed plugin. Look up guidance for wrapping a short heading across multiple lines. Use only general terms in external queries.
+
+Then inspect @samples/book-app-web/src/components/BookCard.tsx and @samples/book-app-web/src/styles/app.css locally. Propose at most one CSS-only improvement for long book titles on narrow screens.
+
+Name the guide used, explain browser support, and give a browser check. Keep the current design and dependencies. Do not add JavaScript, change files, or run app checks. If the current CSS needs no change, explain why. If the plugin skill is unavailable, stop.
+</code></pre>
+</li>
+<li>
+<p>Inspect the skill activity and its guide-search output. Confirm that the recommendation refers to the current book-title element and CSS. A recommendation such as <code>text-wrap: balance</code> must explain what happens in browsers that don't support it.</p>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The Copilot app loads the plugin's skill and retrieves a relevant guide. It returns a small CSS proposal or a reason to keep the existing layout. The Book App files remain unchanged.</p>
+<p><strong>How It Works:</strong> Unlike the repository skill you edited in Chapter 04, this skill arrived through an installed package. You still invoke it, inspect its tool activity, and check its recommendation against the code. Installation alone doesn't prove that the skill ran.</p>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>MCP and plugin problems</summary>
+<h3 id="i-cannot-find-mcp-or-plugins-in-settings">I cannot find MCP or plugins in Settings<a class="heading-link" href="#i-cannot-find-mcp-or-plugins-in-settings" aria-label="Link to I cannot find MCP or plugins in Settings">#</a></h3>
+<p>Use the <strong>Customize</strong> view in the sidebar. Labels and available commands can vary by app version.</p>
+<h3 id="an-mcp-server-is-enabled-but-its-tools-fail">An MCP server is enabled but its tools fail<a class="heading-link" href="#an-mcp-server-is-enabled-but-its-tools-fail" aria-label="Link to An MCP server is enabled but its tools fail">#</a></h3>
+<p>Check the connection status, URL, authentication, network access, and organization policy. An enabled toggle alone doesn't prove that a server is connected. Use one connection per service. If the service reports a rate limit, wait or use its approved authentication process. Don't put credentials in prompts or repository files.</p>
+<h3 id="a-plugin-is-installed-but-its-skill-is-missing">A plugin is installed but its skill is missing<a class="heading-link" href="#a-plugin-is-installed-but-its-skill-is-missing" aria-label="Link to A plugin is installed but its skill is missing">#</a></h3>
+<p>Check the plugin's enabled toggle and current contents. Run <code>/skills reload</code>, then search the <code>/</code> menu for the skill name, including any plugin prefix. If it still doesn't appear, wait for active work in all sessions to finish, quit and reopen the app, then return to this session. Closing a window isn't the same as quitting the app.</p>
+<p>If the plugin no longer supplies the skill, record the exercise as blocked rather than installing an unrelated plugin.</p>
+<h3 id="the-agent-cannot-use-the-integration">The agent cannot use the integration<a class="heading-link" href="#the-agent-cannot-use-the-integration" aria-label="Link to The agent cannot use the integration">#</a></h3>
+<p>If an agent picker appears below the prompt box, confirm that it shows <strong>Default agent</strong>, not the read-only explainer from Chapter 04. Then check <strong>Tool permissions</strong> in the mode menu below the prompt box, and check organization policy. Don't broaden an agent's tools or change policy just to finish the exercise.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>An MCP server supplies tools for retrieving information or performing actions through a connected service.</li>
+<li>A plugin packages capabilities such as skills, agents, MCP servers, or canvas extensions. Installing one doesn't automatically run its contents.</li>
+<li>Review what each tool can do and what data it sends. General documentation questions don't need repository code.</li>
+<li>Check tool activity, retrieved guidance, and any returned source links, not only the agent's statement that an integration worked.</li>
+<li>Add only the capabilities you need. A worktree doesn't isolate installed tools from other sessions.</li>
+</ol>
+<h2 id="assignment">Assignment<a class="heading-link" href="#assignment" aria-label="Link to Assignment">#</a></h2>
+<p><img decoding="async" loading="lazy" src="media/assets/assignment.webp" alt="Assignment"></p>
+<p>Summarize the evidence from these exercises. You don't need another code change or a pull request.</p>
+<ol>
+<li>
+<p>In the same session, ask the default agent:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Summarize this chapter's Context7 and Modern Web Guidance exercises in a short table. For each, name the capability used, the evidence that it ran, the source evidence, and what we learned about the Book App.
+
+For source evidence, include a returned source link when one is available. If the tool returned a guide without a source link, include the guide name and ID instead. Do not invent a link.
+
+Separate completed work from proposed browser checks. If an exercise couldn't run, state why and do not invent results or sources. Use only this session's existing evidence. Do not edit files, run commands, or make more external requests.
+</code></pre>
+</li>
+<li>
+<p>Compare the table with the tool activity, retrieved guidance, and sources. Correct any unsupported claims. Open the <strong>Changes</strong> tab in the review panel and confirm that it lists no changed files.</p>
+</li>
+<li>
+<p>Explain in your own words why the Context7 connection is an MCP server and Modern Web Guidance is a plugin supplying a skill.</p>
+</li>
+<li>
+<p>Disable only the MCP connection or plugin you added for this exercise if you don't want to keep using it. Leave pre-existing tools unchanged. Chapter 06 doesn't require either integration to remain enabled.</p>
+</li>
+</ol>
+<p><strong>Success Criteria:</strong> You can distinguish an MCP connection from a plugin, identify the tool and source evidence from each integration you used, and explain what stayed local. If an integration was blocked, your summary says so instead of claiming it ran. No Book App files changed.</p>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>You now know how to connect external tools and use packaged capabilities without confusing installation with successful execution.</p>
+<p>In Chapter 06, you'll use canvases to keep a session's plan, progress, and validation evidence visible. You'll start by exploring a community canvas installed through a plugin, building on the installation workflow from this chapter.</p>
+<p><strong><a href="chapter-04.html">← Back to Chapter 04</a></strong> | <strong><a href="chapter-06.html">Continue to Chapter 06 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app">Customizing the GitHub Copilot app</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers">Adding MCP servers for Copilot CLI (also used by the app)</a></li>
+<li><a href="https://github.com/upstash/context7">Context7 source and setup</a></li>
+<li><a href="https://react.dev/reference/react-dom/components/input#providing-a-label-for-an-input">React: Providing a label for an input</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/about-plugins">About GitHub Copilot plugins</a></li>
+<li><a href="https://github.com/GoogleChrome/modern-web-guidance">Modern Web Guidance source</a></li>
+<li><a href="https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/SKILL.md">Modern Web Guidance skill instructions</a></li>
+<li><a href="https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands">Slash commands for the GitHub Copilot app</a></li>
+<li><a href="https://awesome-copilot.github.com/plugins/">Awesome Copilot plugins</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Summarize completed and blocked work honestly. Disable only integrations added for the exercise if no longer wanted.</p><button type="button" class="button primary" data-complete-chapter="05" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-04.html"><small>Previous · 04</small>Skills and Custom Agents</a><a href="chapter-06.html"><small>Next · 06</small>Canvases <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#from-the-studio-connecting-the-gear">From the Studio: Connecting the Gear</a><a href="#core-concepts">Core Concepts</a><a href="#create-a-practice-session">Create a Practice Session</a><a href="#mcp-servers-get-information-from-another-service">MCP Servers: Get Information from Another Service</a><a href="#plugins-use-a-packaged-capability">Plugins: Use a Packaged Capability</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#assignment">Assignment</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

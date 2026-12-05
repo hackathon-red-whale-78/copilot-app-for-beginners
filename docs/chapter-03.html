@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Development and GitHub Workflows · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="03">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav active" href="chapter-03.html" aria-current="page"><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 03</span></div><h1>Development and GitHub Workflows</h1><p>Connect the local development loop to issues, pull requests, feedback, and CI.</p><div class="lesson-meta"><span>75 min estimate</span><span>Validate</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/03-development-workflows/README.md">View source</a><a href="instructor.html#03">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Use the diff, tests, build, browser, and GitHub checks as separate evidence.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if one supervised workflow carried a change from the first edit to a merge-ready pull request?</strong></p>
+</blockquote>
+<p>The previous chapters introduced the app, project sessions, worktrees, and context. This chapter puts them together as two connected loops:</p>
+<ul>
+<li>The <strong>inner loop</strong> happens on your machine: understand the task, change the code, inspect the diff, run tests, and preview the result.</li>
+<li>The <strong>outer loop</strong> happens on GitHub: start from an issue, open a pull request, respond to review feedback, and confirm checks pass.</li>
+</ul>
+<p>GitHub Copilot app connects both loops, but you remain responsible for reviewing the evidence and deciding what ships.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Use the review panel, tests, build output, and browser preview to validate a local change</li>
+<li>Run code snippets directly from Copilot's responses using the Run button or copy and paste them into the terminal</li>
+<li>Add a regression test and ask the rubber duck agent to critique your work</li>
+<li>Use the <strong>Issues</strong> and <strong>Pull requests</strong> views to move from an issue to a pull request</li>
+<li>Ask GitHub Copilot to address review comments and failing checks</li>
+<li>Explain where human judgment fits in both loops</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~75 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>Complete Chapters <a href="chapter-00.html">00</a>, <a href="chapter-01.html">01</a>, and <a href="chapter-02.html">02</a>.</p>
+<p>This chapter uses the practice branches, issues, and pull requests created by the <a href="chapter-00.html#seed-the-repository">Chapter 00 setup script</a>. If you skipped that step, run the script now. If you can't create pull requests, you can still read the outer-loop steps and follow the screenshots.</p>
+<h2 id="from-the-studio-from-take-to-final-mix">From the Studio: From Take to Final Mix<a class="heading-link" href="#from-the-studio-from-take-to-final-mix" aria-label="Link to From the Studio: From Take to Final Mix">#</a></h2>
+<p>A musician doesn't keep the first take just because it's finished. They record, listen, adjust, and record again. That's the <strong>inner loop</strong>: make a change, then inspect the evidence.</p>
+<img decoding="async" loading="lazy" src="media/03-development-workflows/assets/record-playback-retake-loop.webp" alt="Record, play back, and re-take analogy for the development loop">
+<p>A finished take still needs to move through production. The producer tracks the brief, feedback, quality checks, and final approval. That's the <strong>outer loop</strong>: use issues and pull requests to move validated work through GitHub.</p>
+<img decoding="async" loading="lazy" src="media/03-development-workflows/assets/producer-review-desk-github.webp" alt="Producer review desk analogy for GitHub issues and pull requests">
+<h2 id="core-concept-trust-the-evidence">Core Concept: Trust the Evidence<a class="heading-link" href="#core-concept-trust-the-evidence" aria-label="Link to Core Concept: Trust the Evidence">#</a></h2>
+<p>A confident response from Copilot isn't the same as validated software. Use these surfaces to decide whether a change is ready:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Where to find it</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diff</td>
+<td>Review panel <strong>Changes</strong> tab</td>
+<td>The change is focused and understandable</td>
+</tr>
+<tr>
+<td>Tests and build</td>
+<td>Review panel <strong>Terminal</strong> tab</td>
+<td>The relevant tests and build complete successfully</td>
+</tr>
+<tr>
+<td>Running app</td>
+<td>Review panel <strong>Browser</strong> tab</td>
+<td>The behavior works as expected (in the case of a web app)</td>
+</tr>
+<tr>
+<td>GitHub checks</td>
+<td>Pull request in the <strong>Pull requests</strong> view</td>
+<td>Continuous integration (CI) agrees with your local results</td>
+</tr>
+</tbody>
+</table></div>
+<img decoding="async" loading="lazy" src="media/03-development-workflows/assets/development-loop.webp" alt="Development loop. Inner loop on your machine: understand, change, inspect, test and build, and preview. Outer loop on GitHub: issue, pull request, feedback, checks, and merge. Human judgment applies to both loops.">
+<p>Human judgment applies to both loops. In the inner loop, you decide whether the diff, tests, build, and preview show that the change is ready. In the outer loop, you review the pull request, its comments, and its checks, and you decide when it is ready to merge.</p>
+<h2 id="confirm-the-sample-app-is-ready">Confirm the Sample App Is Ready<a class="heading-link" href="#confirm-the-sample-app-is-ready" aria-label="Link to Confirm the Sample App Is Ready">#</a></h2>
+<p>The repository includes <code>.github/copilot-instructions.md</code>, which gives Copilot project-specific guidance. It describes the sample app, its beginner-friendly conventions, and its validation commands.</p>
+<details>
+<summary>Optional: How Copilot gets context</summary>
+<p>Copilot doesn't work from your prompt alone. It also uses settings, instructions, and repository files. More context isn't always better, so keep each layer focused.</p>
+<img decoding="async" loading="lazy" src="media/03-development-workflows/assets/context-layers.webp" alt="Four context layers: prompt, settings, instructions, and repo files. Keep each layer focused.">
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Context layer</th>
+<th>What it includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prompt</td>
+<td>What you ask in the current turn, including files, folders, issues, or pull requests attached with <code>@</code> and <code>#</code></td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>App instructions that apply to every session, and instructions for one project</td>
+</tr>
+<tr>
+<td>Instructions</td>
+<td>Shared repository guidance such as <code>.github/copilot-instructions.md</code> or <code>AGENTS.md</code></td>
+</tr>
+<tr>
+<td>Repo files</td>
+<td>The code, tests, documentation, and other files Copilot can access</td>
+</tr>
+</tbody>
+</table></div>
+<p>Attach only the context that helps with the current task. Focused context makes it easier for Copilot to understand your goal and follow the repository's conventions.</p>
+</details>
+<ol>
+<li>
+<p>Point to the <code>copilot-app-for-beginners</code> project in the sidebar and select <strong>+</strong>. Confirm that the workspace selector below the prompt box shows <strong>New worktree</strong>. If it doesn't, open the selector and choose <strong>New worktree</strong>.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Interactive</strong>, then submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Summarize the @samples/book-app-web test framework and build tool that are used to validate changes. Include the commands to run tests and build the app.
+</code></pre>
+</li>
+<li>
+<p>Select <strong>View</strong> &gt; <strong>Toggle Panel</strong>. See the <a href="chapter-00.html#check-your-tools-in-terminal">View menu image in Chapter 00</a>.</p>
+</li>
+<li>
+<p>Select <strong>Terminal</strong>. If it isn't open, select <strong>+</strong>, then <strong>Terminal</strong>.</p>
+</li>
+<li>
+<p>Run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm test -- --run
+</code></pre>
+<p>The <strong>Terminal</strong> should show four passing tests:</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-workspace-panel.webp" alt="Review panel with the Terminal tab open, showing four passing tests"></p>
+</li>
+<li>
+<p>Run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">npm run build
+</code></pre>
+</li>
+</ol>
+<p>The tests and build should pass before you introduce any changes. This gives you a known-good baseline.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+Each practice branch opens in a separate worktree. Run <code>npm install</code> the first time you use a new worktree because dependencies aren't shared automatically.</p>
+</blockquote>
+<h3 id="running-code-snippets-in-the-terminal">Running Code Snippets in the Terminal<a class="heading-link" href="#running-code-snippets-in-the-terminal" aria-label="Link to Running Code Snippets in the Terminal">#</a></h3>
+<p>When Copilot provides code snippets in a conversation, you have two ways to run them:</p>
+<ol>
+<li><strong>Copy and paste into the terminal</strong> - Copy the code from Copilot's response and paste it into the Terminal tab in the review panel, just as you do above.</li>
+<li><strong>Run directly from the response</strong> - Copilot's response may include a <strong>Run</strong> button next to Bash or PowerShell code snippets. Click it to execute the snippet directly in the session's terminal without copying and pasting. The terminal reuses the existing shell when available, so environment state and working directories carry over between runs.</li>
+</ol>
+<p>This direct execution is useful when you want to quickly validate a command without manually typing it, especially for longer or more complex snippets.</p>
+<h2 id="inner-loop-develop-and-validate-on-your-machine">Inner Loop: Develop and Validate on Your Machine<a class="heading-link" href="#inner-loop-develop-and-validate-on-your-machine" aria-label="Link to Inner Loop: Develop and Validate on Your Machine">#</a></h2>
+<p>The inner loop is:</p>
+<ol>
+<li>Understand the task.</li>
+<li>Make a focused change.</li>
+<li>Inspect the diff.</li>
+<li>Run tests and the build.</li>
+<li>Preview the behavior.</li>
+<li>Repeat if the evidence reveals a problem.</li>
+</ol>
+<h3 id="1-review-and-fix-a-bug">1. Review and Fix a Bug<a class="heading-link" href="#1-review-and-fix-a-bug" aria-label="Link to 1. Review and Fix a Bug">#</a></h3>
+<p>The <code>practice-unread-count-bug</code> branch contains a regression where reading statistics ignore active filters.</p>
+<p>In Chapter 02, you attached an issue to practice giving Copilot focused context. Here you'll use that same skill as the starting point for a complete inner loop: plan the fix, change the code, inspect the diff, run the tests, and preview the result.</p>
+<ol>
+<li>
+<p>Select <strong>Create from</strong> next to the course project.</p>
+</li>
+<li>
+<p>Choose <strong>Branches</strong>, then select <code>practice-unread-count-bug</code>. The app starts a session in a new worktree.</p>
+</li>
+<li>
+<p>In the prompt box, type <code>#2</code>, then select <strong>Keep unread stats correct when filters are active</strong> to attach the seeded issue. If your issue has a different number, type <code>#</code> and select it by title.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Plan</strong>, add the following instruction after the attached issue, then submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use the attached issue as the source of truth. Review @samples/book-app-web/src, identify the root cause, and create a short fix and validation plan.
+</code></pre>
+</li>
+<li>
+<p>Review the plan. It should connect the displayed statistics to the books currently shown after filters are applied.</p>
+</li>
+<li>
+<p>Select <strong>Exit plan mode and I will prompt myself</strong>. If the <strong>Review plan</strong> box stays open, select <strong>Continue</strong>. Confirm that the mode is <strong>Interactive</strong>. Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Implement the plan. Keep the fix small, explain the root cause, and run the relevant tests.
+</code></pre>
+</li>
+<li>
+<p>Open the <strong>Changes</strong> tab and inspect the diff. Confirm that the change is focused on the filtered-book data flow. If it isn't, ask Copilot to revise it before continuing.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+If the agent changed a file you didn't intend, you can discard that file's changes directly from the diff view. Look for the discard action in the <strong>Changes</strong> tab. A confirmation dialog appears before the file is restored, so you can review the decision first.</p>
+</blockquote>
+</li>
+</ol>
+<h4 id="validate-the-fix">Validate the Fix<a class="heading-link" href="#validate-the-fix" aria-label="Link to Validate the Fix">#</a></h4>
+<ol>
+<li>
+<p>Review the output in the session's <strong>Terminal</strong> tab. If Copilot already ran these commands after the fix, you don't need to run them again. Otherwise, run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm test -- --run
+npm run build
+</code></pre>
+</li>
+<li>
+<p>Start the development server:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">npm run dev
+</code></pre>
+</li>
+<li>
+<p>In the review panel, select <strong>+</strong>, then <strong>Browser</strong> (if it isn't already open). Enter the <strong>Local</strong> URL shown in the <strong>Terminal</strong> tab and press <code>Enter</code>.</p>
+</li>
+<li>
+<p>Leave the search field empty, set the genre filter to <strong>Fantasy</strong>, and set the reading-status filter to <strong>Unread</strong>. Confirm that only <strong>The Night Circus</strong> appears and the unread count is <strong>1</strong>.</p>
+<p>With the original bug, the unread count stays at <strong>5</strong> because statistics use the full book list. Selecting <strong>Unread</strong> alone wouldn't reveal this problem: all five unread books would still be visible.</p>
+</li>
+<li>
+<p>Return to <strong>Terminal</strong> and press <code>Ctrl+C</code> to stop the development server. This shortcut is Control+C on macOS, Windows, and Linux.</p>
+</li>
+</ol>
+<p>You've completed one inner-loop cycle: plan, change, inspect, test, build, and preview.</p>
+<h3 id="2-add-a-regression-test">2. Add a Regression Test<a class="heading-link" href="#2-add-a-regression-test" aria-label="Link to 2. Add a Regression Test">#</a></h3>
+<p>A regression test proves the bug would fail before the fix and pass afterward.</p>
+<ol>
+<li>
+<p>Stay in the same <strong>Interactive</strong> session.</p>
+</li>
+<li>
+<p>Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Add or update a focused test that renders the Book App, selects Fantasy and Unread with an empty search field, and confirms that only The Night Circus appears and the displayed unread count is 1. The test should fail with the original bug and pass with the fix.
+</code></pre>
+</li>
+<li>
+<p>Inspect the test change in the <strong>Changes</strong> tab. Confirm that it checks the visible filtered results rather than weakening an existing expectation.</p>
+</li>
+<li>
+<p>Run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">npm test -- --run
+npm run build
+</code></pre>
+</li>
+</ol>
+<p>Both commands should complete successfully.</p>
+<details>
+<summary>Optional: Refactor Behind the Tests</summary>
+<p>The <code>filterBooks</code> function in <code>samples/book-app-web/src/App.tsx</code> combines several checks. With the tests passing, you can practice a behavior-preserving refactor:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Refactor filterBooks in @samples/book-app-web/src/App.tsx to extract the search, genre, and status checks into small, clearly named helper functions. Keep its signature and behavior unchanged, then run the tests.
+</code></pre>
+<p>Inspect the diff and rerun the tests. If a test fails, adjust the implementation rather than changing the expected behavior.</p>
+</details>
+<h3 id="3-ask-for-a-second-opinion">3. Ask for a Second Opinion<a class="heading-link" href="#3-ask-for-a-second-opinion" aria-label="Link to 3. Ask for a Second Opinion">#</a></h3>
+<p>The rubber duck agent acts as a constructive critic. It can identify missing evidence or assumptions before you open a pull request.</p>
+<ol>
+<li>
+<p>Stay in the session containing your fix and test.</p>
+</li>
+<li>
+<p>Type <code>/</code> to open the slash-command palette, then submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">/rubber-duck Critique this session's diff, tests, and browser validation. What should I double-check before creating a pull request?
+</code></pre>
+</li>
+<li>
+<p>Compare the critique with the evidence you gathered. Address any relevant gap before continuing.</p>
+</li>
+</ol>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+The rubber duck agent uses a different AI model from your session's model to critique the work. Copilot uses it only when a suitable critic model is available. If <code>/rubber-duck</code> is unavailable, choose a different model for the session, or submit the same request without the slash command.</p>
+</blockquote>
+<details>
+<summary>Optional: Use Pick &amp; Polish for a UI Change</summary>
+<p><strong>Pick &amp; Polish</strong> lets you select an element in the app's browser preview and attach it directly to your next prompt. Copilot receives the selected element as context, so you can ask for a focused UI change without describing where the element is in the code.</p>
+<ol>
+<li>
+<p>Select <strong>Create from</strong> next to the course project, choose <strong>Branches</strong>, then select <code>practice-card-polish</code>.</p>
+</li>
+<li>
+<p>In the session's <strong>Terminal</strong> tab, run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm run build
+npm run dev
+</code></pre>
+</li>
+<li>
+<p>In the review panel, select <strong>+</strong>, then <strong>Browser</strong> (if it isn't already open). Enter the <strong>Local</strong> URL shown in the <strong>Terminal</strong> tab and press <code>Enter</code>.</p>
+</li>
+<li>
+<p>In the browser toolbar, select <strong>Pick &amp; Polish</strong>. This is step 1 in the following image.</p>
+</li>
+<li>
+<p>Move your pointer over the app. Pick &amp; Polish highlights elements as you move across the page.</p>
+</li>
+<li>
+<p>Select the empty background area of one book card so the whole card is highlighted (step 2 in the image).</p>
+</li>
+<li>
+<p>An <code>article.book-card</code> attachment appears in the prompt box (step 3 in the image), and Pick &amp; Polish turns off.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-pick-and-polish.webp" alt="Pick & Polish with an article.book-card attachment in the prompt box"></p>
+</li>
+<li>
+<p>With the element still attached, submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Improve this book card's spacing and visual hierarchy while keeping the existing design and accessible text. Make the smallest useful change.
+</code></pre>
+</li>
+<li>
+<p>Preview the result. If you want another focused change, select <strong>Pick &amp; Polish</strong> again, choose the element, and submit another short instruction.</p>
+</li>
+<li>
+<p>Inspect the diff. Ask Copilot to revise or remove anything that isn't part of the focused card change.</p>
+</li>
+<li>
+<p>Return to <strong>Terminal</strong> and press <code>Ctrl+C</code> to stop the development server, then run <code>npm test -- --run</code> and <code>npm run build</code>.</p>
+</li>
+</ol>
+<p>The attachment in the prompt box is the important part of this workflow. It shows that Copilot received context from the rendered page, not only from your written description. Visual changes can still affect behavior and accessibility, so finish with the same diff, test, build, and browser evidence as any other change.</p>
+</details>
+<h2 id="outer-loop-move-the-work-through-github">Outer Loop: Move the Work Through GitHub<a class="heading-link" href="#outer-loop-move-the-work-through-github" aria-label="Link to Outer Loop: Move the Work Through GitHub">#</a></h2>
+<p>The outer loop is:</p>
+<ol>
+<li>Start from a GitHub issue.</li>
+<li>Implement and validate the change in a session.</li>
+<li>Review the diffs and evidence.</li>
+<li>Open and review a pull request.</li>
+<li>Respond to feedback and failing checks.</li>
+<li>Merge only when the diff, local evidence, and GitHub checks agree.</li>
+</ol>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/issue-to-merged-pr.webp" alt="Issue-to-merge workflow: issue, session, diff, approval gate, pull request, checks, approval gate, and merge. Feedback or a failed check goes back to the session."></p>
+<p>The diagram shows the main path toward a merge. Feedback or a failed check can send the work back to the session for another focused change and validation cycle.</p>
+<h3 id="4-find-work-in-issues-and-pull-requests">4. Find Work in Issues and Pull requests<a class="heading-link" href="#4-find-work-in-issues-and-pull-requests" aria-label="Link to 4. Find Work in Issues and Pull requests">#</a></h3>
+<p>The <strong>Issues</strong> and <strong>Pull requests</strong> views in the sidebar list the GitHub work that involves you. Each view has tabs, such as <strong>Assigned to me</strong>, and a filter that can limit the results to one repository.</p>
+<ol>
+<li>
+<p>Select <strong>Issues</strong> in the sidebar and stay on the <strong>Assigned to me</strong> tab.</p>
+</li>
+<li>
+<p>Select the filter icon at the right end of the tab row (callout 1). Select the <strong>Query filter mode</strong> control, shown as <code>&lt;&gt;</code> (callout 2), then add <code>repo:YOUR-OWNER/copilot-app-for-beginners</code> to the existing query (callout 3). Replace <code>YOUR-OWNER</code> with the username or organization that owns your fork. Keep the existing <code>state:open assignee:@me</code> terms and press <code>Enter</code>.</p>
+<img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-filter-repo.webp" alt="Issues query filter with callouts for the filter icon, Query filter mode, and the query field containing the training fork's repository term">
+<p>The view now lists only the practice issues from your fork.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-issues-filtered.webp" alt="Issues view filtered to the course repository"></p>
+</li>
+<li>
+<p>Select <strong>Pull requests</strong> in the sidebar, then select <strong>Authored by me</strong>. Open its filter, select <strong>Query filter mode</strong>, and add the same <code>repo:</code> value to its existing query as you did for the issues view. Keep <code>state:open author:@me</code> and press <code>Enter</code>. The practice pull requests appear on this tab.</p>
+</li>
+</ol>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+Filters belong to the selected view. When you change tabs, check the query and add the <code>repo:</code> term again if needed.</p>
+</blockquote>
+<p>Confirm that opening an item shows its title, repository, number, and current status. If an expected item is missing, check the selected tab and repository, your repository access, and organization policy.</p>
+<h3 id="5-start-from-an-issue-and-open-a-pull-request">5. Start from an Issue and Open a Pull Request<a class="heading-link" href="#5-start-from-an-issue-and-open-a-pull-request" aria-label="Link to 5. Start from an Issue and Open a Pull Request">#</a></h3>
+<p>Issue 1 asks you to make search in the book app case-insensitive. The intentional bug exists only on the <code>practice-search-case-bug</code> branch. You'll attach the issue with <code>#</code>, as in Chapter 02, and this time finish with a pull request.</p>
+<ol>
+<li>
+<p>In <strong>Issues</strong>, open the <strong>Make search case-insensitive</strong> issue and review the details. If needed, review the scenario in <a href="reference-samples-app-course-issues.html#issue-1-make-search-case-insensitive"><code>samples/app-course-issues.md</code></a>.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-issue-new-session.webp" alt="Make search case-insensitive issue open in the Issues view"></p>
+</li>
+<li>
+<p>Start the session from the practice branch so the bug is present. The issue's <strong>New session</strong> button starts from <code>main</code>, where search already works, so select <strong>Create from</strong> next to the course project instead.</p>
+</li>
+<li>
+<p>Choose <strong>Branches</strong>, then select <code>practice-search-case-bug</code>.</p>
+</li>
+<li>
+<p>In the prompt box, type <code>#1</code>, then select <strong>Make search case-insensitive</strong> to attach the issue. If your issue has a different number, type <code>#</code> and select it by title.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Plan</strong>, add the following prompt after the attached issue, then submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use the attached issue as the source of truth. Create a small implementation and validation plan. Name the files you expect to change and the tests or browser checks that should prove the fix. Don't edit files yet.
+</code></pre>
+</li>
+<li>
+<p>Review the plan and select <strong>Exit plan mode and I will prompt myself</strong>. If the <strong>Review plan</strong> box stays open, select <strong>Continue</strong>. Confirm that the mode is <strong>Interactive</strong>. Submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Implement the plan. Include a focused regression test that proves uppercase and lowercase searches return the same result.
+</code></pre>
+</li>
+<li>
+<p>Follow the inner loop:</p>
+<ul>
+<li>Inspect the diff in the <strong>Changes</strong> tab.</li>
+<li>In <strong>Terminal</strong>, change to <code>samples/book-app-web</code> and run <code>npm install</code>.</li>
+<li>Run <code>npm test -- --run</code> and <code>npm run build</code>.</li>
+<li>Start the app with <code>npm run dev</code>.</li>
+<li>Open a <strong>Browser</strong> tab and confirm that searches such as <code>hobbit</code> and <code>HOBBIT</code> return the same result.</li>
+<li>Return to <strong>Terminal</strong> and press <code>Ctrl+C</code> to stop the development server.</li>
+</ul>
+</li>
+<li>
+<p>Confirm that the <strong>Changes</strong> tab contains only the focused search fix and its test.</p>
+</li>
+<li>
+<p>Ask Copilot for help with the description:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Draft a pull request summary for this session. Include what changed, why it changed, and the validation performed. Don't claim a check passed unless it appears in the terminal or CI output.
+</code></pre>
+</li>
+<li>
+<p>Review the draft, then select <strong>Create PR</strong> at the top of the session.</p>
+</li>
+<li>
+<p>After the pull request is created, select it above the prompt box to view its details.</p>
+</li>
+<li>
+<p>You can also find the pull request in the <strong>Pull requests</strong> view.</p>
+</li>
+</ol>
+<p>Don't merge this practice pull request. The correct search behavior is already on <code>main</code>.</p>
+<p>Your local evidence should show that the behavior works. The pull request now gives reviewers and CI a chance to check the same change on GitHub.</p>
+<h3 id="6-address-review-comments-and-failing-checks">6. Address Review Comments and Failing Checks<a class="heading-link" href="#6-address-review-comments-and-failing-checks" aria-label="Link to 6. Address Review Comments and Failing Checks">#</a></h3>
+<p>The setup script created two separate pull requests for this exercise. They aren't the search-fix pull request you just opened.</p>
+<p>Select <strong>Pull requests</strong> in the sidebar, then <strong>Authored by me</strong>. Check that the query still includes your fork's <code>repo:</code> term. The practice pull requests appear on this tab.</p>
+<h4 id="respond-to-a-review-comment">Respond to a Review Comment<a class="heading-link" href="#respond-to-a-review-comment" aria-label="Link to Respond to a Review Comment">#</a></h4>
+<ol>
+<li>
+<p>Open the pull request titled <strong>Improve empty-state copy</strong>.</p>
+</li>
+<li>
+<p>Find the conversation comment asking for more helpful guidance.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-pr-review-comment.webp" alt="Pull request conversation with the empty-state copy comment"></p>
+</li>
+<li>
+<p>Select <strong>New session</strong> at the top of the pull request to start a session for the pull request.</p>
+</li>
+<li>
+<p>Ask Copilot:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Address this PR conversation comment with the smallest useful change. Show me the diff and validation plan before I accept the fix.
+</code></pre>
+</li>
+<li>
+<p>Inspect the diff and confirm that the revised message addresses the complete comment.</p>
+</li>
+<li>
+<p>Ask Copilot to commit and push the change, then return to the pull request and confirm the update.</p>
+</li>
+</ol>
+<h4 id="fix-a-failing-check">Fix a Failing Check<a class="heading-link" href="#fix-a-failing-check" aria-label="Link to Fix a Failing Check">#</a></h4>
+<p>A <strong>CI check</strong> is an automated validation run on a pull request, often through GitHub Actions.</p>
+<ol>
+<li>
+<p>Open the pull request titled <strong>Failing stats check practice</strong> and review the failed <strong>Book app web</strong> check.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/app-pr-failing-check.webp" alt="Failing stats check practice pull request showing the failed Book app web validation check"></p>
+</li>
+<li>
+<p>Select <strong>New session</strong> at the top of the pull request, then submit the prompt below. The new session's <strong>PR</strong> tab also has a <strong>Fix failing checks</strong> button, but this exercise uses your own prompt so that you can see and steer each step.</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Analyze the failing check. Explain the root cause, identify the likely file in samples/book-app-web, and propose the smallest fix. Don't weaken the failing test.
+</code></pre>
+</li>
+<li>
+<p>Inspect the diff. Confirm that the fix restores favorite counting for both read and unread favorites and does not change the test.</p>
+</li>
+<li>
+<p>In <strong>Terminal</strong>, run <code>npm install</code>, <code>npm test -- --run</code>, and <code>npm run build</code> in <code>samples/book-app-web</code>.</p>
+</li>
+<li>
+<p>Start <code>npm run dev</code> and confirm in the <strong>Browser</strong> tab that the favorite count includes both read and unread favorites. Then press <code>Ctrl+C</code> to stop the server.</p>
+</li>
+<li>
+<p>Ask Copilot to commit and push the change.</p>
+</li>
+<li>
+<p>Return to the pull request and confirm that the <strong>Book app web</strong> check reruns successfully.</p>
+</li>
+</ol>
+<p>Don't mark a pull request ready until the diff is focused and the local and GitHub evidence agree.</p>
+<details>
+<summary>Optional: Agent Merge</summary>
+<p><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests#merging-a-pull-request">Agent Merge</a> can help carry a pull request through review comments, checks, and merge requirements. To find it, select the merge-readiness button at the top of a pull request, such as <strong>Ready to merge</strong>. The <strong>Merge pull request</strong> panel opens with an <strong>Agent merge</strong> toggle. Agent Merge runs in the background, can continue after the app restarts, and merges only when GitHub allows it.</p>
+<p>Although you won't use Agent Merge in this course, it may be appropriate when:</p>
+<ul>
+<li>The pull request is small and well scoped.</li>
+<li>You understand and reviewed the diff.</li>
+<li>Required checks are meaningful and passing.</li>
+<li>Review comments and repository merge rules are understood.</li>
+<li>Your organization allows the feature.</li>
+</ul>
+<p>Don't use it for changes involving secrets, authentication, permissions, billing, production data, or deployment logic unless your team has explicitly approved that workflow.</p>
+<p>Agent Merge is a finishing aid, not a replacement for human review.</p>
+<p><img decoding="async" loading="lazy" src="media/03-development-workflows/assets/human-judgment-loop.webp" alt="Human judgment stays in the loop"></p>
+</details>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>Development and GitHub workflow problems</summary>
+<h3 id="browser-preview-doesnt-update">Browser preview doesn't update<a class="heading-link" href="#browser-preview-doesnt-update" aria-label="Link to Browser preview doesn't update">#</a></h3>
+<p>Confirm that the development server is running in the current session's worktree and that the <strong>Browser</strong> tab is using the <strong>Local</strong> URL shown in the <strong>Terminal</strong> tab.</p>
+<h3 id="tests-fail-only-in-one-session">Tests fail only in one session<a class="heading-link" href="#tests-fail-only-in-one-session" aria-label="Link to Tests fail only in one session">#</a></h3>
+<p>Confirm that dependencies are installed in that worktree and that the session is using the expected practice branch.</p>
+<h3 id="i-cant-see-an-issue-or-pull-request">I can't see an issue or pull request<a class="heading-link" href="#i-cant-see-an-issue-or-pull-request" aria-label="Link to I can't see an issue or pull request">#</a></h3>
+<p>Check the selected tab and the query's <code>repo:</code> term in the <strong>Issues</strong> or <strong>Pull requests</strong> view, then check repository access, permissions, and organization policy.</p>
+<h3 id="local-results-and-ci-dont-agree">Local results and CI don't agree<a class="heading-link" href="#local-results-and-ci-dont-agree" aria-label="Link to Local results and CI don't agree">#</a></h3>
+<p>Compare the Node.js version, dependency installation, branch contents, environment variables, and generated files.</p>
+<h3 id="a-pull-request-is-still-blocked">A pull request is still blocked<a class="heading-link" href="#a-pull-request-is-still-blocked" aria-label="Link to A pull request is still blocked">#</a></h3>
+<p>Confirm that required checks reran, review comments are resolved, and branch protection or merge rules aren't waiting for another approval.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>The inner loop happens on your machine: understand, change, inspect, test, build, and preview.</li>
+<li>The outer loop happens on GitHub: issue, pull request, feedback, checks, and merge.</li>
+<li>The review panel keeps the local diff, terminal output, and browser preview visible.</li>
+<li>Tests protect behavior and make refactoring safer.</li>
+<li>The <strong>Issues</strong> and <strong>Pull requests</strong> views connect GitHub work to project sessions.</li>
+<li>A change is ready only when the diff, local validation, GitHub checks, and human review agree.</li>
+</ol>
+<h2 id="assignment">Assignment<a class="heading-link" href="#assignment" aria-label="Link to Assignment">#</a></h2>
+<p><img decoding="async" loading="lazy" src="media/assets/assignment.webp" alt="Assignment"></p>
+<p>Run both loops on a small UI task:</p>
+<ol>
+<li>Choose a task:
+<ul>
+<li>If you skipped <strong>Pick &amp; Polish</strong>, open Issue 4, <strong>Polish book card spacing and responsive layout</strong>. Then use <strong>Create from</strong> &gt; <strong>Branches</strong> to start a session on the <code>practice-card-polish</code> branch.</li>
+<li>If you completed it, start a new session from <code>main</code> and improve the filter-row labels or helper text instead.</li>
+</ul>
+</li>
+<li>Use <strong>Plan</strong> mode to define one small UI improvement, then switch to <strong>Interactive</strong> to implement it.</li>
+<li>Inspect the diff and confirm that it stays focused on the selected UI area.</li>
+<li>Run <code>npm test -- --run</code> and <code>npm run build</code>.</li>
+<li>Preview the app at a wide and a narrow width. To check the narrow width, drag the left edge of the review panel to make the <strong>Browser</strong> tab narrower.</li>
+<li>Open a pull request with a summary that reports only the validation you performed.</li>
+<li>Review the pull request in the <strong>Pull requests</strong> view and confirm its checks pass.</li>
+</ol>
+<p><strong>Success Criteria:</strong> Your pull request contains one focused UI change, its summary lists only the checks you ran, and the <strong>Book app web</strong> check passes.</p>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>In the next chapter, you'll reuse this workflow with a review skill and create a custom agent that explains the Book App without editing it. MCP servers and plugins follow in Chapter 05.</p>
+<p><strong><a href="chapter-02.html">← Back to Chapter 02</a></strong> | <strong><a href="chapter-04.html">Continue to Chapter 04 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions">Working with agent sessions</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests">Managing issues and pull requests</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/rubber-duck">About the rubber duck agent</a></li>
+<li><a href="https://github.com/github/app/blob/main/changelog.md">GitHub Copilot app changelog</a></li>
+<li><a href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/">GitHub Copilot app product blog</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Distinguish the search-fix PR from the two seeded feedback and failing-check PRs. Stop servers and report only checks actually performed.</p><button type="button" class="button primary" data-complete-chapter="03" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-02.html"><small>Previous · 02</small>Sessions, Worktrees, and Context</a><a href="chapter-04.html"><small>Next · 04</small>Skills and Custom Agents <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#from-the-studio-from-take-to-final-mix">From the Studio: From Take to Final Mix</a><a href="#core-concept-trust-the-evidence">Core Concept: Trust the Evidence</a><a href="#confirm-the-sample-app-is-ready">Confirm the Sample App Is Ready</a><a href="#inner-loop-develop-and-validate-on-your-machine">Inner Loop: Develop and Validate on Your Machine</a><a href="#outer-loop-move-the-work-through-github">Outer Loop: Move the Work Through GitHub</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#assignment">Assignment</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

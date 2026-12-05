@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Workshop flow and facilitation · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="analysis">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><article class="markdown-body"><h1>Workshop flow &amp; facilitation</h1>
+<p>This guide preserves the complete course rather than replacing it with a summary. The eight chapter READMEs are the canonical learner material. Instructor notes are facilitation suggestions derived from those chapters, not new requirements or claims about what an agent will produce.</p>
+<h2>The learning journey</h2>
+<p>The course uses a recording-studio analogy: prepare the studio, choose how to direct the performance, isolate each take, review the mix, bring in specialist guidance, connect equipment, share the arrangement board, and program repeatable patterns.</p>
+<table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Learning move</th>
+<th>Evidence before moving on</th>
+<th>Next dependency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00 · Setup</td>
+<td>Prepare a safe training fork</td>
+<td>Tools work; setup targets the learner's fork; practice items exist</td>
+<td>Later branch, issue, and PR exercises depend on seeded scenarios</td>
+</tr>
+<tr>
+<td>01 · Tour</td>
+<td>Choose the right work surface</td>
+<td>Learner distinguishes chat, project session, optional Project, modes, and model effort</td>
+<td>Chapter 02 uses project sessions and Plan/Interactive</td>
+</tr>
+<tr>
+<td>02 · Sessions</td>
+<td>Isolate work and attach focused context</td>
+<td>Visible branch and worktree; baseline and improved empty state</td>
+<td>Chapter 03 builds on this supervised local loop</td>
+</tr>
+<tr>
+<td>03 · Development</td>
+<td>Connect local validation with GitHub review</td>
+<td>Focused diff, regression tests, build, browser behavior, PR feedback, CI</td>
+<td>Later improvements reuse this evidence discipline</td>
+</tr>
+<tr>
+<td>04 · Skills &amp; agents</td>
+<td>Make guidance reusable and roles smaller</td>
+<td>Updated reviewer rules; read/search-only explainer; validated improvement</td>
+<td>Chapter 05 distinguishes instructions from capabilities</td>
+</tr>
+<tr>
+<td>05 · MCP &amp; plugins</td>
+<td>Retrieve guidance without exporting local code</td>
+<td>Actual tool activity and source evidence; local comparison; blocked work identified</td>
+<td>Chapter 06 reuses reviewed plugin installation</td>
+</tr>
+<tr>
+<td>06 · Canvases</td>
+<td>Make state and evidence inspectable</td>
+<td>Plan approval in chat; baseline before edits; behavior and final checks recorded</td>
+<td>Chapter 07 turns repeatable tasks into saved runs</td>
+</tr>
+<tr>
+<td>07 · Automations</td>
+<td>Repeat a trustworthy bounded task</td>
+<td>Manual report matches PR state; schedule and run history inspected</td>
+<td>Apply the same human review habit outside the workshop</td>
+</tr>
+</tbody>
+</table>
+<p>The chapter estimates total <strong>380–400 minutes (6 hours 20 minutes–6 hours 40 minutes)</strong>. These are the course's estimates, not a promised delivery schedule. Allow additional time for assignments, installation delays, discussion, and breaks. Canvases alone are estimated at 70–90 minutes, and the initial Feature Workbench generation can take about ten minutes.</p>
+<h2>How to teach with this website</h2>
+<ol>
+<li>Use <strong>Overview</strong> to orient learners and identify the next chapter.</li>
+<li>Open <strong>Instructor</strong> for a section-by-section click-through. Choose any chapter or section from the selectors. Arrow keys move between sections; <strong>N</strong> toggles notes and <strong>F</strong> requests fullscreen.</li>
+<li>Explain the concept, demonstrate the original prompt, then pause for learner practice. Copy buttons copy text only; this website never runs commands or sends prompts to Copilot.</li>
+<li>Use <strong>Open chapter reader</strong> to jump to the exact source section when a longer exercise, optional detail, or recovery step is needed.</li>
+<li>Use the teaching notes to ask for visible evidence, not a learner's impression that the agent succeeded.</li>
+<li>Mark a chapter complete only as a personal learning marker. Checkboxes and progress are local browser state, not test results or GitHub status.</li>
+</ol>
+<p>The instructor timer is an elapsed session timer, not a prescribed duration. Presentation position is separate from learner completion. Reloading the reader does not create worktrees, modify files, install plugins, or write to GitHub.</p>
+<h2>The sample's mental model</h2>
+<p><code>samples/book-app-web</code> is a deliberately small frontend-only sample. It uses Vite, React, TypeScript, and Vitest; no backend, database, or external API is required.</p>
+<p><code>src/data/books.ts</code> supplies typed seed books. <code>App.tsx</code> owns search, genre, and reading-status state. <code>filterBooks</code> produces <code>filteredBooks</code>, which is used both by the result cards and by <code>ReadingStats</code>. <code>BookFilters</code> sends updated filter state back to the app.</p>
+<p>Preserve these invariants during every exercise:</p>
+<ul>
+<li>Search matches title and author without depending on letter case.</li>
+<li>Stats describe the books currently shown after all filters, not the entire collection.</li>
+<li>Favorites include unread favorites.</li>
+<li>Empty-state copy suggests changing the search term, genre, or reading status.</li>
+<li>Visual improvements keep existing behavior, accessible labels, and a readable narrow layout.</li>
+</ul>
+<p>The sample CI is <code>.github/workflows/book-app-web.yml</code> (<strong>Book app web</strong>): Node 24, <code>npm ci</code>, <code>npm test -- --run</code>, and <code>npm run build</code>. Install dependencies in each new sample worktree. The build typechecks before Vite builds.</p>
+<h2>Keep training branches distinct</h2>
+<p>The default app is stable. Intentional regressions belong to practice branches, not <code>main</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Branch</th>
+<th>Purpose</th>
+<th>Important distinction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>practice-empty-state-copy</code></td>
+<td>Chapter 02 baseline and local fix</td>
+<td>No PR or merge needed; main already has the correct copy</td>
+</tr>
+<tr>
+<td><code>practice-unread-count-bug</code></td>
+<td>Chapter 03 filtered-stat regression</td>
+<td>Fantasy + Unread is a discriminating reproduction; Unread alone is not</td>
+</tr>
+<tr>
+<td><code>practice-search-case-bug</code></td>
+<td>Chapter 03 case-insensitive search fix</td>
+<td>Start from this branch, not the issue's default-main session</td>
+</tr>
+<tr>
+<td><code>practice-card-polish</code></td>
+<td>Optional visual exercise and UI assignment</td>
+<td>Stable app baseline with a harmless README note</td>
+</tr>
+<tr>
+<td><code>fix-empty-state-copy</code></td>
+<td>Seeded PR conversation-feedback exercise</td>
+<td>Separate from the Chapter 02 empty-state branch</td>
+</tr>
+<tr>
+<td><code>practice-failing-stats-check</code></td>
+<td>Seeded failing CI exercise</td>
+<td>Restore unread favorites; do not weaken the test</td>
+</tr>
+<tr>
+<td><code>feature-reading-dashboard</code></td>
+<td>Seeded merge-readiness discussion</td>
+<td>A training README note, not an implemented dashboard feature</td>
+</tr>
+</tbody>
+</table>
+<p>The script creates nine labels, five issues, seven branches, and three PRs on a fresh fork. Issue and PR numbers can vary: select by title. Re-running setup reuses items but does not undo completed fixes, reopen closed items, or reset practice branches.</p>
+<h2>Boundaries and optional paths</h2>
+<p><strong>Core learning is supervised and evidence-first.</strong> Plan approval, diff review, browser behavior, tests, and CI are distinct control points. A critic or a canvas cannot replace them.</p>
+<p><strong>Optional integrations can be blocked.</strong> Chapter 05's Context7 and Modern Web Guidance exercises are independent. If policy blocks one, read its example, record the limitation, and continue. Do not modify managed settings to finish a workshop.</p>
+<p><strong>Installed tools are not worktree-local.</strong> Plugin, MCP, and user-scoped canvas changes can affect other sessions. Check for existing installations and disable only what you added.</p>
+<p><strong>Generated canvases need bounded repair.</strong> Preserve working parts, try at most two focused repairs, then use the Markdown fallback. Screenshot capture and unsupported browser checks must not block final tests.</p>
+<p><strong>Cloud is an advanced reading path for this public fork.</strong> The course says cloud automations require a private or internal repository, enabled policy, and understood billing. The learner's public fork does not meet that requirement.</p>
+<p><strong>Scheduling is not guaranteed execution.</strong> A local scheduled automation requires the computer to be awake and the app to be running. Confirm actual run history rather than relying on a saved schedule screenshot.</p>
+<p><strong>Practice is not permission to merge.</strong> Keep the practice search PR and optional canvas challenge unmerged. Agent Merge is optional advanced discussion, not a required course action.</p>
+<h2>Repository coverage</h2>
+<p>The reader includes all eight chapters, the root course overview, glossary, all three appendices, issue and PR scenario drafts, sample README, contributor/support/security/conduct guidance, and the repository's Markdown authoring references.</p>
+<p>The <strong>Resources</strong> page separates learner references from course-authoring material. The authoring skills cover sample review, screenshot consistency, numbered SVG callouts, and app automation. Their reference documents describe UI maps, screenshot capture, session orchestration, and canvas/automation workflows; they are not extra prerequisites for workshop participants.</p>
+<p>The source index also links the sample implementation and tests, setup script, and workflow. Images and diagrams are copied into the site at build time, preserving their chapter context. Repository traffic CSVs, dependency lockfiles, generated workflow YAML, and capture utilities remain repository tooling, not lessons; the build manifest records the source inventory without presenting them as workshop tasks.</p>
+<h2>Recovery and wrap-up</h2>
+<p>Use the searchable <a href="reference-appendices-troubleshooting-reference.html">troubleshooting reference</a> when a learner is stuck. Worktree and port confusion, missing skills after reload, unavailable integrations, and noisy automations have explicit recovery paths.</p>
+<p>Before moving on, stop unused development servers. At the end, review saved changes before archiving sessions, pause unwanted schedules, and remove only integrations installed for practice. Keep secrets and private data out of prompts, screenshots, logs, and shared canvases.</p>
+<p>The workshop succeeds when learners can explain <strong>what changed, why it changed, what evidence exists, and what still needs human judgment</strong>.</p>
+</article></main></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

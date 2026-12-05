@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>GitHub Copilot app Automation · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>.github/skills/github-copilot-app-automation/SKILL.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/SKILL.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a><span class="label">Course authoring · not a required learner exercise</span></div><article class="markdown-body"><h1 id="github-copilot-app-automation">GitHub Copilot app Automation<a class="heading-link" href="#github-copilot-app-automation" aria-label="Link to GitHub Copilot app Automation">#</a></h1>
+<p>Use this skill when the task is about <strong>driving, testing, mapping, or experimenting with the GitHub Copilot app</strong>. Prefer app/session APIs first, then app-native canvases/automations, and use GUI Accessibility only when the visible desktop UI itself must be exercised.</p>
+<h2 id="where-to-run-this">Where to Run This<a class="heading-link" href="#where-to-run-this" aria-label="Link to Where to Run This">#</a></h2>
+<p>This skill's power depends heavily on where the agent runs:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Context</th>
+<th>Session/app APIs</th>
+<th>Capture reliability</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Inside the GitHub Copilot app agent</strong> (recommended)</td>
+<td>Available for the host instance. They do not select a separately launched persona.</td>
+<td>High when the agent launches, drives, and captures the persona by process ID</td>
+<td>End-to-end screenshot capture with a dedicated persona</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong> (terminal)</td>
+<td>Not available</td>
+<td>Low/manual — a human must navigate the app, and its window must be on the same macOS Space as the terminal</td>
+<td>Read-only mapping (<code>map-app.sh</code>), the dynamic <code>screenshots.sh</code> list/embed flow, and one-off captures of an already-visible window</td>
+</tr>
+</tbody>
+</table></div>
+<p>For course screenshots, <strong>drive this from inside the app</strong>, but do not use the
+host instance as the screenshot target. Launch the dedicated persona below,
+then use process-scoped Accessibility and capture. The shell scripts here run
+in both contexts because the app agent is built on Copilot CLI.</p>
+<p>Regardless of context: pixels still come from <code>screencapture</code> (there is no pure render/export API yet, so the window must be visible), Screen Recording permission is required, captures must come from a <strong>sanitized training account</strong> on the training fork, and advanced features (Agent Merge, cloud automations) stay policy/billing-gated.</p>
+<p>For each screenshot, launch a new app process from the persistent, signed-in
+<code>demo</code> persona instead of creating a new persona or reusing an open process:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">SK=.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility
+PERSONA="demo"
+# The local clone of the training fork, not the upstream course repository.
+REPO="$HOME/copilot-app-for-beginners"
+COPILOT_PID="$(bash "$SK/prepare-persona.sh" "$PERSONA" "$REPO" 60)"
+</code></pre>
+<p>This keeps the existing login and persona data, starts a separate app process,
+sets only that window to a standard 1920x1080-point frame, resets the display
+zoom and zooms in three times (the zoom is measured and confirmed), enables and
+verifies <strong>Streamer Mode</strong>, verifies that the account is signed in, and
+dismisses transient banners before it returns the process ID. If no repository
+with the folder name of the given path is in the sidebar, the pre-step adds the
+exact folder through the native folder picker. It then checks that a repository
+with that folder name appears. It checks the name, not the full path, so do not
+keep another clone with the same folder name in the persona. A setup failure
+keeps the process
+for inspection and does not return a successful process ID. Do not select a
+target by app name when another Copilot instance is open. Do not use full
+screen: it can draw the menu bar and title bar over the app content.</p>
+<p>To keep working on other displays during capture, set
+<code>COPILOT_CAPTURE_DISPLAY=builtin</code> for both <code>prepare-persona.sh</code> and
+<code>capture-window.sh</code>. The window then opens on the built-in laptop display and
+zooms in twice instead of three times, because the laptop frame is smaller.
+After setup, focus goes back to the app that you used before. The pointer is
+not moved, and the capture does not activate the persona. Do not type during
+the first launch seconds, and keep the laptop display on its current Space.</p>
+<p>Before preparing the visible state, extract the Markdown around the image
+reference:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">python3 "$SK/screenshot-context.py" &lt;chapter&gt;/README.md &lt;image-name&gt;
+</code></pre>
+<p>For a pending <code>&lt;!-- app-screenshot: ... --&gt;</code> placeholder, which has no image
+name yet, pass <code>--line &lt;line&gt;</code> with the line that <code>screenshots.sh next</code> prints.</p>
+<p>Use the section heading, instructions before the image, and instructions after
+the image to define the exact screen, open menu, selected item, and callouts.
+Do not capture a generic approximation. Confirm that current Accessibility
+labels agree with the text. If the app label changed, update the directly
+related course text before capture.</p>
+<p>Add numbered red callouts when one screenshot shows two or more controls that
+the reader must select in order. The nearby instructions must identify each
+number, for example, "select <strong>+</strong> (callout 1), then select <strong>Add GitHub
+repository</strong> (callout 2)." Do not add callouts to a single-action screenshot,
+an output example, or an evidence screenshot. To point at one item without a
+sequence, such as a menu item to select, use a red highlight box (<code>--box</code>)
+instead. To point at one small status or control, such as a status pill, use a
+red arrow (<code>--arrow TAIL_X:TAIL_Y:HEAD_X:HEAD_Y</code>). Recreate the callouts,
+boxes, or arrows of an existing image when you retake it, at the new positions
+of the same controls.</p>
+<p>Keep the process ID and use it for all UI operations and capture. Do not use
+<code>navigate_to</code> or other app/session APIs to prepare this window because those
+APIs can route to the instance that hosts the agent. Drive the persona through
+Accessibility selectors scoped to its process ID.</p>
+<p>An isolated <code>HOME</code> does not isolate credentials stored in the macOS Keychain.
+The persona can still show the current GitHub account name and avatar.
+Process-specific capture automatically derives the visible profile name from
+the accessibility tree and replaces that text with <strong>Copilot Dev</strong>. If an
+account handle or repository owner matches the normalized profile name, it
+replaces that text with <strong>copilotdev</strong>, including inside paths and branch names.
+The macOS account name and machine name, which terminal prompts and paths can
+show, become <strong>copilotdev</strong> and <strong>copilot-dev-mac</strong>. It preserves the avatar
+and unrelated people and organizations. On a Settings screen, it also removes
+the displayed app version. Never hard-code a person's name or an app version.
+Never treat the persona name alone as proof that the capture is sanitized.
+Zoom in on every replaced span: a partial replacement can leave letters of the
+private name next to the new text.</p>
+<h2 id="non-interactive-hidden-session-rule">Non-Interactive / Hidden-Session Rule<a class="heading-link" href="#non-interactive-hidden-session-rule" aria-label="Link to Non-Interactive / Hidden-Session Rule">#</a></h2>
+<p>If the user asks for a <strong>fresh</strong>, <strong>separate</strong>, or <strong>hidden</strong> Copilot App instance/session:</p>
+<ul>
+<li>Stay on app/session APIs: <code>list_projects</code>, <code>create_session</code>, <code>send_session_message</code>, <code>get_session</code>, and filesystem verification.</li>
+<li>Do <strong>not</strong> call <code>navigate_to</code>, foreground <code>open -a</code>, menu-bar actions, folder pickers, or Accessibility clicks unless the user explicitly asks to see the App UI.</li>
+<li>Do <strong>not</strong> make the user select a folder or project. If a project cannot be registered through available non-interactive surfaces, report that limitation instead of opening a visible picker.</li>
+<li>For local folders, first make the target folder a distinct repo root when needed (<code>git init</code> in the target folder) so the App can distinguish it from a parent repository.</li>
+<li>If a hidden registration attempt is necessary, prefer <code>open -g -j -a "GitHub Copilot" &lt;folder&gt;</code> and immediately verify with <code>list_projects</code>; if it does not register the project, stop and report the gap.</li>
+<li>A screenshot of a hidden/minimized/background-only session is not possible with macOS <code>screencapture</code>; screenshot capture requires a visible window or a future App-provided render/export API. Do not switch the user's current App window just to satisfy a hidden screenshot request.</li>
+</ul>
+<h2 id="operating-model">Operating Model<a class="heading-link" href="#operating-model" aria-label="Link to Operating Model">#</a></h2>
+<p>Work in layers, from safest to most brittle:</p>
+<ol>
+<li><strong>Session orchestration tools</strong>: list projects/sessions, create isolated sessions, message sessions, inspect sessions, navigate to sessions.</li>
+<li><strong>App-native surfaces</strong>: canvases, automations, project settings, MCP, skills, issue/PR sessions.</li>
+<li><strong>Copilot CLI remote control</strong>: useful for CLI sessions via <a href="http://GitHub.com/GitHub">GitHub.com/GitHub</a> Mobile, not for native app GUI control.</li>
+<li><strong>macOS Accessibility/UI scripting</strong>: use AppleScript/System Events for named controls such as <code>Message</code>, <code>Select model</code>, and <code>Open changes</code>.</li>
+<li><strong>Screenshot capture</strong>: use Accessibility window bounds plus <code>screencapture</code> to save PNGs, then convert to WebP for web delivery.</li>
+<li><strong>Low-level GUI clicking</strong>: avoid unless the user explicitly approves and no named accessibility control exists.</li>
+</ol>
+<h2 id="safety-rules">Safety Rules<a class="heading-link" href="#safety-rules" aria-label="Link to Safety Rules">#</a></h2>
+<ul>
+<li><strong>Create a separate session for experiments</strong> unless the user explicitly wants the current session modified.</li>
+<li>For hidden/separate-session tasks, <strong>never navigate the user's visible App window</strong> unless explicitly requested.</li>
+<li><strong>Never submit a prompt, create a PR, merge, delete, approve permissions, or enable Agent Merge</strong> without explicit user intent.</li>
+<li>For GUI probes, start read-only: enumerate windows, controls, roles, names, and actions.</li>
+<li>For composer tests, type a clearly marked draft and clear it without pressing Return/Enter.</li>
+<li>Avoid pixel-coordinate clicks. Target controls by accessibility role/name/action.</li>
+<li>Do not persist secrets or private UI data in repo files. Store scratch probes in <code>/tmp</code> or the session artifact directory.</li>
+<li>Screenshots may contain private repo names, prompts, diffs, terminal output, or tokens. Capture only the requested app state and save course-ready images under an intentional assets folder.</li>
+<li>Expect transient app/window states. Re-discover the window and <code>AXWebArea</code> before each UI operation.</li>
+<li>If Accessibility is denied, stop and ask the user to grant access to the automation caller. Do not try to bypass macOS privacy controls.</li>
+<li>If <code>screencapture</code> fails or returns a privacy prompt, the automation caller also needs macOS Screen Recording permission.</li>
+</ul>
+<h2 id="known-local-app-facts">Known Local App Facts<a class="heading-link" href="#known-local-app-facts" aria-label="Link to Known Local App Facts">#</a></h2>
+<p>Observed on this machine:</p>
+<ul>
+<li>App path: <code>/Applications/GitHub Copilot.app</code></li>
+<li>Bundle id: <code>com.github.githubapp</code></li>
+<li>Bundle version: read dynamically with <code>map-app.sh</code>; do not rely on a stored version</li>
+<li>Executable: <code>/Applications/GitHub Copilot.app/Contents/MacOS/github</code></li>
+<li>Binary type: native macOS Mach-O arm64</li>
+<li>Frameworks observed include AppKit and WebKit.</li>
+<li>The desktop app is not obviously Electron/Chromium; do not assume Playwright/CDP control is available.</li>
+</ul>
+<h2 id="known-accessibility-map">Known Accessibility Map<a class="heading-link" href="#known-accessibility-map" aria-label="Link to Known Accessibility Map">#</a></h2>
+<p>After macOS Accessibility permission was enabled, <code>System Events</code> could address the app as process <code>GitHub Copilot</code>.</p>
+<p>Useful exposed controls (sidebar 1.1.32, Customize 1.1.30, other controls 1.1.26; see <a href="reference-github-skills-github-copilot-app-automation-references-app-ui-map.html">app-ui-map.md</a> for the full map):</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Role</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GitHub Copilot</code></td>
+<td><code>AXWindow</code></td>
+<td>Main app window</td>
+</tr>
+<tr>
+<td><code>GitHub Copilot</code></td>
+<td><code>AXWebArea</code></td>
+<td>Main webview-backed app content</td>
+</tr>
+<tr>
+<td><code>Sidebar</code></td>
+<td><code>AXGroup</code></td>
+<td>Sidebar region</td>
+</tr>
+<tr>
+<td><code>Toggle sidebar, Command + B</code></td>
+<td><code>AXCheckBox</code></td>
+<td>Collapse/expand sidebar</td>
+</tr>
+<tr>
+<td><code>New</code>, <code>Pull requests</code>, <code>Issues</code>, <code>Dashboards</code>, <code>Automations</code>, <code>Customize</code></td>
+<td><code>AXButton</code></td>
+<td>Sidebar views (Quick links)</td>
+</tr>
+<tr>
+<td><code>Customize sections</code></td>
+<td><code>AXTabGroup</code></td>
+<td>Customize <strong>Browse</strong> and <strong>Installed</strong> tabs (1.1.30)</td>
+</tr>
+<tr>
+<td><code>Filter by type: &lt;type&gt;</code></td>
+<td><code>AXPopUpButton</code></td>
+<td>Customize type filter: All types, MCP, Plugins, Skills, Extensions, Canvas</td>
+</tr>
+<tr>
+<td><code>New repository or session</code></td>
+<td><code>AXPopUpButton</code></td>
+<td>Sessions <strong>+</strong> menu</td>
+</tr>
+<tr>
+<td><code>New session in &lt;project&gt;</code></td>
+<td><code>AXButton</code></td>
+<td>Project-specific new session entry (visible on hover or focus)</td>
+</tr>
+<tr>
+<td><code>Message</code></td>
+<td><code>AXTextArea</code></td>
+<td>Prompt composer</td>
+</tr>
+<tr>
+<td><code>Project: &lt;project&gt;</code></td>
+<td><code>AXComboBox</code></td>
+<td>Composer project picker</td>
+</tr>
+<tr>
+<td><code>Workspace: &lt;choice&gt;, branch: &lt;branch&gt;</code></td>
+<td><code>AXPopUpButton</code></td>
+<td><strong>Where to work</strong> menu</td>
+</tr>
+<tr>
+<td><code>Toggle panel, Command + Option + B</code></td>
+<td><code>AXCheckBox</code></td>
+<td>Review panel</td>
+</tr>
+<tr>
+<td><code>Add tab, Command + T</code></td>
+<td><code>AXPopUpButton</code></td>
+<td>Review panel tab menu</td>
+</tr>
+</tbody>
+</table></div>
+<p>See <a href="reference-github-skills-github-copilot-app-automation-references-macos-accessibility.html">macos-accessibility.md</a> for scripts and caveats.</p>
+<h2 id="preferred-workflows">Preferred Workflows<a class="heading-link" href="#preferred-workflows" aria-label="Link to Preferred Workflows">#</a></h2>
+<h3 id="map-the-app-safely">Map the App Safely<a class="heading-link" href="#map-the-app-safely" aria-label="Link to Map the App Safely">#</a></h3>
+<ol>
+<li>Confirm the app is running and discover bundle/process state.</li>
+<li>Enumerate projects and sessions with app/session tools.</li>
+<li>Run a read-only Accessibility window/menu probe.</li>
+<li>Enumerate <code>AXWebArea</code> children.</li>
+<li>Save findings to session artifacts, not the repo, unless the user asked for durable docs.</li>
+</ol>
+<p>Use:</p>
+<ul>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/probe-readonly.applescript">probe-readonly.applescript</a></li>
+<li><a href="reference-github-skills-github-copilot-app-automation-references-automation-map.html">automation-map.md</a></li>
+</ul>
+<h3 id="test-composer-control-without-submitting">Test Composer Control Without Submitting<a class="heading-link" href="#test-composer-control-without-submitting" aria-label="Link to Test Composer Control Without Submitting">#</a></h3>
+<ol>
+<li>Create a separate idle session.</li>
+<li>Navigate to that session.</li>
+<li>Focus <code>AXTextArea name=Message</code>.</li>
+<li>Set a draft value directly.</li>
+<li>Read the value back.</li>
+<li>Clear it with Command+A and Delete.</li>
+<li>Verify the returned <code>cleared-value</code> is empty.</li>
+</ol>
+<p>Use <a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/type-and-clear-draft.applescript">type-and-clear-draft.applescript</a>.</p>
+<h3 id="capture-screenshots-for-course-assets">Capture Screenshots for Course Assets<a class="heading-link" href="#capture-screenshots-for-course-assets" aria-label="Link to Capture Screenshots for Course Assets">#</a></h3>
+<p>Only use this workflow when the user has agreed the App can be visible or when the target state is already visible in a dedicated App window. Capture from a <strong>sanitized training account</strong> on the training fork — never the user's real private projects.</p>
+<ol>
+<li>Run <code>screenshot-context.py</code> for the referenced image and turn the nearby
+course text into a concrete capture checklist. If you retake an existing
+image, view the old image first and list its callouts, boxes, and crop.</li>
+<li>Launch a new process from the persistent <code>demo</code> persona with
+<code>prepare-persona.sh</code>. The pre-step sets a standard 1920x1080-point window,
+resets zoom, zooms in three times, and enables and verifies <strong>Streamer Mode</strong>. It
+fails closed if Streamer Mode or the zoom cannot be verified. Pass the exact
+local training repository and keep the returned process ID. Turn off Siri
+before you capture: its waveform orb can appear next to a focused text field,
+and the capture script fails when it sees the orb.</li>
+<li>Map that process with <code>COPILOT_PID="$COPILOT_PID" bash "$SK/map-app.sh"</code> so steps match
+the current app build.</li>
+<li>Navigate that process to the exact state with Accessibility controls and let
+spinners settle. Use <code>prepare-copilot-state.swift</code> for states that a named
+action cannot create: <code>focus</code> shows a hover-only control (such as the <strong>+</strong>
+on the <strong>Chats</strong> row), <code>highlight-menu-item</code> selects a menu item with the
+keyboard (web menus ignore synthetic pointer moves), <code>set-value</code> fills a
+field without pressing Return, and <code>park</code> moves the pointer and focus away
+so no hover effects or focus rings remain.</li>
+<li>Find the final coordinates of each control with
+<code>locate-copilot-element.swift</code>, then capture the window owned by that process
+ID and convert it to WebP. Pass callouts in instruction order, highlight
+boxes, and an optional crop, all in final 1920x1080 coordinates:<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">bash "$SK/capture-window.sh" \
+  &lt;chapter&gt;/assets &lt;base-name&gt; 40 "$COPILOT_PID"
+
+bash "$SK/capture-window.sh" \
+  00-setup/assets app-add-project 40 "$COPILOT_PID" \
+  --callout 1:372:338 --callout 2:585:437
+
+bash "$SK/capture-window.sh" \
+  06-canvases/assets app-open-repo-issues-canvas 40 "$COPILOT_PID" \
+  --box 1287:266:1551:309 --crop 352:0:1920:700
+</code></pre>
+</li>
+<li>For callout images, confirm that every badge is next to its control, does not
+cover a label or icon, and matches the instruction order. The standard style
+is a 26px-radius <code>#ff594b</code> circle with a white number. Keep each badge at
+least its radius plus 2 px from the image edge.</li>
+<li>Use WebP in web/course pages. Do not leave PNG files in a chapter <code>assets</code>
+folder: capture to a scratch folder such as <code>/tmp</code> and copy only the WebP, or
+delete the <code>.png</code> and <code>.raw.png</code> files after you verify the WebP.</li>
+<li>Confirm that full-window files are exactly 1920x1080. A crop keeps the size
+of its crop rectangle.</li>
+<li>Confirm that the image has a 2px <code>#cccccc</code> border inside its edges, and
+that no window corner shows black pixels. The app window has transparent
+rounded corners. Put an image on white before any RGB conversion or
+resize, or the corners turn black. <code>capture-window.sh</code> stops if it finds
+dark corner pixels.</li>
+<li>Confirm that the three macOS window buttons do not show in the top-left
+corner and that the sidebar icon is in their place. <code>capture-window.sh</code>
+does this with <code>hide-window-controls.py</code>.</li>
+<li>Confirm that the output keeps the avatar, shows <strong>Copilot Dev</strong> instead of a
+person's profile name, and uses <strong>copilotdev</strong> for matching personal
+repository owners, paths, and branch names.</li>
+<li>For Settings screenshots, confirm that no app version is visible.</li>
+<li>Review the screenshot for other private data before committing or
+publishing.</li>
+<li>Restore any persona state that you changed for the capture (hidden
+projects, installed plugins or MCP servers, test automations or sessions),
+then close the exact process with <code>cleanup-persona.sh</code> only after the
+capture is verified. Keep the signed-in persona for the next screenshot.</li>
+</ol>
+<p>To work through the course's pending shots, discover them dynamically and process one at a time (never hardcode the list): <code>screenshots.sh list</code> -&gt; <code>screenshots.sh next</code> -&gt; capture -&gt; <code>screenshots.sh embed</code>. See <a href="reference-github-skills-github-copilot-app-automation-references-missing-screenshots.html">missing-screenshots.md</a>.</p>
+<p>Use:</p>
+<ul>
+<li><a href="reference-github-skills-github-copilot-app-automation-references-screenshot-capture.html">screenshot-capture.md</a> — full method, permissions, and the macOS Spaces constraint</li>
+<li><a href="reference-github-skills-github-copilot-app-automation-references-missing-screenshots.html">missing-screenshots.md</a> — the generic, one-at-a-time capture workflow (shots are discovered dynamically, never hardcoded)</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/screenshots.sh">screenshots.sh</a> — dynamically <code>list</code> / <code>next</code> / <code>embed</code> the chapters' <code>&lt;!-- app-screenshot: ... --&gt;</code> placeholders</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/screenshot-context.py">screenshot-context.py</a> — extracts the course section that defines a screenshot's required state</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/prepare-persona.sh">prepare-persona.sh</a> — launches a new process from a signed-in persona, adds the local repository when it is missing, checks its folder name in the sidebar, and returns the process ID</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/ensure-streamer-mode.swift">ensure-streamer-mode.swift</a> — enables and verifies Streamer Mode before screenshot preparation</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/cleanup-persona.sh">cleanup-persona.sh</a> — stops one exact screenshot process and preserves the signed-in persona</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/launch-persona.sh">launch-persona.sh</a> — low-level launcher used by <code>prepare-persona.sh</code></li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/control-copilot-window.swift">control-copilot-window.swift</a> — sets the 1920x1080-point capture frame and the measured 150% capture zoom (125% on the built-in display) for one exact app process</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/control-copilot-ui.swift">control-copilot-ui.swift</a> — presses one named Accessibility control in an exact app process</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/prepare-copilot-state.swift">prepare-copilot-state.swift</a> — prepares transient states: focus a hover-only control, highlight a menu item, set a field value, dismiss banners, and park the pointer</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/locate-copilot-element.swift">locate-copilot-element.swift</a> — prints the final 1920x1080 coordinates of named controls for callouts, boxes, and crops</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/find-private-identities.swift">find-private-identities.swift</a> — derives profile names and matching personal repository owners without hard-coded identities</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/sanitize-screenshot.sh">sanitize-screenshot.sh</a> — replaces identity text while preserving avatars; caches identities per process because dialogs can hide the sidebar</li>
+<li><a href="reference-github-skills-github-copilot-app-automation-references-app-ui-map.html">app-ui-map.md</a> — sanitized factual UI map (menus, sidebar, views, composer controls), regenerable via <a href="http://map-app.sh">map-app.sh</a></li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/capture-window.sh">capture-window.sh</a> — recommended: process-filtered CoreGraphics window capture + WebP, with <code>--callout</code>, <code>--box</code>, <code>--arrow</code>, and <code>--crop</code></li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/finalize-screenshot.py">finalize-screenshot.py</a> — enforces 1920x1080 output, adds the required 2px <code>#cccccc</code> inside border, and crops</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/hide-window-controls.py">hide-window-controls.py</a> — removes the macOS window buttons and moves the sidebar icon into their place, so screenshots do not show the operating system</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/add-step-callouts.py">add-step-callouts.py</a> — adds ordered red step badges, red highlight boxes, and red arrows to a finalized screenshot</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/find-copilot-window.swift">find-copilot-window.swift</a> — lists on-screen Copilot windows with their window and process IDs</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/map-app.sh">map-app.sh</a> — version-stamped UI map for grounding steps and diffing app updates</li>
+<li><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/capture-copilot-window.sh">capture-copilot-window.sh</a> — older Accessibility-rectangle fallback</li>
+</ul>
+<h3 id="drive-app-work-without-gui-scripting">Drive App Work Without GUI Scripting<a class="heading-link" href="#drive-app-work-without-gui-scripting" aria-label="Link to Drive App Work Without GUI Scripting">#</a></h3>
+<p>Prefer session orchestration:</p>
+<ul>
+<li><code>list_projects</code> to find a project id.</li>
+<li><code>create_session</code> to create a new isolated session.</li>
+<li><code>send_session_message</code> to give that session work.</li>
+<li><code>get_session</code> to inspect path and metadata.</li>
+<li><code>navigate_to</code> only when the user explicitly wants to see the session.</li>
+</ul>
+<p>See <a href="reference-github-skills-github-copilot-app-automation-references-session-orchestration.html">session-orchestration.md</a>.</p>
+<h3 id="use-canvases-for-structured-human-agent-work">Use Canvases for Structured Human-Agent Work<a class="heading-link" href="#use-canvases-for-structured-human-agent-work" aria-label="Link to Use Canvases for Structured Human-Agent Work">#</a></h3>
+<p>For test boards, dashboards, course trackers, or visible state, use canvas surfaces instead of GUI clicking. Canvases are bidirectional and can expose agent-callable actions. See <a href="reference-github-skills-github-copilot-app-automation-references-canvas-and-automation.html">canvas-and-automation.md</a>.</p>
+<h2 id="decision-table">Decision Table<a class="heading-link" href="#decision-table" aria-label="Link to Decision Table">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Best mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learn how sessions behave</td>
+<td>Create separate sessions and compare outputs</td>
+</tr>
+<tr>
+<td>Type/clear a prompt in the desktop UI</td>
+<td>macOS Accessibility <code>Message</code> text area</td>
+</tr>
+<tr>
+<td>Click a named app button</td>
+<td>Accessibility by role/name/action</td>
+</tr>
+<tr>
+<td>Capture a course screenshot</td>
+<td>Accessibility window bounds + <code>screencapture</code> PNG + WebP conversion</td>
+</tr>
+<tr>
+<td>Launch recurring experiments</td>
+<td>App automations/workflows</td>
+</tr>
+<tr>
+<td>Build a visible experiment dashboard</td>
+<td>Canvas extension</td>
+</tr>
+<tr>
+<td>Steer a CLI session away from machine</td>
+<td>Copilot CLI remote control</td>
+</tr>
+<tr>
+<td>Test PR/issue lifecycle</td>
+<td>App session APIs plus GitHub issue/PR tools</td>
+</tr>
+<tr>
+<td>Full native UI regression testing</td>
+<td>Appium Mac2 after explicit setup</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li>GitHub Copilot app overview: <a href="https://docs.github.com/en/copilot/concepts/agents/github-copilot-app">https://docs.github.com/en/copilot/concepts/agents/github-copilot-app</a></li>
+<li>Agent sessions: <a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions">https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions</a></li>
+<li>Canvas extensions: <a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions">https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions</a></li>
+<li>Automations: <a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations">https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations</a></li>
+<li>Copilot CLI remote control: <a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-remote-control">https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-remote-control</a></li>
+<li>Apple UI scripting: <a href="https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/AutomatetheUserInterface.html">https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/AutomatetheUserInterface.html</a></li>
+</ul>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#where-to-run-this">Where to Run This</a><a href="#non-interactive-hidden-session-rule">Non-Interactive / Hidden-Session Rule</a><a href="#operating-model">Operating Model</a><a href="#safety-rules">Safety Rules</a><a href="#known-local-app-facts">Known Local App Facts</a><a href="#known-accessibility-map">Known Accessibility Map</a><a href="#preferred-workflows">Preferred Workflows</a><a href="#decision-table">Decision Table</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

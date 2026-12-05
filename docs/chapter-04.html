@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Skills and Custom Agents · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="04">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav active" href="chapter-04.html" aria-current="page"><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 04</span></div><h1>Skills and Custom Agents</h1><p>Reuse a review checklist and create a genuinely read-only Book App explainer.</p><div class="lesson-meta"><span>60 min estimate</span><span>Specialize</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/04-skills-custom-agents/README.md">View source</a><a href="instructor.html#04">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Distinguish shared instructions, task-specific skills, and an agent&#39;s role and tool limits.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if you could reuse your review checklist instead of typing the same reminders for each task?</strong></p>
+</blockquote>
+<p>Chapter 03 connected a code change to its diff, tests, browser preview, and pull request. This chapter shows how to save parts of that workflow so that you can reuse them. You will start with a <a href="reference-glossary.html#skill">skill</a> that stores review guidance for <code>samples/book-app-web</code>.</p>
+<p>You'll also create a <a href="reference-glossary.html#custom-agent">custom agent</a> that explains the sample without editing it. Skills supply reusable task instructions; custom agents define a role and its available tools. Chapter 05 covers connections to external tools and packaged capabilities.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Choose between repository instructions, a skill, and a custom agent</li>
+<li>Find, update, and use the repository's <code>book-app-reviewer</code> skill</li>
+<li>Create and select a custom agent that can read and explain the sample without editing it</li>
+<li>Apply one skill-guided improvement and validate it with the Chapter 03 workflow</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~60 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>Complete <a href="chapter-03.html">Chapter 03</a>. Use your course fork and the Node.js setup from Chapter 00. You do not need to merge any practice pull requests.</p>
+<h2 id="from-the-studio-a-song-chart-for-the-session">From the Studio: A Song Chart for the Session<a class="heading-link" href="#from-the-studio-a-song-chart-for-the-session" aria-label="Link to From the Studio: A Song Chart for the Session">#</a></h2>
+<p>The players already know their instruments. The bandleader still hands out a chart so everyone plays <em>this</em> song the same way.</p>
+<p><img decoding="async" loading="lazy" src="media/04-skills-custom-agents/assets/song-chart-skills.webp" alt="Song chart analogy for skills in the Copilot app"></p>
+<p>A skill is that chart. It gives the Copilot app instructions for a repeated task. A custom agent is the specialist who follows the chart, with a defined role and the tools needed for the job.</p>
+<p>You still check the result. A chart does not guarantee a good performance.</p>
+<h2 id="core-concepts">Core Concepts<a class="heading-link" href="#core-concepts" aria-label="Link to Core Concepts">#</a></h2>
+<h3 id="choose-the-feature-that-fits-the-task">Choose the Feature That Fits the Task<a class="heading-link" href="#choose-the-feature-that-fits-the-task" aria-label="Link to Choose the Feature That Fits the Task">#</a></h3>
+<p>These features solve different problems. You don't need a custom agent for every skill or a skill for every prompt.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Where it lives</th>
+<th>When it applies</th>
+<th>Example in this chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One-off prompt</td>
+<td>The current conversation</td>
+<td>When you send it</td>
+<td>Ask a single question about the Book App</td>
+</tr>
+<tr>
+<td>Repository instructions</td>
+<td><code>.github/copilot-instructions.md</code></td>
+<td>Across tasks in this project</td>
+<td>Keep the Book App's stack and behavior unchanged</td>
+</tr>
+<tr>
+<td>Skill</td>
+<td><code>.github/skills/&lt;name&gt;/SKILL.md</code></td>
+<td>When the task matches its description or you invoke it</td>
+<td>Update and apply a book-app review checklist</td>
+</tr>
+<tr>
+<td>Custom agent</td>
+<td><code>.github/agents/&lt;name&gt;.agent.md</code></td>
+<td>When you select it with <code>/agent</code> or the agent picker</td>
+<td>Create a read-only book-app explainer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Instructions are the house rules. A skill is the chart for one kind of song. Use a skill when you repeat the same kind of work:</p>
+<img decoding="async" loading="lazy" src="media/04-skills-custom-agents/assets/skill-vs-one-off-prompt.webp" alt="One-off prompt versus skill: a skill is a reusable checklist that lives in the repo and gives the same guidance each time">
+<p>Find skills in the <strong>Customize</strong> view in the sidebar. Select custom agents with <code>/agent</code> or the agent picker in the prompt box.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+<strong>Optional exploration:</strong> After you complete this chapter's exercises, browse the Awesome Copilot directories for examples of community-created <a href="https://awesome-copilot.github.com/agents/">agents</a> and <a href="https://awesome-copilot.github.com/skills/">skills</a>. Before you add or use another customization, review the agent's tools or the skill's instructions.</p>
+</blockquote>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+<strong>Installing external skills:</strong> You can install a skill from outside the repository directly in the app. In <strong>Customize</strong>, select <strong>Add</strong>, then <strong>Install skill…</strong> You can install from a local folder, a ZIP file, a GitHub skill-folder URL, or an HTTPS ZIP link. The app shows a review step before writing anything to your machine, so you can check what the skill includes before it is installed. This is a quick way to try a community skill from the <a href="https://awesome-copilot.github.com/skills/">Awesome Copilot</a> directory without copying files manually.</p>
+</blockquote>
+<blockquote class="admonition important">
+<p><strong class="admonition-title">Important</strong>
+A skill tells Copilot how to approach a task, but its instructions do not enforce what Copilot is allowed to do. For example, a skill that says "review without editing" does not disable file-editing tools. Skills can also include scripts or tell Copilot to use tools, so read unfamiliar skills before enabling them. The course review skill contains instructions only.</p>
+</blockquote>
+<h2 id="create-a-practice-session">Create a Practice Session<a class="heading-link" href="#create-a-practice-session" aria-label="Link to Create a Practice Session">#</a></h2>
+<ol>
+<li>
+<p>Select <strong>Create from</strong> next to your course project.</p>
+</li>
+<li>
+<p>Select <strong>Branches</strong>, then <code>main</code>, to start a session in a new worktree.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Interactive</strong>.</p>
+</li>
+<li>
+<p>Submit the following prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Show this session's branch and worktree path. Confirm that .github/skills/book-app-reviewer/SKILL.md and samples/book-app-web exist here. Do not edit files, commit, or push.
+</code></pre>
+</li>
+</ol>
+<p>Keep this session for all the exercises. When you open a file in your editor, use the session's worktree, not the original clone.</p>
+<p><strong>Expected Output:</strong> The session shows a worktree path separate from your original clone and finds both paths.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+File edits belong to this worktree. Installed tools can have a wider scope and affect other sessions. A new worktree from <code>main</code> will not contain uncommitted edits from this session.</p>
+</blockquote>
+<h2 id="skills-save-a-review-checklist">Skills: Save a Review Checklist<a class="heading-link" href="#skills-save-a-review-checklist" aria-label="Link to Skills: Save a Review Checklist">#</a></h2>
+<p>A skill is a folder with a <code>SKILL.md</code> file. For the Book App, the course includes a review checklist skill at:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">.github/skills/book-app-reviewer/SKILL.md
+</code></pre>
+<p>The file starts with metadata between two <code>---</code> lines. This block is called <strong>YAML frontmatter</strong>. The <code>description</code> helps the Copilot app decide when to load the skill:</p>
+<pre><div class="code-toolbar"><span>markdown</span><button class="copy-button" type="button" aria-label="Copy markdown snippet">Copy</button></div><code class="language-markdown">---
+name: book-app-reviewer
+description: Review changes in samples/book-app-web for accessibility, responsive layout, tests/build validation, and small beginner-safe changes.
+---
+</code></pre>
+<p>The Markdown below the frontmatter contains the instructions. This skill covers the stack, tests, build, accessibility, responsive layout, and change size.</p>
+<p>Repository skills can be shared through Git. Personal skills apply across projects on your machine. See <a href="https://docs.github.com/en/copilot/concepts/agents/about-agent-skills">About agent skills</a> for the supported locations.</p>
+<h3 id="exercise-update-and-use-the-course-skill">Exercise: Update and Use the Course Skill<a class="heading-link" href="#exercise-update-and-use-the-course-skill" aria-label="Link to Exercise: Update and Use the Course Skill">#</a></h3>
+<p>You will add two specific review rules, then use the updated skill. You will not change the sample app yet.</p>
+<p>HTML heading levels (<code>h1</code>, <code>h2</code>, and <code>h3</code>) describe the page structure, not just text size. Text alternatives convey the meaning of images and icons to people who cannot see them. A screen reader can read these alternatives aloud.</p>
+<ol>
+<li>
+<p>Select <strong>Customize</strong> (callout 1), then select the <strong>Installed</strong> tab (callout 2).</p>
+</li>
+<li>
+<p>Set the type filter to <strong>Skills</strong> (callout 3) and search for <code>book-app-reviewer</code>.</p>
+</li>
+<li>
+<p>Confirm that the result shows <strong>Project: copilot-app-for-beginners</strong> and that its toggle is on (callout 4). Ignore the course-authoring skills.</p>
+<p><img decoding="async" loading="lazy" src="media/04-skills-custom-agents/assets/app-customize-skills.webp" alt="Customize Installed tab with callouts for Customize, Installed, the Skills type filter, and the book-app-reviewer result"></p>
+</li>
+<li>
+<p>Return to your chapter session and submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Read @.github/skills/book-app-reviewer/SKILL.md. Explain the frontmatter and summarize the Review focus list. Do not edit files or run checks.
+</code></pre>
+</li>
+<li>
+<p>Submit this bounded edit request:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Edit only @.github/skills/book-app-reviewer/SKILL.md. Append these two items to Review focus:
+
+- Check that headings describe the page structure: one page-level h1, section headings below it, and book titles below the results heading.
+- Check that informative images and icons have text alternatives. Decorative images should use empty alt text, and decorative icons should be hidden from assistive technology.
+
+Keep all existing rules and frontmatter unchanged. Do not edit the sample app, commit, or push.
+</code></pre>
+</li>
+<li>
+<p>Inspect the <strong>Changes</strong> tab. Confirm that only the two rules were added to <code>SKILL.md</code>.</p>
+</li>
+<li>
+<p>Submit <code>/skills reload</code> to load the edited skill.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Plan</strong> and submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use the book-app-reviewer skill to inspect @samples/book-app-web/src. Focus on the results heading, book-title headings, and empty state.
+
+Apply the two rules we added. Propose at most one small improvement and name the files it would affect. If no change is needed, explain why.
+
+List the review rules you applied. Separate code observations from tests or browser checks that still need to run. Do not edit files or run commands.
+</code></pre>
+</li>
+<li>
+<p>Expand the skill activity in the response and confirm that the Copilot app loaded <code>book-app-reviewer</code>. Compare the plan with the rules in the file. Stop before implementation.</p>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The plan cites the added heading or text-alternative rules and points to specific code. In the original sample, the book titles and results heading both use <code>h2</code>. If the Copilot app proposes <code>h3</code> for book titles, its plan must also account for the <code>.book-card h2</code> CSS selector. The plan must not claim that tests or browser checks passed.</p>
+<p><strong>How It Works:</strong> The changed file supplies a reusable checklist. Naming the skill makes your intent explicit. It does not guarantee correct findings. Check the activity and the code, not only the Copilot app's statement that it followed the rules.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+Type <code>/</code> to find available commands. The skill should appear as <code>/book-app-reviewer</code>. A general review prompt can also load a matching skill automatically, so different answers are not proof that one review used a skill and another did not.</p>
+</blockquote>
+<p>The checklist defines how to review the code. Next, you'll define a different role: an agent that can explain code but doesn't have tools to change it.</p>
+<h2 id="custom-agents-define-a-role-and-its-tools">Custom Agents: Define a Role and Its Tools<a class="heading-link" href="#custom-agents-define-a-role-and-its-tools" aria-label="Link to Custom Agents: Define a Role and Its Tools">#</a></h2>
+<p>You don't call one general helper for every repair on a house. You call a plumber, an electrician, or a roofer. Custom agents apply the same idea to code review, testing, security, and documentation: define the role once, then select that agent when you need it.</p>
+<img decoding="async" loading="lazy" src="media/04-skills-custom-agents/assets/hiring-specialists-analogy.webp" alt="A plumber, electrician, and roofer illustrate specialist roles, compared with AI agents for code review, testing, security, and documentation">
+<p>A <strong>custom agent</strong> has a name, instructions, and a set of available tools. A skill supplies a workflow to an agent; a custom agent defines the role that performs work. Custom agents are not a different session mode or necessarily a different AI model.</p>
+<p>For example, a reviewer may need a checklist and test tools. An explainer only needs to read and search files. You will create that smaller role here.</p>
+<p>The agent profile is a Markdown file with YAML frontmatter, like a skill:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Profile part</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>Identifies the agent in the agent picker</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>Describes the agent's purpose</td>
+</tr>
+<tr>
+<td><code>tools</code></td>
+<td>Limits the available tools; <code>read</code> and <code>search</code> allow file inspection without editing or running commands</td>
+</tr>
+<tr>
+<td>Markdown below the frontmatter</td>
+<td>Defines the agent's behavior and answer format</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="exercise-create-a-read-only-book-app-explainer">Exercise: Create a Read-Only Book App Explainer<a class="heading-link" href="#exercise-create-a-read-only-book-app-explainer" aria-label="Link to Exercise: Create a Read-Only Book App Explainer">#</a></h3>
+<ol>
+<li>
+<p>Return to the chapter session in <strong>Interactive</strong> mode. If an agent picker appears below the prompt box, select <strong>Default agent</strong>.</p>
+</li>
+<li>
+<p>Copy the instruction and the complete Markdown block into one message, then send it:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Create .github/agents/book-app-explainer.agent.md with exactly the Markdown below. Create the agents folder if it is missing. If the file exists, show it and stop instead of replacing it. Do not edit other files, commit, or push.
+</code></pre>
+<pre><div class="code-toolbar"><span>markdown</span><button class="copy-button" type="button" aria-label="Copy markdown snippet">Copy</button></div><code class="language-markdown">---
+name: book-app-explainer
+description: Explain the Book App's code and tests to a beginner without changing files.
+tools: ["read", "search"]
+---
+
+Explain files in samples/book-app-web.
+Read the relevant code before answering. Do not guess from file names.
+Use short sentences and define new technical terms.
+Do not edit files, run commands, or use external services.
+Do not claim that tests passed; you can inspect tests but cannot run them.
+
+Structure each answer as:
+1. What it does.
+2. How the data moves, with file paths and function names.
+3. One small example from the current book data.
+4. What the existing tests cover and one useful manual check.
+</code></pre>
+</li>
+<li>
+<p>Inspect the new file in <strong>Changes</strong>. Confirm that <code>tools</code> contains only <code>read</code> and <code>search</code>.</p>
+</li>
+<li>
+<p>Load the new agent. The app loads custom agents when it starts. Wait for active work in all sessions to finish, then quit the GitHub Copilot app and open it again. Closing the window is not the same as quitting the app. Then select this chapter's session in the sidebar.</p>
+</li>
+<li>
+<p>Type <code>/agent</code> in the prompt box.</p>
+</li>
+<li>
+<p>Select <strong>book-app-explainer</strong> from the agent list, then send the completed <code>/agent book-app-explainer</code> command. Confirm that the agent picker below the prompt box shows <code>book-app-explainer</code>. If <code>/agent</code> or the agent is still not listed, follow <a href="#a-changed-skill-or-new-agent-is-missing">A changed skill or new agent is missing</a>, then try again.</p>
+<img decoding="async" loading="lazy" src="media/04-skills-custom-agents/assets/app-custom-agent-picker.webp" alt="The /agent suggestions with book-app-explainer highlighted and its read-only description visible">
+<p>The screenshot shows the selection before the command is sent, so the agent picker still shows <strong>Default agent</strong>. After you send the command, use the live agent picker as the check: it should show <strong>book-app-explainer</strong>. The agent picker appears below the prompt box only when a custom agent is available.</p>
+</li>
+<li>
+<p>With the agent selected, submit:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Explain how @samples/book-app-web/src/App.tsx keeps reading statistics aligned with filtered books. Use the Unread filter as your example. Follow your four-part answer format.
+</code></pre>
+</li>
+<li>
+<p>Compare the answer with <code>App.tsx</code>, <code>ReadingStats.tsx</code>, and the existing tests. Confirm that the agent did not change files or run commands.</p>
+</li>
+<li>
+<p>Use <code>/agent</code> or the agent picker to return to the default agent before the assignment.</p>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The answer traces <code>filters</code> through <code>filterBooks</code> to <code>filteredBooks</code>, then shows how that list reaches <code>ReadingStats</code> and the book cards. It separates test coverage from a suggested manual check. No files change after the profile is created.</p>
+<p><strong>How It Works:</strong> The Markdown defines the role and answer format. The <code>tools</code> list limits available tools; omitting it would allow all available tools. The folder scope in the instructions guides the agent, but it is not a file-system sandbox.</p>
+<p>This agent cannot run the tests or save its own report. That restriction is intentional: match an agent's tools to its task, and add nothing beyond that. Use the default agent when you need those actions.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+After a custom agent finishes its response, it may suggest next steps. These appear as a pre-filled prompt you can review and edit before sending. You can use a suggestion to switch smoothly to another agent or continue the conversation without retyping your intent.</p>
+</blockquote>
+<h3 id="checkpoint">Checkpoint<a class="heading-link" href="#checkpoint" aria-label="Link to Checkpoint">#</a></h3>
+<p>After these exercises, you should have:</p>
+<ul>
+<li>An updated <code>book-app-reviewer</code> skill with your added review rules.</li>
+<li>A <code>book-app-explainer</code> custom-agent profile that limits the agent to read and search tools.</li>
+</ul>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>Skill and custom-agent problems</summary>
+<h3 id="a-changed-skill-or-new-agent-is-missing">A changed skill or new agent is missing<a class="heading-link" href="#a-changed-skill-or-new-agent-is-missing" aria-label="Link to A changed skill or new agent is missing">#</a></h3>
+<p>Confirm that you saved the file in this session's worktree. Check the path and YAML frontmatter. For skills, try <code>/skills reload</code>. For a new agent or a missing reload command, wait for active work in all sessions to finish. Quit and reopen the GitHub Copilot app, then return to the same session. Closing a window is not the same as quitting the app. Do not start from <code>main</code> again to reload uncommitted files.</p>
+<h3 id="generic-advice-from-the-copilot-app">Generic advice from the Copilot app<a class="heading-link" href="#generic-advice-from-the-copilot-app" aria-label="Link to Generic advice from the Copilot app">#</a></h3>
+<p>Invoke the skill from the <code>/</code> menu or name it explicitly. Expand the activity to see whether it loaded. Ask for file-specific evidence and the rules applied. Different wording alone does not show whether the skill worked.</p>
+<h3 id="i-cannot-find-skills-or-custom-agents">I cannot find skills or custom agents<a class="heading-link" href="#i-cannot-find-skills-or-custom-agents" aria-label="Link to I cannot find skills or custom agents">#</a></h3>
+<p>Use the <strong>Customize</strong> view in the sidebar. Custom agents are selected with <code>/agent</code> or the prompt-box agent picker. Labels and available commands can vary by app version.</p>
+<h3 id="the-custom-agent-cannot-run-tests">The custom agent cannot run tests<a class="heading-link" href="#the-custom-agent-cannot-run-tests" aria-label="Link to The custom agent cannot run tests">#</a></h3>
+<p>The example permits only reading and searching. Return to the default agent to run commands. Do not add shell access just to make the read-only exercise work.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>Repository instructions give the Copilot app shared rules for work across a project. Skills provide reusable instructions for specific tasks, such as code review, that the Copilot app can load when needed.</li>
+<li>A custom agent defines a specialist role within the Copilot app, with its own instructions and available tools. Match its tools to its task: an agent that only explains code needs read and search tools, not editing or shell access.</li>
+<li>A skill supplies task guidance, not a permission boundary. The custom agent's tool list limits which actions it can take.</li>
+<li>Don't rely only on the Copilot app's statement that it used a customization or completed a task. Check its activity and results against the files. For code changes, run tests and inspect the app.</li>
+</ol>
+<h2 id="assignment">Assignment<a class="heading-link" href="#assignment" aria-label="Link to Assignment">#</a></h2>
+<p><img decoding="async" loading="lazy" src="media/assets/assignment.webp" alt="Assignment"></p>
+<p>The exercises stopped at review and explanation. Now use one reviewed recommendation to complete the Chapter 03 inner loop.</p>
+<ol>
+<li>
+<p>Stay in the same worktree and use the default agent. Choose the skill's heading recommendation. If the review found no needed change, add a focused test for the current heading structure instead.</p>
+</li>
+<li>
+<p>Set the mode to <strong>Plan</strong>. Type <code>/</code>, select <code>/book-app-reviewer</code>, add your recommendation to this prompt, and submit it:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Plan only the recommendation I select from this chapter. Name the source, CSS, and test files it affects. Preserve filtering, statistics, and the existing design. Include test, build, and browser checks. Do not implement yet.
+</code></pre>
+</li>
+<li>
+<p>While Copilot plans, record a baseline. In the review panel's <strong>Terminal</strong> tab, run these commands from the repository root:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm test -- --run
+npm run build
+</code></pre>
+<p>Note the test count and the build result. Both must pass before you change the app.</p>
+</li>
+<li>
+<p>Review the plan and select <strong>Exit plan mode and I will prompt myself</strong>. If the <strong>Review plan</strong> box stays open, select <strong>Continue</strong>. Confirm that the mode is <strong>Interactive</strong>, then ask the Copilot app to implement only that change, with no unrelated refactoring or new dependencies.</p>
+</li>
+<li>
+<p>Validate the change with the Chapter 03 inner loop:</p>
+<ul>
+<li>Inspect <strong>Changes</strong>, then rerun <code>npm test -- --run</code> and <code>npm run build</code>. Don't weaken existing tests.</li>
+<li>Start the app with <code>npm run dev</code> and open its <strong>Local</strong> URL in the <strong>Browser</strong> tab. Check the headings at a wide and a narrow width. Ask the Copilot app to confirm the rendered heading levels, because appearance alone doesn't show them.</li>
+<li>Search for <code>hobbit</code>, then <code>zzzz-no-match</code>. Confirm that the statistics match each result and that the empty-state message mentions changing the search term, genre, or reading status.</li>
+<li>Stop the development server with <code>Ctrl+C</code>.</li>
+</ul>
+</li>
+<li>
+<p>Ask the default agent to save a short record:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Create samples/book-app-web/docs/chapter-04-review.md. If it exists, update it without removing prior notes.
+
+Record the skill rules applied, the custom agent's role and tool limits, the change made, and only the commands and browser checks that actually ran. If a check was blocked, record why. Change only this document. Do not commit or push.
+</code></pre>
+</li>
+</ol>
+<p><strong>Success Criteria:</strong> Your diff contains the skill update, agent profile, one focused app or test change, and the review record. Tests and the build pass. You can explain the difference between repository instructions, a skill, and a custom agent.</p>
+<p>If you want to keep this work, review the full diff before you use the Chapter 03 pull request workflow. Otherwise, leave it as practice in this worktree. Chapter 05 starts a new session from <code>main</code> and doesn't require these changes to be merged.</p>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>You now have reusable review instructions and a small read-only agent. Both customize how the Copilot app works with your project.</p>
+<p>In Chapter 05, you'll extend what the app can access. You'll connect an MCP server for documentation and install a plugin that supplies a reusable skill.</p>
+<p><strong><a href="chapter-03.html">← Back to Chapter 03</a></strong> | <strong><a href="chapter-05.html">Continue to Chapter 05 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app">Customizing the GitHub Copilot app</a></li>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/about-agent-skills">About agent skills</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/create-custom-agents-for-cli">Creating and using custom agents for Copilot CLI</a></li>
+<li><a href="https://docs.github.com/en/copilot/reference/custom-agents-configuration">Custom-agent configuration and tool aliases</a></li>
+<li><a href="https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands">Slash commands for the GitHub Copilot app</a></li>
+<li><a href="https://awesome-copilot.github.com/agents/">Awesome Copilot agents</a></li>
+<li><a href="https://awesome-copilot.github.com/skills/">Awesome Copilot skills</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Reload skills in the same worktree. For a new agent, wait for active sessions to finish before quitting and reopening the app.</p><button type="button" class="button primary" data-complete-chapter="04" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-03.html"><small>Previous · 03</small>Development and GitHub Workflows</a><a href="chapter-05.html"><small>Next · 05</small>MCP Servers and Plugins <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#from-the-studio-a-song-chart-for-the-session">From the Studio: A Song Chart for the Session</a><a href="#core-concepts">Core Concepts</a><a href="#create-a-practice-session">Create a Practice Session</a><a href="#skills-save-a-review-checklist">Skills: Save a Review Checklist</a><a href="#custom-agents-define-a-role-and-its-tools">Custom Agents: Define a Role and Its Tools</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#assignment">Assignment</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

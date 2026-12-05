@@ -1,0 +1,504 @@
+{
+  "chapters": [
+    {
+      "id": "00",
+      "folder": "00-setup",
+      "title": "Setup",
+      "minutes": [
+        20,
+        20
+      ],
+      "phase": "Prepare",
+      "summary": "Install the app, connect your fork, and prepare the training issues and pull requests.",
+      "outcome": "A connected fork, working tools, and practice scenarios ready for the workshop.",
+      "teach": "Treat setup as a soundcheck. Distinguish the app prompt box from Terminal, and GitHub app sign-in from gh authentication.",
+      "checkpoint": "Confirm the Repository line names the learner's fork before --yes. Check nine labels, five issues, seven branches, and three open PRs.",
+      "caution": "The setup script writes to GitHub. Preview with --dry-run first; never target a production repository.",
+      "handoff": "Setup intentionally uses Current checkout. Chapter 02 must switch the remembered workspace choice back to New worktree.",
+      "assignment": "Readiness checklist"
+    },
+    {
+      "id": "01",
+      "folder": "01-tour-the-app",
+      "title": "Tour the App",
+      "minutes": [
+        30,
+        30
+      ],
+      "phase": "Orient",
+      "summary": "Find the work surfaces and choose a session, mode, and model for the task.",
+      "outcome": "Explain chats versus project sessions, and autonomy versus model effort.",
+      "teach": "Use one read-only question to demonstrate the difference between exploring and editing. Projects is an optional preview feature, not a project session.",
+      "checkpoint": "Ask learners to explain why Fusion is not Autopilot, and why a general chat does not create a worktree.",
+      "caution": "Menus, model choices, preview features, and voice settings vary by app version, platform, plan, and policy.",
+      "handoff": "Keep the default model effort for simple questions; spend attention on scope and evidence rather than model selection.",
+      "assignment": "Read-only app and sample tour"
+    },
+    {
+      "id": "02",
+      "folder": "02-sessions-worktrees-context",
+      "title": "Sessions, Worktrees, and Context",
+      "minutes": [
+        30,
+        30
+      ],
+      "phase": "Isolate",
+      "summary": "Start from a training branch, attach useful context, and validate an empty-state fix.",
+      "outcome": "Identify the branch and worktree, attach @ and # context, and inspect a scoped change.",
+      "teach": "Show the baseline empty state before implementing. Use issue titles rather than assuming seeded numbers are identical for everyone.",
+      "checkpoint": "Search hobbit, then zzzz-no-match. The new empty state must mention changing the search term, genre, or reading status.",
+      "caution": "Worktrees isolate files and branches, not ports or installed tools. Stop the preview before the next exercise.",
+      "handoff": "Do not merge the intentional regression fix into main. The theme-toggle assignment stays local in its own worktree.",
+      "assignment": "Plan and validate a light/dark theme toggle"
+    },
+    {
+      "id": "03",
+      "folder": "03-development-workflows",
+      "title": "Development and GitHub Workflows",
+      "minutes": [
+        75,
+        75
+      ],
+      "phase": "Validate",
+      "summary": "Connect the local development loop to issues, pull requests, feedback, and CI.",
+      "outcome": "Use the diff, tests, build, browser, and GitHub checks as separate evidence.",
+      "teach": "This is the workshop's longest foundational chapter. Demonstrate filtered-stat props first, then case-insensitive search, review feedback, and failing CI.",
+      "checkpoint": "With an empty search, Fantasy + Unread shows only The Night Circus and an unread count of 1. A status-only filter does not expose the stats regression.",
+      "caution": "Start the search exercise from practice-search-case-bug, not an issue session on main. Never weaken a failing test; do not merge the practice search PR.",
+      "handoff": "Distinguish the search-fix PR from the two seeded feedback and failing-check PRs. Stop servers and report only checks actually performed.",
+      "assignment": "One focused UI improvement through both loops"
+    },
+    {
+      "id": "04",
+      "folder": "04-skills-custom-agents",
+      "title": "Skills and Custom Agents",
+      "minutes": [
+        60,
+        60
+      ],
+      "phase": "Specialize",
+      "summary": "Reuse a review checklist and create a genuinely read-only Book App explainer.",
+      "outcome": "Distinguish shared instructions, task-specific skills, and an agent's role and tool limits.",
+      "teach": "Edit the existing reviewer skill before invoking it. An h2-to-h3 recommendation must also account for the CSS selector.",
+      "checkpoint": "Verify skill activity, the two added rules, and the explainer's tools: read and search only. Inspect the four-part answer against the source.",
+      "caution": "Skill instructions are not permissions. The read-only agent cannot run tests; return to the default agent instead of broadening its tools.",
+      "handoff": "Reload skills in the same worktree. For a new agent, wait for active sessions to finish before quitting and reopening the app.",
+      "assignment": "Validate one skill-guided improvement and save its evidence"
+    },
+    {
+      "id": "05",
+      "folder": "05-mcp-plugins",
+      "title": "MCP Servers and Plugins",
+      "minutes": [
+        45,
+        45
+      ],
+      "phase": "Connect",
+      "summary": "Retrieve documentation, compare it locally, and use a packaged guidance skill.",
+      "outcome": "Show tool and source evidence without sending repository content to an external service.",
+      "teach": "The Context7 and Modern Web Guidance exercises are independent. Explain why a nested label does not require htmlFor.",
+      "checkpoint": "Open a returned source and inspect tool activity. Confirm the local label comparison and CSS proposal leave Book App files unchanged.",
+      "caution": "Check for existing connections first. General external queries only; do not bypass policy or claim a blocked integration ran.",
+      "handoff": "Summarize completed and blocked work honestly. Disable only integrations added for the exercise if no longer wanted.",
+      "assignment": "An evidence table, not another code change"
+    },
+    {
+      "id": "06",
+      "folder": "06-canvases",
+      "title": "Canvases",
+      "minutes": [
+        70,
+        90
+      ],
+      "phase": "Make visible",
+      "summary": "Try a community board, then create a shared Session Board and Feature Workbench.",
+      "outcome": "Keep plans, decisions, and real validation evidence visible on a shared surface.",
+      "teach": "Move only one Kanban card to Plan. Start with a shared checklist before the five-stage action workbench.",
+      "checkpoint": "Approve the plan in chat, record baseline before edits, then implement Clear filters. Verify visibility, reset behavior, and final test totals against actual output.",
+      "caution": "Generated canvases vary. Use at most two focused repairs, then the Markdown fallback. Optional screenshots must not block final checks.",
+      "handoff": "The assignment adds Assess between Propose and Plan. GitHub writes are an optional challenge requiring permission; do not merge.",
+      "assignment": "Extend the workbench with evidence-backed assessment"
+    },
+    {
+      "id": "07",
+      "folder": "07-automations",
+      "title": "Automations",
+      "minutes": [
+        50,
+        50
+      ],
+      "phase": "Repeat safely",
+      "summary": "Test a manual read-only report before scheduling it; explore advanced triggers later.",
+      "outcome": "Explain an automation's trigger, prompt, tools, review path, and safe reuse.",
+      "teach": "Check open practice PRs first. Contrast the PR list with a report that explains blockers and the next human action.",
+      "checkpoint": "Compare the report with current PR state. Save exactly one daily hour and inspect Schedule, Next run, and Recent runs.",
+      "caution": "Local runs need an awake computer and running app. Cloud automations are not available for the public course fork; keep that section read-only.",
+      "handoff": "Pause unwanted schedules after practice. The final assignment is one bounded manual read-only automation with inspected run history.",
+      "assignment": "Create and inspect your own manual automation"
+    }
+  ],
+  "pages": [
+    {
+      "path": "reference-github-copilot-instructions.html",
+      "title": "GitHub Copilot instructions",
+      "source": ".github/copilot-instructions.md"
+    },
+    {
+      "path": "reference-github-extensions-release-checklist-readme.html",
+      "title": "Release Checklist Canvas Concept",
+      "source": ".github/extensions/release-checklist/README.md"
+    },
+    {
+      "path": "reference-github-skills-book-app-reviewer-skill.html",
+      "title": "Book App Reviewer",
+      "source": ".github/skills/book-app-reviewer/SKILL.md"
+    },
+    {
+      "path": "reference-github-skills-check-screenshots-content-skill.html",
+      "title": "Check Screenshots Content",
+      "source": ".github/skills/check-screenshots-content/SKILL.md"
+    },
+    {
+      "path": "reference-github-skills-create-svg-image-skill.html",
+      "title": "Create SVG Image (Numbered Step Badge)",
+      "source": ".github/skills/create-svg-image/SKILL.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-app-ui-map.html",
+      "title": "GitHub Copilot app UI Map",
+      "source": ".github/skills/github-copilot-app-automation/references/app-ui-map.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-automation-map.html",
+      "title": "GitHub Copilot app Automation Map",
+      "source": ".github/skills/github-copilot-app-automation/references/automation-map.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-canvas-and-automation.html",
+      "title": "Canvases and Automations",
+      "source": ".github/skills/github-copilot-app-automation/references/canvas-and-automation.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-macos-accessibility.html",
+      "title": "macOS Accessibility Automation",
+      "source": ".github/skills/github-copilot-app-automation/references/macos-accessibility.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-missing-screenshots.html",
+      "title": "Capturing the Course Screenshots",
+      "source": ".github/skills/github-copilot-app-automation/references/missing-screenshots.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-screenshot-capture.html",
+      "title": "Screenshot Capture and WebP Optimization",
+      "source": ".github/skills/github-copilot-app-automation/references/screenshot-capture.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-references-session-orchestration.html",
+      "title": "Session Orchestration",
+      "source": ".github/skills/github-copilot-app-automation/references/session-orchestration.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-samplecodes-session-orchestration-safe-experiment-prompts.html",
+      "title": "Safe Experiment Prompts",
+      "source": ".github/skills/github-copilot-app-automation/sample_codes/session-orchestration/safe-experiment-prompts.md"
+    },
+    {
+      "path": "reference-github-skills-github-copilot-app-automation-skill.html",
+      "title": "GitHub Copilot app Automation",
+      "source": ".github/skills/github-copilot-app-automation/SKILL.md"
+    },
+    {
+      "path": "reference-github-workflows-course-updater.html",
+      "title": "Check for Copilot App Updates",
+      "source": ".github/workflows/course-updater.md"
+    },
+    {
+      "path": "reference-github-workflows-traffic-updater.html",
+      "title": "Collect Weekly Repo Traffic",
+      "source": ".github/workflows/traffic-updater.md"
+    },
+    {
+      "path": "chapter-00.html",
+      "title": "Setup",
+      "source": "00-setup/README.md"
+    },
+    {
+      "path": "chapter-01.html",
+      "title": "Tour the App",
+      "source": "01-tour-the-app/README.md"
+    },
+    {
+      "path": "chapter-02.html",
+      "title": "Sessions, Worktrees, and Context",
+      "source": "02-sessions-worktrees-context/README.md"
+    },
+    {
+      "path": "chapter-03.html",
+      "title": "Development and GitHub Workflows",
+      "source": "03-development-workflows/README.md"
+    },
+    {
+      "path": "chapter-04.html",
+      "title": "Skills and Custom Agents",
+      "source": "04-skills-custom-agents/README.md"
+    },
+    {
+      "path": "chapter-05.html",
+      "title": "MCP Servers and Plugins",
+      "source": "05-mcp-plugins/README.md"
+    },
+    {
+      "path": "chapter-06.html",
+      "title": "Canvases",
+      "source": "06-canvases/README.md"
+    },
+    {
+      "path": "chapter-07.html",
+      "title": "Automations",
+      "source": "07-automations/README.md"
+    },
+    {
+      "path": "reference-appendices-git-worktrees.html",
+      "title": "Git Worktrees",
+      "source": "appendices/git-worktrees.md"
+    },
+    {
+      "path": "reference-appendices-training-github-scenarios.html",
+      "title": "Training GitHub Scenarios",
+      "source": "appendices/training-github-scenarios.md"
+    },
+    {
+      "path": "reference-appendices-troubleshooting-reference.html",
+      "title": "Troubleshooting Reference",
+      "source": "appendices/troubleshooting-reference.md"
+    },
+    {
+      "path": "reference-codeofconduct.html",
+      "title": "Code of Conduct",
+      "source": "CODE_OF_CONDUCT.md"
+    },
+    {
+      "path": "reference-contributing.html",
+      "title": "Contributing",
+      "source": "CONTRIBUTING.md"
+    },
+    {
+      "path": "reference-glossary.html",
+      "title": "Glossary",
+      "source": "GLOSSARY.md"
+    },
+    {
+      "path": "course.html",
+      "title": "GitHub Copilot app for Beginners",
+      "source": "README.md"
+    },
+    {
+      "path": "reference-samples-app-course-issues.html",
+      "title": "Book App Web Course Issues",
+      "source": "samples/app-course-issues.md"
+    },
+    {
+      "path": "reference-samples-app-course-pr-scenarios.html",
+      "title": "Book App Web PR Scenarios",
+      "source": "samples/app-course-pr-scenarios.md"
+    },
+    {
+      "path": "reference-samples-book-app-web-readme.html",
+      "title": "Book App Web",
+      "source": "samples/book-app-web/README.md"
+    },
+    {
+      "path": "reference-security.html",
+      "title": "Security",
+      "source": "SECURITY.md"
+    },
+    {
+      "path": "reference-support.html",
+      "title": "Support",
+      "source": "SUPPORT.md"
+    }
+  ],
+  "slides": 103,
+  "sources": [
+    ".git",
+    ".gitattributes",
+    ".github/aw/actions-lock.json",
+    ".github/copilot-instructions.md",
+    ".github/dependabot.yml",
+    ".github/extensions/release-checklist/README.md",
+    ".github/ISSUE_TEMPLATE/bug-report.yml",
+    ".github/ISSUE_TEMPLATE/feature-request.yml",
+    ".github/scripts/setup-training-scenarios.js",
+    ".github/skills/book-app-reviewer/SKILL.md",
+    ".github/skills/check-screenshots-content/sample_codes/list-app-screenshots.sh",
+    ".github/skills/check-screenshots-content/SKILL.md",
+    ".github/skills/create-svg-image/sample_codes/create-svg-badge.sh",
+    ".github/skills/create-svg-image/SKILL.md",
+    ".github/skills/github-copilot-app-automation/references/app-ui-map.md",
+    ".github/skills/github-copilot-app-automation/references/automation-map.md",
+    ".github/skills/github-copilot-app-automation/references/canvas-and-automation.md",
+    ".github/skills/github-copilot-app-automation/references/macos-accessibility.md",
+    ".github/skills/github-copilot-app-automation/references/missing-screenshots.md",
+    ".github/skills/github-copilot-app-automation/references/screenshot-capture.md",
+    ".github/skills/github-copilot-app-automation/references/session-orchestration.md",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/add-step-callouts.py",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/capture-copilot-window.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/capture-window.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/cleanup-persona.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/control-copilot-ui.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/control-copilot-window.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/ensure-streamer-mode.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/finalize-screenshot.py",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/find-copilot-window.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/find-message-composer.applescript",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/find-private-identities.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/hide-window-controls.py",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/launch-persona.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/locate-copilot-element.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/map-app.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/prepare-copilot-state.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/prepare-persona.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/probe-readonly.applescript",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/sanitize-screenshot.py",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/sanitize-screenshot.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/screenshot-context.py",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/screenshots.sh",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/setup-copilot-persona.swift",
+    ".github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/type-and-clear-draft.applescript",
+    ".github/skills/github-copilot-app-automation/sample_codes/session-orchestration/safe-experiment-prompts.md",
+    ".github/skills/github-copilot-app-automation/SKILL.md",
+    ".github/uvs.csv",
+    ".github/views.csv",
+    ".github/workflows/book-app-web.yml",
+    ".github/workflows/course-updater.lock.yml",
+    ".github/workflows/course-updater.md",
+    ".github/workflows/traffic-updater.lock.yml",
+    ".github/workflows/traffic-updater.md",
+    ".gitignore",
+    "00-setup/assets/app-add-project.webp",
+    "00-setup/assets/app-current-checkout-workspace-selector.webp",
+    "00-setup/assets/app-sign-in.webp",
+    "00-setup/assets/chapter-header.svg",
+    "00-setup/assets/studio-setup-soundcheck.webp",
+    "00-setup/README.md",
+    "01-tour-the-app/assets/app-automations-page.webp",
+    "01-tour-the-app/assets/app-copilot-fusion-options.webp",
+    "01-tour-the-app/assets/app-customize-page.webp",
+    "01-tour-the-app/assets/app-dashboards-page.webp",
+    "01-tour-the-app/assets/app-enable-projects.webp",
+    "01-tour-the-app/assets/app-issues-page.webp",
+    "01-tour-the-app/assets/app-new-page.webp",
+    "01-tour-the-app/assets/app-new-project.webp",
+    "01-tour-the-app/assets/app-project-automations.webp",
+    "01-tour-the-app/assets/app-project-library.webp",
+    "01-tour-the-app/assets/app-projects-page.webp",
+    "01-tour-the-app/assets/app-pull-requests-page.webp",
+    "01-tour-the-app/assets/app-quick-chat.webp",
+    "01-tour-the-app/assets/app-sessions-and-chats.webp",
+    "01-tour-the-app/assets/app-settings.webp",
+    "01-tour-the-app/assets/chapter-header.svg",
+    "01-tour-the-app/assets/editor-vs-app.webp",
+    "01-tour-the-app/assets/producer-control-room-modes.webp",
+    "01-tour-the-app/assets/session-mode-decision-ladder.webp",
+    "01-tour-the-app/README.md",
+    "02-sessions-worktrees-context/assets/app-book-app-empty-state-before.webp",
+    "02-sessions-worktrees-context/assets/app-chronicle-standup-output.webp",
+    "02-sessions-worktrees-context/assets/app-context-information.webp",
+    "02-sessions-worktrees-context/assets/app-create-from-icon.webp",
+    "02-sessions-worktrees-context/assets/app-plan-from-issue.webp",
+    "02-sessions-worktrees-context/assets/app-where-sessions-run.webp",
+    "02-sessions-worktrees-context/assets/chapter-header.svg",
+    "02-sessions-worktrees-context/assets/one-repo-many-worktrees.webp",
+    "02-sessions-worktrees-context/assets/recording-booths-worktrees.webp",
+    "02-sessions-worktrees-context/README.md",
+    "03-development-workflows/assets/app-filter-repo.webp",
+    "03-development-workflows/assets/app-issue-new-session.webp",
+    "03-development-workflows/assets/app-issues-filtered.webp",
+    "03-development-workflows/assets/app-pick-and-polish.webp",
+    "03-development-workflows/assets/app-pr-failing-check.webp",
+    "03-development-workflows/assets/app-pr-review-comment.webp",
+    "03-development-workflows/assets/app-workspace-panel.webp",
+    "03-development-workflows/assets/chapter-header.svg",
+    "03-development-workflows/assets/context-layers.webp",
+    "03-development-workflows/assets/development-loop.webp",
+    "03-development-workflows/assets/human-judgment-loop.webp",
+    "03-development-workflows/assets/issue-to-merged-pr.webp",
+    "03-development-workflows/assets/producer-review-desk-github.webp",
+    "03-development-workflows/assets/record-playback-retake-loop.webp",
+    "03-development-workflows/README.md",
+    "04-skills-custom-agents/assets/app-custom-agent-picker.webp",
+    "04-skills-custom-agents/assets/app-customize-skills.webp",
+    "04-skills-custom-agents/assets/chapter-header.svg",
+    "04-skills-custom-agents/assets/hiring-specialists-analogy.webp",
+    "04-skills-custom-agents/assets/skill-vs-one-off-prompt.webp",
+    "04-skills-custom-agents/assets/song-chart-skills.webp",
+    "04-skills-custom-agents/README.md",
+    "05-mcp-plugins/assets/app-context7-configuration.webp",
+    "05-mcp-plugins/assets/app-customize-mcp.webp",
+    "05-mcp-plugins/assets/app-customize-plugins.webp",
+    "05-mcp-plugins/assets/browser-extensions-analogy.webp",
+    "05-mcp-plugins/assets/chapter-header.svg",
+    "05-mcp-plugins/assets/extending-copilot-app.webp",
+    "05-mcp-plugins/assets/least-tool-principle.webp",
+    "05-mcp-plugins/README.md",
+    "06-canvases/assets/app-create-canvas-command.webp",
+    "06-canvases/assets/app-create-canvas-screenshot.webp",
+    "06-canvases/assets/app-feature-workbench-baseline.webp",
+    "06-canvases/assets/app-feature-workbench-browser-validation.webp",
+    "06-canvases/assets/app-feature-workbench-implement.webp",
+    "06-canvases/assets/app-feature-workbench-plan.webp",
+    "06-canvases/assets/app-feature-workbench-propose.webp",
+    "06-canvases/assets/app-feature-workbench-validate.webp",
+    "06-canvases/assets/app-open-repo-issues-canvas.webp",
+    "06-canvases/assets/app-repo-issues-kanban.webp",
+    "06-canvases/assets/arrangement-board-canvas.webp",
+    "06-canvases/assets/chapter-header.svg",
+    "06-canvases/assets/chat-vs-canvas.webp",
+    "06-canvases/assets/human-agent-shared-surface.webp",
+    "06-canvases/assets/session-board-collaboration.webp",
+    "06-canvases/assets/session-plan-validation-board.webp",
+    "06-canvases/README.md",
+    "07-automations/assets/app-automation-cloud-tools.webp",
+    "07-automations/assets/app-automation-new-triggers-scrolled.webp",
+    "07-automations/assets/app-automation-new-triggers.webp",
+    "07-automations/assets/app-automation-schedule.webp",
+    "07-automations/assets/app-new-automation.webp",
+    "07-automations/assets/automation-trigger-to-run.webp",
+    "07-automations/assets/chapter-header.svg",
+    "07-automations/assets/local-vs-cloud-automations.webp",
+    "07-automations/assets/manual-first-path.webp",
+    "07-automations/assets/sequencer-automation.webp",
+    "07-automations/README.md",
+    "appendices/git-worktrees.md",
+    "appendices/training-github-scenarios.md",
+    "appendices/troubleshooting-reference.md",
+    "assets/app-github-copilot-app.webp",
+    "assets/assignment.webp",
+    "assets/copilot-family-comparison.webp",
+    "assets/github-copilot-app-for-beginners.webp",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "GLOSSARY.md",
+    "LICENSE",
+    "README.md",
+    "samples/app-course-issues.md",
+    "samples/app-course-pr-scenarios.md",
+    "samples/book-app-web/index.html",
+    "samples/book-app-web/package-lock.json",
+    "samples/book-app-web/package.json",
+    "samples/book-app-web/README.md",
+    "samples/book-app-web/src/App.tsx",
+    "samples/book-app-web/src/components/BookCard.tsx",
+    "samples/book-app-web/src/components/BookFilters.tsx",
+    "samples/book-app-web/src/components/ReadingStats.tsx",
+    "samples/book-app-web/src/data/books.ts",
+    "samples/book-app-web/src/main.tsx",
+    "samples/book-app-web/src/styles/app.css",
+    "samples/book-app-web/src/tests/filtering.test.tsx",
+    "samples/book-app-web/src/tests/stats.test.tsx",
+    "samples/book-app-web/tsconfig.json",
+    "SECURITY.md",
+    "SUPPORT.md"
+  ]
+}

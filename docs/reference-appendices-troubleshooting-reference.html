@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Troubleshooting Reference · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>appendices/troubleshooting-reference.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/appendices/troubleshooting-reference.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div><article class="markdown-body"><h1 id="troubleshooting-reference">Troubleshooting Reference<a class="heading-link" href="#troubleshooting-reference" aria-label="Link to Troubleshooting Reference">#</a></h1>
+<p>Use this reference when you get stuck. Start with the related chapter, then check the symptom and next action.</p>
+<h2 id="chapter-00-setup">Chapter 00: Setup<a class="heading-link" href="#chapter-00-setup" aria-label="Link to Chapter 00: Setup">#</a></h2>
+<p>Related chapter: <a href="chapter-00.html">00 Setup</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sign-in fails</td>
+<td>Account, network, SSO, or GitHub Enterprise Cloud sign-in issue</td>
+<td>Confirm the account, browser sign-in, and network access. If your organization uses <code>*.ghe.com</code>, select <strong>Sign in to GitHub Enterprise Cloud</strong></td>
+</tr>
+<tr>
+<td>App access is unavailable</td>
+<td>Copilot plan, own model provider, or organization policy</td>
+<td>Confirm a Copilot plan or a configured model provider. For Business or Enterprise, confirm the <strong>GitHub Copilot app</strong> policy is enabled (it is separate from the Copilot CLI policy)</td>
+</tr>
+<tr>
+<td>Git is not detected</td>
+<td>Git is missing or not on PATH</td>
+<td>Install Git and restart the app</td>
+</tr>
+<tr>
+<td>On Windows, <code>npm</code> fails because running scripts is disabled</td>
+<td>PowerShell's execution policy blocks <code>npm.ps1</code></td>
+<td>Use <code>npm.cmd</code> in place of <code>npm</code>. For another fix, open the Windows section in <a href="chapter-00.html#check-your-tools-in-terminal">Check your tools in Terminal</a></td>
+</tr>
+<tr>
+<td>Repository does not appear</td>
+<td>Repository access or picker filter</td>
+<td>Check account access, organization membership, repository permissions, and whether to add a local folder, GitHub repo, or URL</td>
+</tr>
+<tr>
+<td>A chat cannot summarize the repo</td>
+<td>Repo not connected or context is too broad</td>
+<td>Reconnect the project and ask for a small overview of the course repo</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-01-tour-the-app">Chapter 01: Tour the App<a class="heading-link" href="#chapter-01-tour-the-app" aria-label="Link to Chapter 01: Tour the App">#</a></h2>
+<p>Related chapter: <a href="chapter-01.html">01 Tour the App</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unsure which mode to use</td>
+<td>Modes sound like skill levels</td>
+<td>Use Chats for exploration, Plan when you want an approach first, Interactive when you want to steer each step, and Autopilot for a clear low-risk task</td>
+</tr>
+<tr>
+<td>Responses are slow or costly</td>
+<td>Model, reasoning effort, or context is larger than needed</td>
+<td>Lower reasoning effort for simple tasks and attach only useful context</td>
+</tr>
+<tr>
+<td>Settings look different from screenshots</td>
+<td>App version or platform difference</td>
+<td>Check the app version. Labels and layout can vary by version and platform</td>
+</tr>
+<tr>
+<td>Voice dictation does not work</td>
+<td>Microphone permission or local transcription model</td>
+<td>Check OS microphone permission, voice settings, downloaded model, shortcut, and language support</td>
+</tr>
+<tr>
+<td>Keyboard shortcut is missing</td>
+<td>Platform or app version difference</td>
+<td>Open Help or settings and use the shortcut list for the installed version</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-02-sessions-worktrees-and-context">Chapter 02: Sessions, Worktrees, and Context<a class="heading-link" href="#chapter-02-sessions-worktrees-and-context" aria-label="Link to Chapter 02: Sessions, Worktrees, and Context">#</a></h2>
+<p>Related chapter: <a href="chapter-02.html">02 Sessions, Worktrees, and Context</a> and <a href="reference-appendices-git-worktrees.html">Git Worktrees</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Session edits appear in an unexpected folder</td>
+<td>Worktree path or branch confusion</td>
+<td>Check the session details, branch name, and worktree path in the app</td>
+</tr>
+<tr>
+<td>Worktree is missing</td>
+<td>Folder was moved or deleted manually</td>
+<td>Prefer app cleanup. If already deleted, close the session and recreate the work from the branch or PR if available</td>
+</tr>
+<tr>
+<td>Two sessions conflict</td>
+<td>They edited the same files or shared resources</td>
+<td>Pause one session, compare diffs, and decide which branch is the source of truth</td>
+</tr>
+<tr>
+<td>Web server fails to start</td>
+<td>Port already in use</td>
+<td>Stop the unused server or run the second session on another port, such as <code>5174</code></td>
+</tr>
+<tr>
+<td>Session differs from main checkout</td>
+<td>Dependencies, branch contents, environment, or generated files differ</td>
+<td>Run install and validation commands in the session worktree</td>
+</tr>
+<tr>
+<td>Context is noisy</td>
+<td>Too many files or broad prompts</td>
+<td>Use focused <code>@</code> file or folder references and smaller tasks</td>
+</tr>
+<tr>
+<td>Responses include too much unrelated detail</td>
+<td>App-wide instructions or context are noisy</td>
+<td>Keep <strong>Settings → Sessions</strong> app instructions short and attach only relevant files</td>
+</tr>
+<tr>
+<td>Branch names are hard to recognize</td>
+<td>Branch prefix is not configured</td>
+<td>Set a project or app branch prefix that identifies GitHub Copilot app sessions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-03-development-and-github-workflows">Chapter 03: Development and GitHub Workflows<a class="heading-link" href="#chapter-03-development-and-github-workflows" aria-label="Link to Chapter 03: Development and GitHub Workflows">#</a></h2>
+<p>Related chapter: <a href="chapter-03.html">03 Development and GitHub Workflows</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tests fail only in one session</td>
+<td>Dependency or branch mismatch</td>
+<td>Reinstall dependencies in that worktree and check branch contents</td>
+</tr>
+<tr>
+<td>Browser preview does not update</td>
+<td>Dev server, hot reload, or wrong port</td>
+<td>Restart the server in the correct worktree and confirm the browser URL</td>
+</tr>
+<tr>
+<td>Diff is hard to trust</td>
+<td>Too many unrelated changes</td>
+<td>Ask the agent to explain the diff, then split or revert unrelated edits</td>
+</tr>
+<tr>
+<td>Pick &amp; Polish changes hurt accessibility</td>
+<td>Visual update changed contrast, layout, or labels</td>
+<td>Review with accessibility goals and rerun tests or manual checks</td>
+</tr>
+<tr>
+<td>Issue or PR is missing from the Issues or Pull requests view</td>
+<td>Wrong tab, query filter, or permissions</td>
+<td>Check the selected tab and the query's <code>repo:</code> term, check repository access, and confirm assignment or review request</td>
+</tr>
+<tr>
+<td>Cannot push a branch</td>
+<td>No write access to upstream</td>
+<td>Use a fork or a repository where you have write access</td>
+</tr>
+<tr>
+<td>CI fails but local tests pass</td>
+<td>Different environment, secrets, or branch protection</td>
+<td>Read the failing check log and compare Node version, commands, and secrets</td>
+</tr>
+<tr>
+<td>PR remains blocked</td>
+<td>Required reviews, checks, branch protection, or conflicts</td>
+<td>Triage in this order: failing checks, merge conflicts, required reviews, stale reviews, branch rules</td>
+</tr>
+<tr>
+<td>Agent Merge is unavailable</td>
+<td>Policy, permissions, or repository settings</td>
+<td>Treat Agent Merge as advanced and use manual review or merge flow instead</td>
+</tr>
+<tr>
+<td>Parallel sessions duplicate work or collide</td>
+<td>Tasks were not independent, or branches touched the same files</td>
+<td>Pause, compare diffs, assign one session as the source of truth, and resolve conflicts manually</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-04-skills-and-custom-agents">Chapter 04: Skills and Custom Agents<a class="heading-link" href="#chapter-04-skills-and-custom-agents" aria-label="Link to Chapter 04: Skills and Custom Agents">#</a></h2>
+<p>Related chapter: <a href="chapter-04.html">04 Skills and Custom Agents</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copilot ignores project style</td>
+<td>Instructions are missing or too broad</td>
+<td>Put stable project guidance in <code>.github/copilot-instructions.md</code></td>
+</tr>
+<tr>
+<td>Skill does not seem to apply</td>
+<td>Skill location, metadata, or prompt mismatch</td>
+<td>Check <code>.github/skills/.../SKILL.md</code> and prompt for the skill's purpose. In the app, open <strong>Customize → Installed</strong>, set the type filter to <strong>Skills</strong>, and look for <strong>Project:</strong> under the skill name</td>
+</tr>
+<tr>
+<td>Cannot find Skills or Custom Agents</td>
+<td>Looking in Settings instead of the relevant picker</td>
+<td>Open <strong>Customize → Installed</strong> and set the type filter to <strong>Skills</strong>. Use <code>/agent</code> or the prompt-box agent picker for custom agents</td>
+</tr>
+<tr>
+<td>New custom agent is missing</td>
+<td>Profile saved outside the worktree or not reloaded</td>
+<td>Check <code>.github/agents/book-app-explainer.agent.md</code> in the current worktree. Follow the chapter's same-session restart instructions</td>
+</tr>
+<tr>
+<td>Custom agent cannot run tests</td>
+<td>The explainer has read and search tools only</td>
+<td>Return to the default agent; don't broaden the explainer's tools</td>
+</tr>
+<tr>
+<td>Agent has too many tools</td>
+<td>Toolset adds noise and risk</td>
+<td>Disable tools not needed for the task</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-05-mcp-servers-and-plugins">Chapter 05: MCP Servers and Plugins<a class="heading-link" href="#chapter-05-mcp-servers-and-plugins" aria-label="Link to Chapter 05: MCP Servers and Plugins">#</a></h2>
+<p>Related chapter: <a href="chapter-05.html">05 MCP Servers and Plugins</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cannot find MCP or Plugins in Settings</td>
+<td>Customization is in the sidebar</td>
+<td>Open <strong>Customize</strong>, then set the type filter to <strong>MCP</strong> or <strong>Plugins</strong></td>
+</tr>
+<tr>
+<td>MCP server fails</td>
+<td>Authentication, network, or policy issue</td>
+<td>Check connection status, URL, credentials, and organization policy. Don't put credentials in prompts or repository files</td>
+</tr>
+<tr>
+<td>Plugin capability is missing</td>
+<td>Plugin disabled or its skill hasn't loaded</td>
+<td>Check <strong>Plugins</strong> on the <strong>Customize → Installed</strong> tab, run <code>/skills reload</code>, and look for a plugin-prefixed skill name. Follow the chapter's restart instructions if needed</td>
+</tr>
+<tr>
+<td>Agent cannot use an integration</td>
+<td>Read-only explainer is still selected or tool access is blocked</td>
+<td>If an agent picker appears below the prompt box, select <strong>Default agent</strong>. Then check approvals and policy</td>
+</tr>
+<tr>
+<td>Integration is blocked by policy</td>
+<td>Installation or external access isn't permitted</td>
+<td>Read the example and expected output, record the limitation, and continue without changing policy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-06-canvases">Chapter 06: Canvases<a class="heading-link" href="#chapter-06-canvases" aria-label="Link to Chapter 06: Canvases">#</a></h2>
+<p>Related chapter: <a href="chapter-06.html">06 Canvases</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Canvas does not open</td>
+<td><code>/create-canvas</code> missing, or extension syntax, dependency, or reload issue</td>
+<td>Retry <code>/create-canvas</code>, or keep the same board as markdown in the session</td>
+</tr>
+<tr>
+<td>Canvas state looks stale</td>
+<td>Stored state and visible UI are out of sync</td>
+<td>Refresh the canvas or rerun the action that updates state</td>
+</tr>
+<tr>
+<td>Agent action fails</td>
+<td>Capability name or input schema mismatch</td>
+<td>Check the action name, required fields, and stored state</td>
+</tr>
+<tr>
+<td>Workbench action stays disabled</td>
+<td>A screenshot or browser check could not run and the canvas treats it as required</td>
+<td>Use the <strong>An action stays disabled</strong> repair prompt in Exercise 3</td>
+</tr>
+<tr>
+<td>Action shows an error after evidence is recorded</td>
+<td>The canvas waits for a matching chat reply</td>
+<td>Use the <strong>An action shows an error after its work is done</strong> repair prompt in Exercise 3</td>
+</tr>
+<tr>
+<td>Canvas contains private content</td>
+<td>Shared surface was used like private notes</td>
+<td>Remove secrets, private repository details, and customer data from the canvas</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chapter-07-automations">Chapter 07: Automations<a class="heading-link" href="#chapter-07-automations" aria-label="Link to Chapter 07: Automations">#</a></h2>
+<p>Related chapter: <a href="chapter-07.html">07 Automations</a></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manual automation does not run</td>
+<td>App, project, or tool dependency is unavailable</td>
+<td>Confirm the app is open, the project exists, and required tools are installed</td>
+</tr>
+<tr>
+<td>Schedule does not run</td>
+<td>Local machine asleep or cloud setting unavailable</td>
+<td>Use manual run for beginner exercises or verify cloud automation prerequisites</td>
+</tr>
+<tr>
+<td>Cloud automation is unavailable</td>
+<td>Policy, billing, repository, or permission issue</td>
+<td>Treat it as advanced, read the optional section, and continue with local automations</td>
+</tr>
+<tr>
+<td>Issue trigger fires too often</td>
+<td>Trigger is too broad</td>
+<td>Narrow the repository, labels, issue query, or tool permissions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="general-rule">General rule<a class="heading-link" href="#general-rule" aria-label="Link to General rule">#</a></h2>
+<p>If the agent says a task is complete, still inspect the evidence. A good course workflow ends with visible validation: the diff, tests, build, browser preview, PR checks, or review result.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#chapter-00-setup">Chapter 00: Setup</a><a href="#chapter-01-tour-the-app">Chapter 01: Tour the App</a><a href="#chapter-02-sessions-worktrees-and-context">Chapter 02: Sessions, Worktrees, and Context</a><a href="#chapter-03-development-and-github-workflows">Chapter 03: Development and GitHub Workflows</a><a href="#chapter-04-skills-and-custom-agents">Chapter 04: Skills and Custom Agents</a><a href="#chapter-05-mcp-servers-and-plugins">Chapter 05: MCP Servers and Plugins</a><a href="#chapter-06-canvases">Chapter 06: Canvases</a><a href="#chapter-07-automations">Chapter 07: Automations</a><a href="#general-rule">General rule</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

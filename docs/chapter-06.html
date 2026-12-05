@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Canvases · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="06">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav active" href="chapter-06.html" aria-current="page"><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 06</span></div><h1>Canvases</h1><p>Try a community board, then create a shared Session Board and Feature Workbench.</p><div class="lesson-meta"><span>70–90 min estimate</span><span>Make visible</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/06-canvases/README.md">View source</a><a href="instructor.html#06">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Keep plans, decisions, and real validation evidence visible on a shared surface.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if you and the agent shared a real-time progress board instead of a buried chat thread?</strong></p>
+</blockquote>
+<p>Chapter 05 introduced MCP servers and plugins. Now you'll use a canvas extension, which can be installed through a plugin or created for your own workflow.</p>
+<p>Chat works well for questions and discussion. But once a session is doing real work, a long chat thread gets hard to scan. A <strong>canvas</strong> is a shared board in the side panel that you and the agent can both see and update. You create one with <code>/create-canvas</code> and a description of the board you want.</p>
+<p>In this chapter, you'll try a community canvas, then build a session board and a Feature Workbench that keep plan steps, validation checks, and notes visible.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Explain when a canvas works better than a long chat thread</li>
+<li>Install and try a community canvas from a plugin</li>
+<li>Create your own canvases with <code>/create-canvas</code></li>
+<li>Keep plan state and validation evidence visible on a canvas</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~70-90 minutes</p>
+</blockquote>
+<hr>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>Complete <a href="chapter-05.html">Chapter 05</a> so you know how to install and review a plugin.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+Exercise 1 installs a community plugin. Enterprise-managed settings can restrict which plugins and marketplaces are available. If you cannot install the plugin, read Exercise 1 and continue to Exercise 2.</p>
+</blockquote>
+<p>Prepare a session and confirm that the sample app is ready:</p>
+<ol>
+<li>
+<p>Use <strong>Create from</strong> &gt; <strong>Branches</strong> &gt; <code>main</code> to start a new worktree session for the course repository. Select <strong>Interactive</strong> mode. If an agent picker appears below the prompt box, select <strong>Default agent</strong>.</p>
+</li>
+<li>
+<p>In the review panel's <strong>Terminal</strong> tab, run the following commands from the worktree's repository root:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm test -- --run
+npm run build
+</code></pre>
+</li>
+</ol>
+<p>All three commands should finish without errors. Note the test totals. Your canvas will use them as its baseline.</p>
+<hr>
+<h2 id="from-the-studio-the-bands-arrangement-board">From the Studio: The Band's Arrangement Board<a class="heading-link" href="#from-the-studio-the-bands-arrangement-board" aria-label="Link to From the Studio: The Band's Arrangement Board">#</a></h2>
+<p>Imagine a band planning a song. They could argue their options in a long group chat, where decisions get buried, or they could use a shared arrangement board to keep everything visible and organized.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/arrangement-board-canvas.webp" alt="Arrangement board analogy for canvases"></p>
+<p>A canvas is the app's arrangement board for human-agent work.</p>
+<hr>
+<h2 id="core-concepts">Core Concepts<a class="heading-link" href="#core-concepts" aria-label="Link to Core Concepts">#</a></h2>
+<h3 id="a-canvas-is-a-shared-control-panel">A Canvas Is a Shared Control Panel<a class="heading-link" href="#a-canvas-is-a-shared-control-panel" aria-label="Link to A Canvas Is a Shared Control Panel">#</a></h3>
+<p>A canvas is <strong>bidirectional</strong>: you and the agent can both change the same board. For example:</p>
+<ol>
+<li>GitHub Copilot adds plan steps to the board.</li>
+<li>You uncheck a step or write "pause before edits" in the notes.</li>
+<li>GitHub Copilot continues from <em>your</em> update, not from a buried chat sentence.</li>
+</ol>
+<img decoding="async" loading="lazy" src="media/06-canvases/assets/human-agent-shared-surface.webp" alt="You and the agent share one canvas. You use UI controls, the agent uses actions such as get, add, and move, and both sides can change the same board.">
+<details>
+<summary>Terms used in the exercises</summary>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent-callable action</td>
+<td>An action that the canvas gives the agent, such as updating a checklist item. In Exercise 3, each canvas button also asks the agent to do work, such as running tests</td>
+</tr>
+<tr>
+<td>User scope</td>
+<td>The canvas is available to you across projects and is not committed to this repository</td>
+</tr>
+<tr>
+<td>Local-only UI</td>
+<td>A control that changes only what you see and does not tell the agent about the change</td>
+</tr>
+<tr>
+<td>Event</td>
+<td>A recorded state change, such as a plan being approved</td>
+</tr>
+<tr>
+<td>Polling</td>
+<td>Checking at intervals for a state change</td>
+</tr>
+<tr>
+<td>Timeout</td>
+<td>The maximum time an action can run before it stops</td>
+</tr>
+</tbody>
+</table></div>
+<p>You do not need to write extension code in this chapter. These terms help you understand the detailed prompt in a later exercise and diagnose a generated canvas.</p>
+</details>
+<h3 id="built-in-work-surfaces-come-first">Built-In Work Surfaces Come First<a class="heading-link" href="#built-in-work-surfaces-come-first" aria-label="Link to Built-In Work Surfaces Come First">#</a></h3>
+<p>The <strong>Plan</strong>, <strong>Terminal</strong>, <strong>Browser</strong>, and <strong>Changes</strong> panels that you used in earlier chapters come with every session. A canvas adds one more surface that you design for the task.</p>
+<h3 id="when-to-use-a-canvas">When to Use a Canvas<a class="heading-link" href="#when-to-use-a-canvas" aria-label="Link to When to Use a Canvas">#</a></h3>
+<p>Use chat for a quick answer to a short task. Use a canvas when the work has state to keep visible, steps that repeat, or controls that you and the agent both use.</p>
+<img decoding="async" loading="lazy" src="media/06-canvases/assets/chat-vs-canvas.webp" alt="Chat versus canvas work surfaces">
+<h2 id="exercise-1-try-your-first-canvas">Exercise 1: Try Your First Canvas<a class="heading-link" href="#exercise-1-try-your-first-canvas" aria-label="Link to Exercise 1: Try Your First Canvas">#</a></h2>
+<p>Before building your own canvas, try one from the community. <a href="https://awesome-copilot.github.com/">Awesome GitHub Copilot</a> is a curated collection of agents, instructions, skills, and canvas extensions you can install into the GitHub Copilot app. The <a href="https://awesome-copilot.github.com/extension/accessibility-kanban/">Repository Issues Kanban</a> is a good first canvas to explore. It pulls repository issues into a kanban board you can triage and track inside a session.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-repo-issues-kanban.webp" alt="Repository Issues Kanban preview"></p>
+<ol>
+<li>
+<p>On the <a href="https://awesome-copilot.github.com/extension/accessibility-kanban/">Repository Issues Kanban</a> page of the Awesome Copilot website, select <strong>Open in Copilot app</strong> to install it in your GitHub Copilot app. If your browser asks to open the GitHub Copilot app, allow it.</p>
+<ul>
+<li>In the <strong>Install plugin?</strong> dialog, select <strong>Allow</strong>.</li>
+<li>In the <strong>Install plugin</strong> dialog, confirm that the name is <code>accessibility-kanban@awesome-copilot</code>, then select <strong>Install</strong>.</li>
+<li>Select <strong>Customize</strong>, then the <strong>Installed</strong> tab. Confirm that the plugin appears under <strong>Plugins</strong>, with its toggle on.</li>
+</ul>
+</li>
+<li>
+<p>Return to the worktree session you prepared in the prerequisites and submit the prompt <code>Restart canvas extensions</code>. This will reload the extensions and pick up the newly installed one.</p>
+</li>
+<li>
+<p>In the review panel, select <strong>+</strong> (<strong>Add tab</strong>), then <strong>Canvas</strong>, and select <strong>Repository Issues Kanban</strong>. If the review panel is hidden, select <strong>View</strong> &gt; <strong>Toggle Panel</strong> first. See the <a href="chapter-00.html#check-your-tools-in-terminal">View menu image in Chapter 00</a>. The package is named <code>accessibility-kanban</code>, but <strong>Repository Issues Kanban</strong> is the name shown in the app.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-open-repo-issues-canvas.webp" alt="Review panel + menu with Canvas open and Repository Issues Kanban highlighted"></p>
+</li>
+<li>
+<p>The board loads issues from the current repository and organizes them by status.</p>
+</li>
+<li>
+<p>Drag an issue between columns and notice how the canvas keeps state visible without scrolling through chat. When you move an issue to <strong>Plan</strong>, the canvas asks the agent to plan that issue in a background agent. The agent reads the issue and the code but does not edit files. When the plan is ready, the card moves to <strong>Ready</strong>. Each card that you move to <strong>Plan</strong> starts a new agent run, so move only one card there.</p>
+</li>
+</ol>
+<p>Take a minute to move items around. This is the interaction model you will build on in Exercise 2.</p>
+<h2 id="exercise-2-create-a-session-board">Exercise 2: Create a Session Board<a class="heading-link" href="#exercise-2-create-a-session-board" aria-label="Link to Exercise 2: Create a Session Board">#</a></h2>
+<p>Start with a small canvas that works like a shared checklist. You and the agent can both see and update the same feature proposal, checklist, and notes. This exercise lets you practice those basic interactions before Exercise 3 adds buttons that ask the agent to run development tasks.</p>
+<img decoding="async" loading="lazy" src="media/06-canvases/assets/session-board-collaboration.webp" alt="You and the agent update the same Session Board">
+<ol>
+<li>
+<p>In the current session, type <code>/</code> in the prompt box and select <code>/create-canvas</code>, then paste this prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Create a simple, user-scoped Session Board canvas.
+
+Include:
+- A Feature proposal text field
+- A checklist with Plan, Implement, and Validate
+- A Notes section with Next decision and Blocker fields
+
+Let both the user and the agent update the checklist and notes. Keep the layout compact and beginner-readable. Do not edit repository files, run commands, or write to GitHub while creating the canvas.
+</code></pre>
+</li>
+<li>
+<p>When the canvas opens, confirm that it has the proposal, checklist, and notes sections.</p>
+</li>
+<li>
+<p>Enter a short feature proposal.</p>
+</li>
+<li>
+<p>Mark <strong>Plan</strong> complete and add a next decision.</p>
+</li>
+<li>
+<p>Submit the prompt <code>Summarize the current Session Board state.</code> Confirm that the agent's answer matches your updates.</p>
+</li>
+<li>
+<p>In the review panel, open the <strong>Changes</strong> tab and confirm that it lists no changed files. If the tab is not open, select <strong>+</strong> (<strong>Add tab</strong>), then <strong>Changes</strong>. Creating a user-scoped canvas does not change repository files.</p>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The feature proposal, checklist, and notes remain visible on the board. You and the agent can both read and update them, but the board does not run tests or edit the app.</p>
+<h2 id="exercise-3-create-a-feature-workbench">Exercise 3: Create a Feature Workbench<a class="heading-link" href="#exercise-3-create-a-feature-workbench" aria-label="Link to Exercise 3: Create a Feature Workbench">#</a></h2>
+<p>You will build a reusable canvas that manages the local development inner loop for a new book-app feature. It keeps the feature proposal, plan, implementation, and evidence linked to the same session.</p>
+<img decoding="async" loading="lazy" src="media/06-canvases/assets/session-plan-validation-board.webp" alt="Session plan and validation board">
+<p>Exercise 2 showed how you and the agent can read and update the same proposal, checklist, and notes. Now you will add canvas buttons that ask the agent to run development tasks and record the results.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+Use the most capable model available to you when you create the canvas. The first generation needs more reasoning. After the canvas works, you can use a smaller, faster model for focused changes.</p>
+</blockquote>
+<ol>
+<li>
+<p>In the current session, type <code>/</code> in the prompt box and select <code>/create-canvas</code>, <strong>then</strong> paste the prompt below. It builds a five-stage workbench with action buttons, a checklist, and an evidence area. You don't need to read the prompt in full.</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Create a reusable, user-scoped Feature Workbench canvas for the local dev inner loop in @samples/book-app-web. Simple, compact, beginner-readable. No GitHub writes, no source edits while building it.
+
+Every button = agent-callable action (loading/success/error state, saves agent response). No local-only UI.
+
+Top: horizontal progress rail = Propose -&gt; Plan -&gt; Baseline -&gt; Implement -&gt; Validate. No Approve stage. Approval happens in the chat's Plan tab. Green = evidence-backed done, neutral = current, red = failed/blocked.
+
+Feature proposal: text input + one Generate plan button. Switches session to plan mode, fires prompt without waiting ("Working" status), agent inspects code + writes plan as usual, presents for approval in Plan tab (never call exit_plan_mode/ask_user elsewhere). Don't render plan text on canvas. Show only a small status pill (Working/Review/Approved/Changes requested) polled from exit_plan_mode events. No edit/approve controls on the canvas itself.
+
+Checklist: baseline test, baseline build, implement approved plan, review diff, browser validation, screenshots (optional), final test, final build.
+
+Actions in order: Run baseline (test+build, record totals) -&gt; Implement (approved plan only) -&gt; Browser validation (start/reuse dev server, check only the proposed behavior in the app's Browser tab, never start other browsers) -&gt; Run final checks (test+build) -&gt; Refresh evidence. These 4 must never use plan mode/exit_plan_mode/ask_user (unattended), give each a multi-minute timeout not the ~60s default. Return the session to interactive mode when each action ends. An action is done when its evidence is recorded; never require a matching chat reply.
+
+Never block on tooling: screenshots are optional, count only PNG files actually saved. Browser checks the Browser tab can't run (e.g. real keyboard input) are notes, not failures. Run final checks is available after Implement even if Browser validation failed.
+
+Evidence: read-only, agent-posted only, no learner notes. Dense one-liners: baseline pass/fail pill, final pass/fail pill + total delta, browser summary + screenshot count, diff summary (files changed), blockers. Truncate long text. Green only if tests pass and final total &gt;= baseline. Before any evidence: "Run a check or capture browser evidence to record it here."
+
+Only mark checklist/rail items from recorded evidence, never chat inference. Dense layout, no big empty textareas, no duplicate buttons, user scope.
+</code></pre>
+ <details>
+ <summary>What this prompt is asking for, in plain language</summary>
+<p>The prompt is written for the app, not for you to memorize. Its key phrases mean the following. For other terms, see <a href="#a-canvas-is-a-shared-control-panel">Terms used in the exercises</a>.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Phrase in the prompt</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Every button = agent-callable action"</td>
+<td>Each button asks the agent to do real work (like running tests), not just change something on your screen</td>
+</tr>
+<tr>
+<td>"never call exit_plan_mode/ask_user elsewhere"</td>
+<td>Plan approval should only happen in the session's <strong>Plan</strong> tab, not through a canvas popup</td>
+</tr>
+<tr>
+<td>"polled from exit_plan_mode events"</td>
+<td>The canvas checks the plan's approval status periodically instead of you having to refresh it</td>
+</tr>
+<tr>
+<td>"give each a multi-minute timeout"</td>
+<td>Test, build, and browser actions can take longer than a typical quick response, so don't let the canvas give up early</td>
+</tr>
+<tr>
+<td>"Never block on tooling"</td>
+<td>If the agent cannot save a screenshot or run a browser check, it records a note and the workflow continues</td>
+</tr>
+<tr>
+<td>"user scope"</td>
+<td>The canvas is saved to your machine across projects, not committed to this repository</td>
+</tr>
+</tbody>
+</table></div>
+ </details>
+ <img decoding="async" loading="lazy" src="media/06-canvases/assets/app-create-canvas-command.webp" alt="The /create-canvas skill selected in the prompt box typeahead">
+</li>
+<li>
+<p>The canvas should open in the right side panel once the agent is done building it. This can take about 10 minutes.</p>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+While you wait, read <a href="#exercise-3-create-a-feature-workbench">What this prompt is asking for, in plain language</a> above, then expand the agent's tool calls in the chat to see how it builds and tests the canvas. Do not submit other prompts in this session until the canvas opens, because a new prompt can change what the agent is building.</p>
+</blockquote>
+<blockquote>
+<p><strong>Important:</strong> Generated results can differ between runs. Check the expected structure below before you continue. Do not repeatedly regenerate the full canvas.</p>
+</blockquote>
+ <img decoding="async" loading="lazy" src="media/06-canvases/assets/app-create-canvas-screenshot.webp" alt="Feature Workbench canvas in the side panel with five stages, a feature proposal field, actions, a checklist, and an empty evidence area">
+<p>Confirm that the canvas has:</p>
+<ul>
+<li>Five stages: <strong>Propose</strong>, <strong>Plan</strong>, <strong>Baseline</strong>, <strong>Implement</strong>, and <strong>Validate</strong></li>
+<li>One feature proposal field and one <strong>Generate plan</strong> button</li>
+<li>Eight checklist items</li>
+<li>Actions for baseline, implementation, browser validation, final checks, and evidence refresh</li>
+<li>An empty evidence area before any action runs</li>
+</ul>
+<p>If one part is wrong, use the matching repair prompt:</p>
+ <details>
+ <summary>Repair prompts (use the one matching what's wrong)</summary>
+<p><strong>Parts are missing:</strong></p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current canvas. Add any missing stages, checklist items, or actions from my original request. Do not redesign parts that already work.
+</code></pre>
+<p><strong>Items show as complete without evidence:</strong></p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current canvas. Update checklist and progress state only from recorded action evidence. Do not infer success from chat text.
+</code></pre>
+<p><strong>Actions stop before the work finishes:</strong></p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current canvas. Give baseline, implementation, browser validation, and final-check actions enough time to complete npm and browser work. Show loading, success, and error states.
+</code></pre>
+<p><strong>An action stays disabled:</strong></p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current canvas. Screenshots and browser checks must never block a stage or action. Count only screenshots that are saved as PNG files. Record checks that the Browser tab cannot run as notes, not failures. Let Implement run after a passing baseline, and let Run final checks run after Implement. Do not redesign parts that already work.
+</code></pre>
+<p><strong>An action shows an error after its work is done, or the session stays in Autopilot mode:</strong></p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current canvas. Mark an action done when its evidence is recorded. Do not require a matching chat reply. Return the session to interactive mode when each action ends. Do not redesign parts that already work.
+</code></pre>
+ </details>
+<p>If the canvas still does not match after two focused repairs, use the <a href="#markdown-fallback">Markdown fallback</a> and continue with the validation steps manually.</p>
+</li>
+<li>
+<p>In <strong>Feature proposal</strong>, paste the following, then select <strong>Generate plan</strong>:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Add a Clear filters control that resets search, genre, and reading status to their default values. Show it only when at least one filter is active.
+</code></pre>
+<p>The session switches to <strong>Plan</strong> mode and the agent writes an implementation plan. The feature status shows <strong>Working</strong> until the plan is ready for review.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-propose.webp" alt="Feature Workbench with the Plan stage current and the status Working while the session is in Plan mode"></p>
+</li>
+<li>
+<p>Review the plan in the <strong>Plan</strong> tab. Do not select <strong>Approve and implement this plan</strong>: the agent would start to change the app before you record a baseline. In the <strong>Review plan</strong> box at the bottom of the chat, select <strong>Exit plan mode and I will prompt myself</strong>. If the box stays open, select <strong>Continue</strong>. Confirm that the mode is <strong>Interactive</strong>. The canvas still records your approval. Then select the <strong>Feature Workbench</strong> tab to return to the canvas. The <strong>Plan</strong> stage should be complete, and the feature status should show <strong>Approved</strong>.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-plan.webp" alt="Feature Workbench with the Propose and Plan stages complete and the status Approved"></p>
+</li>
+<li>
+<p>Select <strong>Run baseline</strong> on the canvas to record the app's state before any change. The action runs in <strong>Autopilot</strong> mode so that the agent does not stop to ask questions. When it ends, the session returns to <strong>Interactive</strong> mode. In the chat, expand the tool calls for this action. Depending on the generated canvas, they show the <code>npm test -- --run</code> and <code>npm run build</code> output or a check tool's result with the test totals. Confirm that the test total and build result on the canvas match that output.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-baseline.webp" alt="Expanded check tool output with 4 total and 4 passed tests, next to the Feature Workbench Baseline evidence of 4/4 tests and a passing build"></p>
+<p>The <strong>Baseline</strong> stage and its two checklist items should show as complete.</p>
+</li>
+<li>
+<p>Select <strong>Implement</strong> to build the feature from the approved plan. When it finishes, the <strong>Implement</strong> stage is complete and the evidence has a <strong>Diff</strong> row. Select the <strong>Changes</strong> pill above the prompt box and confirm that the changes are limited to the approved feature. Expect changes in <code>samples/book-app-web</code> files such as <code>src/App.tsx</code>, <code>src/components/BookFilters.tsx</code>, <code>src/styles/app.css</code>, and the test files.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-implement.webp" alt="Feature Workbench with the Implement stage complete and a Diff row in the evidence, next to the Changes pill above the prompt box"></p>
+</li>
+<li>
+<p>Select <strong>Browser validation</strong> to have the agent check the feature in the <strong>Browser</strong> tab. This can take several minutes. Then check these states yourself in the app at <code>http://127.0.0.1:5173</code>. The agent usually opens it in a <strong>Browser</strong> tab named <strong>Book App Web</strong>. If it does not, select <strong>+</strong> (<strong>Add tab</strong>), then <strong>Browser</strong>, and enter the address.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Expected behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No filters are active</td>
+<td><strong>Clear filters</strong> is not visible</td>
+</tr>
+<tr>
+<td>A search term is active</td>
+<td><strong>Clear filters</strong> is visible</td>
+</tr>
+<tr>
+<td>A genre or reading status is active</td>
+<td><strong>Clear filters</strong> is visible</td>
+</tr>
+<tr>
+<td>You select <strong>Clear filters</strong></td>
+<td>Search, genre, and reading status return to their defaults</td>
+</tr>
+<tr>
+<td>Filters have been cleared</td>
+<td><strong>Clear filters</strong> is not visible, and the full book list and statistics return</td>
+</tr>
+</tbody>
+</table></div>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-browser-validation.webp" alt="Feature Workbench with Browser evidence recorded and Browser validation done, next to Copilot's report of the checks that passed and the checks recorded as notes"></p>
+<p>When you finish the checks, stop the dev server. If the agent started it in the background, select <strong>Background</strong> above the prompt box and stop it. If the agent started it in a <strong>Terminal</strong> tab, close that tab and select <strong>Close terminal</strong>.</p>
+</li>
+<li>
+<p>Select <strong>Run final checks</strong>. Confirm that the tests and build pass, and that the final test total is at least the baseline total. The total can go up if the implementation added tests.</p>
+<p><img decoding="async" loading="lazy" src="media/06-canvases/assets/app-feature-workbench-validate.webp" alt="Feature Workbench with all five stages complete, and evidence that shows 4 baseline tests and 14 final tests"></p>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> All five stages are complete, and the evidence shows passing baseline and final checks, the browser result, and the changed files. Your test totals and file list can differ from the images, because the agent writes its own tests.</p>
+<p><a id="markdown-fallback"></a></p>
+<details>
+<summary>Optional: Markdown fallback if the canvas doesn't work</summary>
+<h3 id="markdown-fallback-1">Markdown Fallback<a class="heading-link" href="#markdown-fallback-1" aria-label="Link to Markdown Fallback">#</a></h3>
+<p>If <code>/create-canvas</code> is unavailable or the generated canvas still does not work after two focused repairs, keep the same workflow in a Markdown artifact:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Create a Markdown artifact named feature-workbench.md. Do not add it to the repository.
+
+Include the Propose, Plan, Baseline, Implement, and Validate stages; the eight checklist items from my Feature Workbench request; and an Evidence section for baseline checks, changed files, browser validation, final checks, and blockers.
+
+Update an item only after the current session produces matching terminal, diff, or browser evidence.
+</code></pre>
+<p>Open the artifact from the session's <strong>Files</strong> tab. Run the baseline, implementation, browser, and final-check steps from the session, then ask the agent to update the artifact with the evidence you verified. The Markdown artifact does not have action buttons, but it keeps the same plan and validation record visible.</p>
+</details>
+<details>
+<summary>Behind the canvas: Where canvas files live</summary>
+<p>You ran <code>/create-canvas</code> in Exercises 2 and 3. Opening the generated files is optional.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Scope</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>~/.copilot/extensions</code></td>
+<td>User</td>
+<td>Personal experiments. Prefer this in the course so nothing is committed</td>
+</tr>
+<tr>
+<td><code>.github/extensions</code></td>
+<td>Project or team</td>
+<td>Shared course and team workflows</td>
+</tr>
+</tbody>
+</table></div>
+<p>A canvas includes an entry file such as <code>extension.mjs</code>. It can also include other modules, an HTML view, a <code>package.json</code> file for metadata and dependencies, and files that store its state.</p>
+<p>Pause before accepting extra generated code. Inspect capability names, stored state, UI controls, and whether any private data is included.</p>
+<p>If a canvas fails to open after edits, check extension dependencies, reload requirements, syntax errors, and whether the app is reading the user-scoped or project-scoped folder.</p>
+</details>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>Canvas problems</summary>
+<h3 id="no-canvas-opens">No canvas opens<a class="heading-link" href="#no-canvas-opens" aria-label="Link to No canvas opens">#</a></h3>
+<p>Confirm that you typed <code>/create-canvas</code>. Submit the prompt <code>Restart canvas extensions</code> once. If the command or the panel is still missing, use the <a href="#markdown-fallback">Markdown fallback</a>.</p>
+<h3 id="the-community-canvas-is-not-listed">The community canvas is not listed<a class="heading-link" href="#the-community-canvas-is-not-listed" aria-label="Link to The community canvas is not listed">#</a></h3>
+<p>Look for <strong>Repository Issues Kanban</strong>. <code>accessibility-kanban</code> is the package name, not the name that the app shows.</p>
+<h3 id="the-generated-layout-is-incomplete">The generated layout is incomplete<a class="heading-link" href="#the-generated-layout-is-incomplete" aria-label="Link to The generated layout is incomplete">#</a></h3>
+<p>Compare the canvas with the expected structure in the exercise. Then use the one repair prompt that matches the missing part.</p>
+<h3 id="the-plan-status-stays-at-working">The plan status stays at Working<a class="heading-link" href="#the-plan-status-stays-at-working" aria-label="Link to The plan status stays at Working">#</a></h3>
+<p>Answer the <strong>Review plan</strong> box at the bottom of the chat. Then select <strong>Refresh evidence</strong> on the canvas.</p>
+<h3 id="an-action-button-stays-disabled">An action button stays disabled<a class="heading-link" href="#an-action-button-stays-disabled" aria-label="Link to An action button stays disabled">#</a></h3>
+<p>The canvas enables each action only after the previous step has evidence. If <strong>Implement</strong> or <strong>Run final checks</strong> stays disabled because a screenshot or browser check could not run, use the <strong>An action stays disabled</strong> repair prompt in Exercise 3.</p>
+<h3 id="an-action-shows-an-error-but-its-stage-is-complete">An action shows an error, but its stage is complete<a class="heading-link" href="#an-action-shows-an-error-but-its-stage-is-complete" aria-label="Link to An action shows an error, but its stage is complete">#</a></h3>
+<p>Some generated canvases show an error such as "No correlated agent response was saved" after the agent records the evidence. Use the <strong>An action shows an error after its work is done</strong> repair prompt in Exercise 3.</p>
+<h3 id="the-session-stays-in-autopilot-mode">The session stays in Autopilot mode<a class="heading-link" href="#the-session-stays-in-autopilot-mode" aria-label="Link to The session stays in Autopilot mode">#</a></h3>
+<p>Canvas actions run in <strong>Autopilot</strong> mode. If the session does not return to <strong>Interactive</strong> mode after an action, change the mode in the prompt box. To fix the canvas for later actions, use the <strong>An action shows an error after its work is done, or the session stays in Autopilot mode</strong> repair prompt in Exercise 3.</p>
+<h3 id="more-than-one-feature-workbench-tab-opens">More than one Feature Workbench tab opens<a class="heading-link" href="#more-than-one-feature-workbench-tab-opens" aria-label="Link to More than one Feature Workbench tab opens">#</a></h3>
+<p>The agent can open extra copies of the canvas while it tests the canvas. A copy can show <strong>Load failed</strong>, or it can open in a <strong>Browser</strong> tab. Close the extra tabs and keep the tab that has the canvas icon and shows your proposal and evidence.</p>
+<h3 id="the-terminal-or-browser-tab-is-missing">The Terminal or Browser tab is missing<a class="heading-link" href="#the-terminal-or-browser-tab-is-missing" aria-label="Link to The Terminal or Browser tab is missing">#</a></h3>
+<p>If the review panel is hidden, select <strong>View</strong> &gt; <strong>Toggle Panel</strong>. In the review panel, select <strong>+</strong>, then <strong>Terminal</strong> or <strong>Browser</strong>. If the tab is still missing, update the app to the latest version.</p>
+<h3 id="the-board-does-not-match-the-evidence">The board does not match the evidence<a class="heading-link" href="#the-board-does-not-match-the-evidence" aria-label="Link to The board does not match the evidence">#</a></h3>
+<p>Compare the board with the terminal and browser output from this session's worktree, not with an example image or another session. Confirm that commands ran in <code>samples/book-app-web</code>. Uncheck any item that has no output to support it, then run the check again.</p>
+<h3 id="sensitive-data-appears-in-a-custom-canvas">Sensitive data appears in a custom canvas<a class="heading-link" href="#sensitive-data-appears-in-a-custom-canvas" aria-label="Link to Sensitive data appears in a custom canvas">#</a></h3>
+<p>Remove the data and replace it with safe sample data. If you took screenshots of the canvas, take them again.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>A canvas gives the session a visible, shared board in the side panel.</li>
+<li>Create that board with <code>/create-canvas</code> and a short description.</li>
+<li>Community canvases from <a href="https://awesome-copilot.github.com/">Awesome GitHub Copilot</a> let you install and try the interaction model before building your own.</li>
+<li>Evidence on the board should come from actual terminal or browser output, not from chat inference.</li>
+</ol>
+<hr>
+<h2 id="assignment">Assignment<a class="heading-link" href="#assignment" aria-label="Link to Assignment">#</a></h2>
+<p><img decoding="async" loading="lazy" src="media/assets/assignment.webp" alt="Assignment"></p>
+<h3 id="core-assignment">Core Assignment<a class="heading-link" href="#core-assignment" aria-label="Link to Core Assignment">#</a></h3>
+<p>Extend the Feature Workbench with an <strong>Assess</strong> stage after <strong>Propose</strong>. The stage must compare a feature proposal with the app's current behavior before planning starts.</p>
+<p>Pick one small, beginner-safe improvement in <code>samples/book-app-web</code> that you have not already shipped in an earlier chapter.</p>
+<ol>
+<li>
+<p>Add an <strong>Assess</strong> stage after <strong>Propose</strong> to evaluate the feature proposal against the app's current behavior. Type <code>/</code>, select <code>/create-canvas</code>, and submit a focused change request, like the repair prompts in Exercise 3. For example:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Keep the current Feature Workbench canvas. Add an Assess stage between Propose and Plan. Assess asks the agent to compare the feature proposal with the app's current behavior and records the result as evidence. Do not redesign parts that already work.
+</code></pre>
+</li>
+<li>
+<p>Run the workbench through assess, plan, baseline, implement, and validate.</p>
+</li>
+<li>
+<p>Confirm that each completed stage has evidence from the current session.</p>
+</li>
+</ol>
+<p><strong>Core Success Criteria:</strong> The canvas shows evidence-backed progress from assessment through local validation, and you can identify the next decision without rereading the whole chat.</p>
+<h3 id="optional-github-workflow-challenge">Optional GitHub Workflow Challenge<a class="heading-link" href="#optional-github-workflow-challenge" aria-label="Link to Optional GitHub Workflow Challenge">#</a></h3>
+<p>Complete this challenge only if you have permission to create issues and pull requests in the training repository. Review the <a href="chapter-03.html">issue and pull-request workflow from Chapter 03</a> before you start.</p>
+<ol>
+<li>Add actions that create an issue for the assessed feature.</li>
+<li>Create a pull request that links to the issue.</li>
+<li>If Copilot code review is available to you, request a Copilot review.</li>
+<li>Keep the issue, pull-request link, and review status visible as evidence on the canvas.</li>
+</ol>
+<p><strong>Challenge Success Criteria:</strong> The canvas shows an open pull request linked to the issue. If you requested a Copilot review, the canvas also shows its status. Do not merge the pull request as part of this assignment.</p>
+<hr>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>In Chapter 07, you'll turn repeatable prompts into automations. You'll create a manual pull request readiness report and then schedule it. The chapter ends with an optional section on event triggers and cloud automations. You don't need to merge this chapter's feature or keep its canvas open to continue.</p>
+<p><strong><a href="chapter-05.html">← Back to Chapter 05</a></strong> | <strong><a href="chapter-07.html">Continue to Chapter 07 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions">Working with canvas extensions</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app">Customizing the GitHub Copilot app</a></li>
+<li><a href="https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/">GitHub Copilot app generally available</a></li>
+<li><a href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/">GitHub Copilot app product blog</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>The assignment adds Assess between Propose and Plan. GitHub writes are an optional challenge requiring permission; do not merge.</p><button type="button" class="button primary" data-complete-chapter="06" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-05.html"><small>Previous · 05</small>MCP Servers and Plugins</a><a href="chapter-07.html"><small>Next · 07</small>Automations <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#from-the-studio-the-bands-arrangement-board">From the Studio: The Band&#39;s Arrangement Board</a><a href="#core-concepts">Core Concepts</a><a href="#exercise-1-try-your-first-canvas">Exercise 1: Try Your First Canvas</a><a href="#exercise-2-create-a-session-board">Exercise 2: Create a Session Board</a><a href="#exercise-3-create-a-feature-workbench">Exercise 3: Create a Feature Workbench</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#assignment">Assignment</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

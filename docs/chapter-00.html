@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Setup · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="00">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav active" href="chapter-00.html" aria-current="page"><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 00</span></div><h1>Setup</h1><p>Install the app, connect your fork, and prepare the training issues and pull requests.</p><div class="lesson-meta"><span>20 min estimate</span><span>Prepare</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/00-setup/README.md">View source</a><a href="instructor.html#00">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>A connected fork, working tools, and practice scenarios ready for the workshop.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>A little setup now means a lot more hands-on learning later.</strong></p>
+</blockquote>
+<p>Before you can direct agents in the GitHub Copilot app, you need the app installed and signed in, your copy of the course repository connected, and the practice items that later chapters use. This chapter walks you through the setup process and checks the tools that the exercises use.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Install and set up the GitHub Copilot app</li>
+<li>Connect your fork of the course repository as a project and start a project session</li>
+<li>Check the required tools in the app's <strong>Terminal</strong> tab</li>
+<li>Run the setup script that creates the course's labels, practice issues, branches, and pull requests</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~20 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<ul>
+<li>A <a href="https://github.com/signup">GitHub account</a></li>
+<li>A <a href="https://github.com/features/copilot/plans">Copilot plan</a>, or you can opt to continue with your own model provider during sign-in
+<ul>
+<li>For Copilot Business or Enterprise, the <strong>GitHub Copilot app</strong> policy must be enabled.</li>
+</ul>
+</li>
+<li><a href="https://git-scm.com/install">Git</a> installed on your machine</li>
+<li><a href="https://nodejs.org/en/download">Node.js</a> (the version marked <strong>LTS</strong>) to run <code>samples/book-app-web</code> for the hands-on exercises</li>
+<li><a href="https://cli.github.com">GitHub CLI (<code>gh</code>)</a> for the initial one-time setup script used in the course</li>
+</ul>
+<p>You will check the tool versions in the Copilot app's <strong>Terminal</strong> tab after connecting your repository.</p>
+<h2 id="the-course-theme-working-in-a-recording-studio">The Course Theme: Working in a Recording Studio<a class="heading-link" href="#the-course-theme-working-in-a-recording-studio" aria-label="Link to The Course Theme: Working in a Recording Studio">#</a></h2>
+<p>Throughout this course, a recording studio is the recurring analogy for working with the GitHub Copilot app. Each chapter connects a part of agent-driven development to preparing, recording, reviewing, and refining a track.</p>
+<p>Before you record anything, you get the studio ready. You sign in for access, plug in your gear, load the song you'll work on, and run a quick soundcheck before you commit a single take. This chapter is that preparation: install the app, connect the repository, check your tools, and load the practice items.</p>
+<p><img decoding="async" loading="lazy" src="media/00-setup/assets/studio-setup-soundcheck.webp" alt="Setting up the studio analogy for GitHub Copilot app setup"></p>
+<h2 id="installation">Installation<a class="heading-link" href="#installation" aria-label="Link to Installation">#</a></h2>
+<ol>
+<li>
+<p><a href="https://github.com/features/ai/github-app">Download and install the GitHub Copilot app</a> for your operating system.</p>
+</li>
+<li>
+<p>Open the app and select <strong>Sign in to GitHub</strong>.</p>
+</li>
+<li>
+<p>Sign in with your GitHub account.</p>
+ <img decoding="async" loading="lazy" src="media/00-setup/assets/app-sign-in.webp" alt="Sign in to the Copilot app">
+</li>
+<li>
+<p>At <strong>Connect your repositories</strong>, leave every repository unselected, then select <strong>Continue</strong>. You'll connect your fork of the GitHub Copilot app for Beginners repository in the next section.</p>
+</li>
+</ol>
+<p>The app opens the <strong>New</strong> view. If it shows a short tip about a new feature, you can close the tip. Next, connect your copy of the course repository.</p>
+<h2 id="connect-to-your-repository">Connect to Your Repository<a class="heading-link" href="#connect-to-your-repository" aria-label="Link to Connect to Your Repository">#</a></h2>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+If the Copilot app reports that Git is missing when you connect your repository, <a href="https://git-scm.com/install">install Git</a>, then retry the connection.</p>
+</blockquote>
+<ol>
+<li>
+<p><a href="https://github.com/github/copilot-app-for-beginners/fork">Fork the course repository on GitHub</a>. A fork is your own copy of the repository that lives on GitHub.</p>
+</li>
+<li>
+<p>In the Copilot app, select <strong>+</strong> next to <strong>Sessions</strong> (callout 1), then select <strong>Add GitHub repository</strong> (callout 2).</p>
+<p><img decoding="async" loading="lazy" src="media/00-setup/assets/app-add-project.webp" alt="Sessions menu with callouts for + and Add GitHub repository"></p>
+</li>
+<li>
+<p>Type <code>copilot-app-for-beginners</code> in the search box. Select your fork, the result that starts with your GitHub username, not <code>github/copilot-app-for-beginners</code>. The app downloads a local copy (clones it) and adds the project to the sidebar.</p>
+</li>
+</ol>
+<details>
+<summary>Other ways to connect a repository</summary>
+<p>Select <strong>+</strong> next to <strong>Sessions</strong>, then choose the option that matches what you have:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>If you have...</th>
+<th>Select</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A local copy of your fork</td>
+<td><strong>Open folder</strong>, then select the folder</td>
+</tr>
+<tr>
+<td>Your fork's repository URL</td>
+<td><strong>Clone repository</strong>, paste the URL in <strong>Repository URL</strong>, then select <strong>Clone</strong></td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h2 id="check-your-tools-in-terminal">Check Your Tools in Terminal<a class="heading-link" href="#check-your-tools-in-terminal" aria-label="Link to Check Your Tools in Terminal">#</a></h2>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+Use the GitHub Copilot app's <strong>Terminal</strong> tab to run commands. Use the prompt box to send requests to the agent.</p>
+</blockquote>
+<ol>
+<li>
+<p>Confirm that the sidebar shows <code>copilot-app-for-beginners</code> under <strong>Sessions</strong>.</p>
+</li>
+<li>
+<p>Point to the <code>copilot-app-for-beginners</code> project in the sidebar. Select the <strong>+</strong> that appears next to it to start a project session.</p>
+</li>
+<li>
+<p>Select the workspace selector below the prompt box (callout 1), then choose <strong>Current checkout</strong> (callout 2).</p>
+<p>This uses the clone already on your machine for setup. You'll learn about the other options in later chapters.</p>
+ <img decoding="async" loading="lazy" src="media/00-setup/assets/app-current-checkout-workspace-selector.webp" alt="Where to work menu with callouts for the workspace selector and Current checkout">
+</li>
+<li>
+<p>Submit this short prompt to create the session and test it out.</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Name the top-level folders in this repository. Do not change any files.
+</code></pre>
+</li>
+<li>
+<p>Select <strong>View</strong> &gt; <strong>Toggle Panel</strong> to open the side panel if it is not already visible.</p>
+</li>
+<li>
+<p>Select <strong>Terminal</strong>. If you don't see it, select <strong>+</strong>, then <strong>Terminal</strong>.</p>
+</li>
+<li>
+<p>In <strong>Terminal</strong>, run each of these version checks to ensure that the prerequisites are installed correctly.</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git --version
+node -v
+npm -v
+gh --version
+</code></pre>
+<p>Each command should display a version number. For <code>node -v</code>, compare the first number with the <strong>LTS</strong> version on the <a href="https://nodejs.org/en/download">Node.js download page</a>. If your number is lower, install the LTS version.</p>
+ <details>
+ <summary>Windows: npm fails because running scripts is disabled</summary>
+<p>In PowerShell, <code>npm -v</code> can fail with a message that <code>npm.ps1</code> cannot be loaded because running scripts is disabled on this system. To continue, use <code>npm.cmd</code> in place of <code>npm</code> for every npm command in this course. For example, run <code>npm.cmd -v</code> and <code>npm.cmd test -- --run</code>.</p>
+<p>If your organization allows it, you can let PowerShell run local scripts instead. Run <code>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser</code>. If PowerShell asks you to confirm, type <code>Y</code>. Then the <code>npm</code> commands in this course work as written.</p>
+ </details>
+<p>Install only the tools that are missing, using the links in <a href="#prerequisites">Prerequisites</a>, then run the checks again.</p>
+</li>
+<li>
+<p>The setup script uses the GitHub CLI, which has a separate sign-in. Confirm that it uses the account you used to create your fork:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">gh auth status
+</code></pre>
+<p>If you are not signed in to that account, run:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">gh auth login
+</code></pre>
+<p>Select <strong><a href="http://GitHub.com">GitHub.com</a></strong>, then <strong>Login with a web browser</strong>. After sign-in, run <code>gh auth status</code> again and confirm the active account before you continue.</p>
+</li>
+</ol>
+<p><a id="seed-the-repository"></a></p>
+<h2 id="add-the-course-practice-items">Add the Course Practice Items<a class="heading-link" href="#add-the-course-practice-items" aria-label="Link to Add the Course Practice Items">#</a></h2>
+<p>The setup script prepares your fork with the practice items used in later chapters:</p>
+<ul>
+<li><strong>Labels</strong> to organize the course tasks.</li>
+<li><strong>Issues</strong> describing bugs and improvements you'll work on.</li>
+<li><strong>Practice branches</strong> with separate versions of the Book App, including intentional bugs to fix.</li>
+<li><strong>Pull requests</strong> with changes to review, a feedback comment to address, and an intentionally failing automated check.</li>
+</ul>
+<p>These are training scenarios, not problems with your setup. The intentional bugs stay on practice branches, not <code>main</code>. The script creates items on GitHub in your fork, so you'll preview its target and planned changes before running it.</p>
+<ol>
+<li>
+<p>Open a browser and navigate to your newly forked repository on <a href="http://github.com">github.com</a>.</p>
+</li>
+<li>
+<p>Select the <strong>Actions</strong> tab.</p>
+</li>
+<li>
+<p>New forks disable workflows by default. If you see <strong>Workflows aren't being run on this forked repository</strong>, select <strong>I understand my workflows, go ahead and enable them</strong>.</p>
+<p>Enable workflows so GitHub can run automated checks for the practice exercises.</p>
+</li>
+<li>
+<p>Return to the same <strong>Terminal</strong> tab in the Copilot app. Run this command from the repository root (the folder containing <code>.github</code> and <code>samples</code> subfolders) to preview the setup without creating practice items:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">node .github/scripts/setup-training-scenarios.js --dry-run
+</code></pre>
+<p>Wait for the preview to finish. It ends with <code>Dry run complete. No changes were made.</code> Confirm that the <code>Repository:</code> line in the output shows your fork before you continue.</p>
+</li>
+<li>
+<p>In the same <strong>Terminal</strong> tab, run the setup script:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">node .github/scripts/setup-training-scenarios.js --yes
+</code></pre>
+<p>Wait for the terminal to show <code>Setup complete.</code></p>
+</li>
+</ol>
+<h3 id="checklist">Checklist<a class="heading-link" href="#checklist" aria-label="Link to Checklist">#</a></h3>
+<p>After setup, you should have:</p>
+<ul>
+<li>[ ] A fork connected to the Copilot app</li>
+<li>[ ] <a href="reference-appendices-training-github-scenarios.html#manual-fallback-create-the-labels">Course labels</a></li>
+<li>[ ] <a href="reference-appendices-training-github-scenarios.html#manual-fallback-create-the-seeded-issues">Training issues</a></li>
+<li>[ ] <a href="reference-appendices-training-github-scenarios.html#manual-fallback-create-practice-branches">Practice branches</a></li>
+<li>[ ] <a href="reference-appendices-training-github-scenarios.html#manual-fallback-create-pull-request-scenarios">Training pull requests</a></li>
+</ul>
+<h2 id="learn-more-about-the-course-repository">Learn More About the Course Repository<a class="heading-link" href="#learn-more-about-the-course-repository" aria-label="Link to Learn More About the Course Repository">#</a></h2>
+<p>Return to the prompt box in the project session. Submit this request to the Copilot app, not to Terminal:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Give me an overview of the copilot-app-for-beginners course repository. Focus on the learning path and the samples/book-app-web folder.
+</code></pre>
+<p><strong>Expected Output:</strong> The Copilot app should summarize the course structure and identify <code>samples/book-app-web</code> as the web sample used for later exercises.</p>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>Setup and access problems</summary>
+<h3 id="i-cannot-sign-in">I cannot sign in<a class="heading-link" href="#i-cannot-sign-in" aria-label="Link to I cannot sign in">#</a></h3>
+<p>Check:</p>
+<ul>
+<li>You're using the expected GitHub account</li>
+<li>You have a Copilot plan, or you continued with your own model provider</li>
+<li>Your organization left the <strong>GitHub Copilot app</strong> policy enabled (separate from the Copilot CLI policy)</li>
+<li>If your organization uses <code>*.ghe.com</code>, you selected <strong>Sign in to GitHub Enterprise Cloud</strong></li>
+</ul>
+<h3 id="i-cannot-see-the-repository">I cannot see the repository<a class="heading-link" href="#i-cannot-see-the-repository" aria-label="Link to I cannot see the repository">#</a></h3>
+<p>Check:</p>
+<ul>
+<li>You've got access to the repository on GitHub</li>
+<li>You selected the correct account or organization</li>
+<li>You tried <strong>Open folder</strong> if the repository is already cloned</li>
+</ul>
+<h3 id="a-chat-cannot-explain-the-repository">A chat cannot explain the repository<a class="heading-link" href="#a-chat-cannot-explain-the-repository" aria-label="Link to A chat cannot explain the repository">#</a></h3>
+<p>Check:</p>
+<ul>
+<li>The correct repository is connected</li>
+<li>The prompt mentions <code>copilot-app-for-beginners</code></li>
+<li>The app has permission to read the project folder</li>
+</ul>
+<h3 id="the-script-stops-for-an-organization-fork">The script stops for an organization fork<a class="heading-link" href="#the-script-stops-for-an-organization-fork" aria-label="Link to The script stops for an organization fork">#</a></h3>
+<p>The script stops before changing a repository owned by an organization. Use this command only if you are authorized to set up that organization fork and have confirmed that the <code>Repository:</code> line shows the correct target:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">node .github/scripts/setup-training-scenarios.js --yes --allow-shared-repository
+</code></pre>
+<h3 id="the-script-stops-with-setup-failed">The script stops with "Setup failed"<a class="heading-link" href="#the-script-stops-with-setup-failed" aria-label="Link to The script stops with &quot;Setup failed&quot;">#</a></h3>
+<p>Read the message after <code>Setup failed</code>. Fix the problem that it reports, then run <code>node .github/scripts/setup-training-scenarios.js --yes</code> again. The script reuses the labels, issues, branches, and pull requests that it already created, so it does not make duplicates.</p>
+<h3 id="practice-items-were-not-created">Practice items were not created<a class="heading-link" href="#practice-items-were-not-created" aria-label="Link to Practice items were not created">#</a></h3>
+<p>If issues are missing, open your fork on <a href="http://GitHub.com">GitHub.com</a>. Under <strong>Settings</strong> &gt; <strong>Features</strong>, enable <strong>Issues</strong>, then rerun the script.</p>
+<p>If you cannot run the script, complete the <a href="reference-appendices-training-github-scenarios.html#manual-fallback-create-the-labels">manual setup steps in the Training GitHub Scenarios appendix</a> before Chapter 02.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>GitHub Copilot app is a desktop control center for agent-driven coding work.</li>
+<li>This course uses <code>samples/book-app-web</code> as the main sample app path.</li>
+<li>Run the setup script so later chapters have practice branches, issues, and pull request scenarios ready.</li>
+</ol>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>Your studio is ready! In the next chapter, you'll answer a practical question first: why use the GitHub Copilot app if you already use GitHub Copilot in an editor or terminal? Then you'll tour the interface and learn about the different session types and modes.</p>
+<p><strong><a href="course.html">← Back to Course Home</a></strong> | <strong><a href="chapter-01.html">Continue to Chapter 01 →</a></strong></p>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Setup intentionally uses Current checkout. Chapter 02 must switch the remembered workspace choice back to New worktree.</p><button type="button" class="button primary" data-complete-chapter="00" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="index.html"><small>Previous</small>Workshop overview</a><a href="chapter-01.html"><small>Next · 01</small>Tour the App <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#the-course-theme-working-in-a-recording-studio">The Course Theme: Working in a Recording Studio</a><a href="#installation">Installation</a><a href="#connect-to-your-repository">Connect to Your Repository</a><a href="#check-your-tools-in-terminal">Check Your Tools in Terminal</a><a href="#add-the-course-practice-items">Add the Course Practice Items</a><a href="#learn-more-about-the-course-repository">Learn More About the Course Repository</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#whats-next">What&#39;s Next</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Create SVG Image (Numbered Step Badge) · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>.github/skills/create-svg-image/SKILL.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/create-svg-image/SKILL.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a><span class="label">Course authoring · not a required learner exercise</span></div><article class="markdown-body"><h1 id="create-svg-image-numbered-step-badge">Create SVG Image (Numbered Step Badge)<a class="heading-link" href="#create-svg-image-numbered-step-badge" aria-label="Link to Create SVG Image (Numbered Step Badge)">#</a></h1>
+<p>Use this skill to take a screenshot or image and produce an <strong>SVG</strong> that shows the
+image with a <strong>numbered red circle</strong> placed on top of it. This is for adding
+"step 1 / step 2" call-out badges that point at a specific UI control in a course
+screenshot.</p>
+<p>The caller always provides three things:</p>
+<ol>
+<li><strong>The image to use</strong> — a <code>.webp</code>, <code>.png</code>, or <code>.jpg</code> file in the repo.</li>
+<li><strong>The location of the numbered circle</strong> — where on the image the circle goes,
+in the image's native pixel coordinates (X from the left, Y from the top).</li>
+<li><strong>The number to apply</strong> — the digit/short text shown inside the circle.</li>
+</ol>
+<p>Optional inputs: circle <code>--radius</code>, fill <code>--color</code>, <code>--text-color</code>, and <code>--out</code>
+path.</p>
+<h2 id="why-this-produces-an-svg-not-inline-html-or-a-plain-image-edit">Why This Produces an SVG (Not Inline HTML or a Plain Image Edit)<a class="heading-link" href="#why-this-produces-an-svg-not-inline-html-or-a-plain-image-edit" aria-label="Link to Why This Produces an SVG (Not Inline HTML or a Plain Image Edit)">#</a></h2>
+<p>GitHub renders an SVG referenced from Markdown (<code>![](file.svg)</code>) inside a
+<strong>sandboxed <code>&lt;img&gt;</code></strong>. In that mode GitHub:</p>
+<ul>
+<li><strong>strips inline <code>&lt;svg&gt;</code></strong> from README HTML, so you cannot paste raw <code>&lt;svg&gt;</code>
+markup into the Markdown, and</li>
+<li><strong>refuses to fetch an external/relative</strong> <code>&lt;image href="photo.webp"&gt;</code>, so an SVG
+that merely points at the raster shows a blank photo.</li>
+</ul>
+<p>The reliable approach is therefore an SVG file that <strong>embeds the raster as a
+<code>data:</code> base64 URI</strong> and draws the <code>&lt;circle&gt;</code> + <code>&lt;text&gt;</code> on top. The photo renders
+on GitHub and the badge stays editable as plain SVG markup. (Baking the number
+into the PNG/webp with an image editor also works, but then the number is no
+longer editable text — prefer the SVG.)</p>
+<h2 id="helper-script">Helper Script<a class="heading-link" href="#helper-script" aria-label="Link to Helper Script">#</a></h2>
+<p><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/create-svg-image/sample_codes/create-svg-badge.sh"><code>sample_codes/create-svg-badge.sh</code></a> does the
+whole job: detects the image size and mime type, base64-encodes the raster, writes
+the SVG, validates it with <code>xmllint</code> when available, and renders a PNG preview
+when a renderer is available and previews are enabled.</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash"># Required: --image, --x, --y, --number
+bash .github/skills/create-svg-image/sample_codes/create-svg-badge.sh \
+  --image 02-sessions-worktrees-context/assets/app-create-from-icon.webp \
+  --x 710 --y 72 --number 1
+# -&gt; writes assets/app-create-from-icon-step1.svg and prints a PREVIEW png path
+</code></pre>
+<p>Useful options: <code>--radius</code> (defaults to ~2.5% of the image width so badges stay a
+consistent on-screen size, see below), <code>--color "#d1242f"</code> (GitHub danger red),
+<code>--out PATH</code>, <code>--grid</code> (coordinate finder, below), <code>--no-preview</code>.</p>
+<h2 id="workflow">Workflow<a class="heading-link" href="#workflow" aria-label="Link to Workflow">#</a></h2>
+<ol>
+<li>
+<p><strong>Find the circle coordinates</strong> if the caller gave an approximate spot ("left of
+the Create from icon") rather than exact pixels. Run the script in <code>--grid</code>
+mode, which overlays a labeled coordinate grid on the image and renders a
+preview <strong>without writing anything to the repo</strong>:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">bash .github/skills/create-svg-image/sample_codes/create-svg-badge.sh \
+  --image &lt;path&gt; --number 1 --grid
+</code></pre>
+<p>View the printed <code>GRID_PREVIEW</code> PNG, read the green (X) and magenta (Y) labels
+to pick the target pixel, then continue. Coordinates are in the image's native
+pixel space (the SVG <code>viewBox</code> equals the image's pixel dimensions).</p>
+</li>
+<li>
+<p><strong>Generate the badged SVG</strong> with the chosen <code>--x</code>, <code>--y</code>, and <code>--number</code>:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">bash .github/skills/create-svg-image/sample_codes/create-svg-badge.sh \
+  --image &lt;path&gt; --x &lt;N&gt; --y &lt;N&gt; --number &lt;N&gt;
+</code></pre>
+</li>
+<li>
+<p><strong>Verify by viewing the preview.</strong> Open the printed <code>PREVIEW</code> PNG with the image
+view tool and confirm the circle sits where the caller wanted. Note: macOS
+<code>qlmanage</code> pads the preview to a square canvas — only the top strip (the image's
+real height) is the actual image; the white area below is padding, not output.</p>
+</li>
+<li>
+<p><strong>Adjust if needed.</strong> Nudge by re-running with new values: smaller <code>--x</code> moves
+the circle left, larger <code>--x</code> right; <code>--y</code> moves it up/down; <code>--radius</code> resizes
+it (the font scales automatically). Iterate until the placement is right.</p>
+</li>
+<li>
+<p><strong>Wire it into the chapter</strong> (only when the caller asks for the README change):
+reference the new <code>.svg</code> instead of the original raster, keeping descriptive alt
+text:</p>
+<pre><div class="code-toolbar"><span>markdown</span><button class="copy-button" type="button" aria-label="Copy markdown snippet">Copy</button></div><code class="language-markdown">![Create from branch](assets/app-create-from-icon-step1.svg)
+</code></pre>
+</li>
+</ol>
+<h2 id="conventions">Conventions<a class="heading-link" href="#conventions" aria-label="Link to Conventions">#</a></h2>
+<ul>
+<li>Default output lives <strong>next to the source image</strong> as
+<code>&lt;stem&gt;-step&lt;number&gt;.svg</code>, matching this repo's per-chapter <code>assets/</code> layout.</li>
+<li>Keep the <strong>original raster</strong> in the repo as the editable source; it stays the
+input even though the README now points at the <code>.svg</code>.</li>
+<li>Default badge style: solid GitHub danger red <code>#d1242f</code>, white number, thin white
+outline so it reads on light or dark screenshots.</li>
+<li><strong>Keep the badge diameter consistent across every generated SVG.</strong> The radius
+defaults to <strong>~2.5% of the image width</strong> (the white outline and number scale with
+it). Because GitHub scales each screenshot to the README column width, this makes
+every badge render at the same apparent size regardless of the capture's
+resolution. This is why a <code>radius 24</code> badge on a 936px-wide capture and a
+<code>radius 56</code> badge on a 2240px-wide capture look identical. Only pass <code>--radius</code>
+for a deliberate one-off; otherwise let the default keep things uniform.</li>
+<li>One circle per file matches the required inputs (image + one location + one
+number). For a multi-step figure, either generate separate <code>-step1</code>, <code>-step2</code>
+files or hand-add extra <code>&lt;circle&gt;</code>/<code>&lt;text&gt;</code> pairs to the SVG.</li>
+</ul>
+<h2 id="safety-and-notes">Safety and Notes<a class="heading-link" href="#safety-and-notes" aria-label="Link to Safety and Notes">#</a></h2>
+<ul>
+<li>Renders previews to a temp dir (<code>$TMPDIR/create-svg-badge</code>), never into the repo.</li>
+<li><code>--grid</code> writes nothing to the repo; it is purely a coordinate-finding preview.</li>
+<li>Screenshots may contain account names, private repo names, or paths — describe
+the UI generically and don't surface private data when reporting placement.</li>
+</ul>
+<h2 id="related-skills">Related Skills<a class="heading-link" href="#related-skills" aria-label="Link to Related Skills">#</a></h2>
+<ul>
+<li><strong>comic-strip-site</strong> — builds a full webcomic-style site by wrapping
+AI-generated character panels in inline SVG (comic frame, tailed speech
+bubbles, terminal command bar). Shares this skill's SVG-over-raster technique
+and the <code>--grid</code> coordinate-finding workflow, but for storytelling panels and
+recurring cartoon characters rather than single numbered step badges.</li>
+</ul>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#why-this-produces-an-svg-not-inline-html-or-a-plain-image-edit">Why This Produces an SVG (Not Inline HTML or a Plain Image Edit)</a><a href="#helper-script">Helper Script</a><a href="#workflow">Workflow</a><a href="#conventions">Conventions</a><a href="#safety-and-notes">Safety and Notes</a><a href="#related-skills">Related Skills</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

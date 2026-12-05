@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Sessions, Worktrees, and Context · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="02">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav active" href="chapter-02.html" aria-current="page"><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 02</span></div><h1>Sessions, Worktrees, and Context</h1><p>Start from a training branch, attach useful context, and validate an empty-state fix.</p><div class="lesson-meta"><span>30 min estimate</span><span>Isolate</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/02-sessions-worktrees-context/README.md">View source</a><a href="instructor.html#02">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Identify the branch and worktree, attach @ and # context, and inspect a scoped change.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if every task had its own workspace, branch, context, and history?</strong></p>
+</blockquote>
+<p>In Chapter 01 you saw the "shared working copy" problem: two agent tasks can blur together in one folder and branch. Sessions are where the GitHub Copilot app stops feeling like ordinary chat. A session can have its own branch, working folder, plan, diff, terminal output, browser preview, and GitHub context. In this chapter, you'll learn how worktrees keep work separated. Then you'll start a session from a practice branch, attach an issue as context, and use slash commands to review the session.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Start a worktree-backed session from a branch and attach an issue as context</li>
+<li>Explain what a git worktree is and how it keeps each session's changes out of your <code>main</code> checkout</li>
+<li>Add relevant context to a session so Copilot can understand the task and its supporting information</li>
+<li>Use multiple ways to attach context: type <code>@</code> for files, <code>#</code> for issues, or drag and drop files from your computer</li>
+<li>Decide between working in your current checkout, an isolated worktree, or a cloud sandbox</li>
+<li>Use <code>/chronicle standup</code> and <code>/context</code> to review a session</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~30 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>Complete Chapters <a href="chapter-00.html">00</a> and <a href="chapter-01.html">01</a>. At this point, you've connected the course repository and understand the difference between chats and project sessions.</p>
+<h2 id="from-the-studio-one-studio-many-recording-booths">From the Studio: One Studio, Many Recording Booths<a class="heading-link" href="#from-the-studio-one-studio-many-recording-booths" aria-label="Link to From the Studio: One Studio, Many Recording Booths">#</a></h2>
+<p>Imagine one song that three musicians (vocalist, guitar, drums) need to record at the same time. To get the best results, you wouldn't crowd them around a single microphone and hope it works out. You'd put each one in their own soundproof booth to lay down a different part individually or possibly in parallel (to get more of that "live" feel), then mix the takes together later. This approach allows each recorded track to be edited and modified separately.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/recording-booths-worktrees.webp" alt="Recording studio booths analogy for worktrees and focused context"></p>
+<p>A worktree is like a separate recording booth. It's connected to the same repository (the same song), but it has its own folder and branch so parallel work doesn't collide.</p>
+<h2 id="core-concepts">Core Concepts<a class="heading-link" href="#core-concepts" aria-label="Link to Core Concepts">#</a></h2>
+<h3 id="what-is-a-git-worktree">What Is a Git Worktree?<a class="heading-link" href="#what-is-a-git-worktree" aria-label="Link to What Is a Git Worktree?">#</a></h3>
+<p>A <strong>Git worktree</strong> lets you create additional working directories for the same repository. Each worktree is usually checked out to a different branch (or commit).</p>
+<p>This allows you to work on multiple tasks or branches simultaneously without stashing changes or constantly switching branches in a single folder.</p>
+<h3 id="why-the-github-copilot-app-uses-worktrees">Why the GitHub Copilot app Uses Worktrees<a class="heading-link" href="#why-the-github-copilot-app-uses-worktrees" aria-label="Link to Why the GitHub Copilot app Uses Worktrees">#</a></h3>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Without isolation</th>
+<th>With a worktree-backed session</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Multiple tasks can edit the same folder</td>
+<td>Each task gets a separate folder</td>
+</tr>
+<tr>
+<td>Easy to lose track of branch state</td>
+<td>Session branch is visible in the app</td>
+</tr>
+<tr>
+<td>Tests and diffs can mix together</td>
+<td>Diffs stay tied to the session</td>
+</tr>
+<tr>
+<td>Harder to compare work</td>
+<td>Easier to inspect and approve</td>
+</tr>
+</tbody>
+</table></div>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/one-repo-many-worktrees.webp" alt="One repository with many safe worktrees"></p>
+<p>Because each session has its own worktree, you can run several sessions in parallel without mixing their file changes: one session fixes a bug while another explores a different branch. For this chapter, work through one session at a time.</p>
+<h3 id="where-a-session-runs">Where a Session Runs<a class="heading-link" href="#where-a-session-runs" aria-label="Link to Where a Session Runs">#</a></h3>
+<p>When you start a session with <strong>+</strong>, the workspace selector below the prompt box lets you choose <em>where</em> the work happens. The menu also has <strong>Base branch</strong>, which sets the branch that a new worktree starts from.</p>
+<p>The app remembers your last choice. You chose <strong>Current checkout</strong> in Chapter 00, so switch back now: point to the <code>copilot-app-for-beginners</code> project, select <strong>+</strong>, open the workspace selector, and choose <strong>New worktree</strong>. You don't need to submit a prompt; the app keeps the choice. A session that you start with <strong>Create from</strong> (more on that in a moment) always gets a new worktree.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-where-sessions-run.webp" alt="Where to work menu in the GitHub Copilot app showing New worktree, Current checkout, Cloud, and Base branch"></p>
+<p>The choices trade off speed against isolation:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Workspace</th>
+<th>What it means</th>
+<th>Choose it when...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New worktree</td>
+<td>The session gets its own folder and branch beside your clone</td>
+<td>You want changes, branches, and diffs kept separate from your main checkout (the safe default this course uses)</td>
+</tr>
+<tr>
+<td>Current checkout</td>
+<td>The session works directly in your existing clone, with no separate folder</td>
+<td>You want a quick, low-stakes look and don't mind the session touching your working folder</td>
+</tr>
+<tr>
+<td>Cloud</td>
+<td>The session runs in a cloud sandbox on GitHub's hosted infrastructure instead of your machine. Cloud sandboxes are in public preview</td>
+<td>You want to offload the work or keep your local environment untouched</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+When in doubt, choose a new worktree. It keeps your <code>main</code> checkout clean while still running on your machine, which is why the rest of this course leans on worktree-backed sessions.</p>
+</blockquote>
+<p>Worktrees separate <strong>files and branches</strong>. They do not separate everything on your machine. Dev servers, databases, and ports can still collide if two sessions use the same ones. When you run more than one app preview later, use different ports.</p>
+<h3 id="context-syntax">Context Syntax<a class="heading-link" href="#context-syntax" aria-label="Link to Context Syntax">#</a></h3>
+<p>The GitHub Copilot app lets you add context and commands in the prompt box with a few special characters:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Syntax</th>
+<th>Use it for</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@</code></td>
+<td>Files or folders</td>
+<td><code>@samples/book-app-web/src</code></td>
+</tr>
+<tr>
+<td><code>#</code></td>
+<td>Issues or pull requests</td>
+<td><code>#12</code></td>
+</tr>
+<tr>
+<td><code>/</code></td>
+<td>Slash commands</td>
+<td><code>/chronicle standup</code></td>
+</tr>
+<tr>
+<td><code>&amp;</code></td>
+<td>Other sessions, when the prompt box offers it</td>
+<td>Type <code>&amp;</code> and pick a session from the list</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="admonition tip">
+<p><strong class="admonition-title">Tip</strong>
+Provide the smallest amount of useful context. Less is often more.</p>
+</blockquote>
+<h3 id="attaching-files">Attaching Files<a class="heading-link" href="#attaching-files" aria-label="Link to Attaching Files">#</a></h3>
+<p>In addition to typing <code>@</code> to reference files and folders, you can drag files from your computer and drop them directly onto a session or agent in the sidebar. This is useful when you have files ready to attach that aren't part of the repository. The dropped files are added to the session's context, and you can continue with your prompt.</p>
+<p>You can also drop files onto the <strong>New</strong> item in the sidebar to start a new session with those files already attached.</p>
+<h3 id="slash-commands">Slash Commands<a class="heading-link" href="#slash-commands" aria-label="Link to Slash Commands">#</a></h3>
+<p>Slash commands are shortcuts you type in the prompt box. They can open app utilities, invoke agent behaviors, inspect usage, or trigger installed skills. The safest way to discover what your app supports is to type <code>/</code> in the prompt box and read the palette. Commands can vary by app version, enabled plugins, installed skills, and organization policy.</p>
+<p>For this chapter, you only need two commands:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it's for</th>
+<th>Use it when...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/chronicle</code></td>
+<td>Opens session history features. <code>/chronicle standup</code> summarizes your work from the last day</td>
+<td>You want a recap of your recent work</td>
+</tr>
+<tr>
+<td><code>/context</code></td>
+<td>Opens the usage popup showing token usage, context details, and AI credit spend</td>
+<td>You want to see how much conversation and file text the session is holding</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary>Optional: Other slash commands you may see</summary>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/agent</code></td>
+<td>Select or switch the active agent for a session. It appears after you add a custom agent (Chapter 04).</td>
+</tr>
+<tr>
+<td><code>/collect-debug-logs</code></td>
+<td>Create a debug log archive for troubleshooting, or upload one as a secret gist.</td>
+</tr>
+<tr>
+<td><code>/create-canvas</code></td>
+<td>Create or change a canvas with the built-in canvas-authoring skill. Chapter 06 covers canvases.</td>
+</tr>
+<tr>
+<td><code>/new</code></td>
+<td>Start a fresh conversation, like <code>/clear</code>.</td>
+</tr>
+<tr>
+<td><code>/orchestrate</code></td>
+<td>Coordinate multi-session or multi-repo work by delegating to child sessions.</td>
+</tr>
+<tr>
+<td><code>/research</code></td>
+<td>Research a topic and produce a cited report.</td>
+</tr>
+<tr>
+<td><code>/review</code></td>
+<td>Review the changes in the current session.</td>
+</tr>
+<tr>
+<td><code>/rubber-duck</code></td>
+<td>Ask a critic agent to review your approach or implementation. The critic uses a different model from your session.</td>
+</tr>
+<tr>
+<td><code>/skills</code></td>
+<td>Manage skills. <code>/skills reload</code> reloads skills during a session.</td>
+</tr>
+<tr>
+<td><code>/usage</code></td>
+<td>Open usage and rate-limit details for your plan.</td>
+</tr>
+<tr>
+<td><code>/[skill-name]</code></td>
+<td>Invoke an installed skill directly, such as <code>/book-app-reviewer</code> in Chapter 04. The available commands depend on your installed skills.</td>
+</tr>
+</tbody>
+</table></div>
+<p>When in doubt, type <code>/</code> and use the in-app palette to discover what's available.</p>
+</details>
+<h2 id="exercise-start-a-session-from-a-branch-and-attach-an-issue">Exercise: Start a Session from a Branch and Attach an Issue<a class="heading-link" href="#exercise-start-a-session-from-a-branch-and-attach-an-issue" aria-label="Link to Exercise: Start a Session from a Branch and Attach an Issue">#</a></h2>
+<p>An <strong>empty state</strong> is the message shown when no books match your filters. You'll start a session from a practice branch where that message has intentionally been made less helpful, then attach the corresponding GitHub issue as context. Your forked repository already has the branch and issue if you ran the setup script in <a href="chapter-00.html">00 - Setup</a>.</p>
+<p>Perform these steps:</p>
+<ol>
+<li>
+<p>In the sidebar, point to the <code>copilot-app-for-beginners</code> project, then select the <strong>Create from</strong> icon that appears next to it.</p>
+<img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-create-from-icon.webp" alt="Create session from branch">
+</li>
+<li>
+<p>Select the <strong>Branches</strong> tab, then select <code>practice-empty-state-copy</code>. The app starts a new session from that branch in a new worktree.</p>
+</li>
+<li>
+<p>In the session prompt box, set the <strong>Mode</strong> to <strong>Plan</strong>.</p>
+</li>
+<li>
+<p>Type <code>#3</code>, then select <strong>Improve the empty state copy</strong> from the issue picker to attach it to the prompt. If your seeded issue has a different number, type <code>#</code> and select it by title.</p>
+</li>
+<li>
+<p>Add the following instruction after the attached issue, then send the prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Investigate the issue and create a plan to address it.
+</code></pre>
+<p>Copilot should analyze the issue and generate a plan that you can review before making any changes. Copilot may first ask a short question about the scope. If it does, select the recommended answer.</p>
+<p>When the plan is ready, it opens in the <strong>Plan</strong> tab and a <strong>Review plan</strong> box replaces the prompt box. You can approve and implement the plan in <strong>Autopilot</strong>, exit plan mode and write your own prompts, or suggest changes to the plan.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-plan-from-issue.webp" alt="Review plan box with the options Approve and implement this plan, Exit plan mode and I will prompt myself, and Suggest changes to the plan, next to the plan in the Plan tab"></p>
+</li>
+<li>
+<p>Select <strong>Exit plan mode and I will prompt myself</strong>. If the <strong>Review plan</strong> box stays open, select <strong>Continue</strong>. Confirm that the session returns to <strong>Interactive</strong> before you send another prompt.</p>
+<p>Before making changes, run the Book App and observe its current behavior so you have a baseline for comparison.</p>
+</li>
+<li>
+<p>Submit this prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Run the Book App in samples/book-app-web and open the preview.
+</code></pre>
+</li>
+<li>
+<p>The preview opens in the built-in browser panel. In the search bar on the book app, search for <code>hobbit</code> and confirm that <strong>The Hobbit</strong> appears.</p>
+</li>
+<li>
+<p>Replace the search with <code>zzzz-no-match</code> to display the empty state. Note its current heading and message so you can compare them with the updated version later.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-book-app-empty-state-before.webp" alt="Book App preview in the browser tab with the search zzzz-no-match, 0 books shown, and the empty state No results, Try again"></p>
+</li>
+<li>
+<p>Ask the agent to implement the plan: <code>Implement the plan</code></p>
+<p>As Copilot works, you'll see real-time updates in the plan checklist. The <strong>Changes</strong> tab shows the diff of the files being modified.</p>
+</li>
+<li>
+<p>Select the <strong>Changes</strong> tab in the review panel or the <strong>Changes</strong> pill above the prompt box to inspect the diff.</p>
+</li>
+<li>
+<p>Reload the browser tab and try the same search again. Confirm that the empty-state message suggests changing the search term, genre, or reading status.</p>
+</li>
+</ol>
+<h2 id="exercise-check-the-session-with-slash-commands">Exercise: Check the Session with Slash Commands<a class="heading-link" href="#exercise-check-the-session-with-slash-commands" aria-label="Link to Exercise: Check the Session with Slash Commands">#</a></h2>
+<p>Use the two slash commands from <a href="#slash-commands">Slash Commands</a> to review the session you just worked in.</p>
+<ol>
+<li>
+<p>In the prompt box for the session you have been using, submit the following slash command:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">/chronicle standup
+</code></pre>
+<p><strong>Expected Output:</strong> Copilot should report your work from the last day. The report should include this session and the changes you made in it.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-chronicle-standup-output.webp" alt="Chronicle standup report that lists this session's empty-state copy work under Done"></p>
+</li>
+<li>
+<p>Next, submit the following slash command to check the session's token, context, and AI credit details:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">/context
+</code></pre>
+<p>This opens the usage popup below the prompt box. You can also open it directly by selecting the AI credits icon next to the microphone icon, under the prompt box. Select the <strong>Context</strong> bar to expand its breakdown.</p>
+<p>Context is the content the GitHub Copilot app is using for the current session. Checking it helps you know when a session is getting overloaded before you add more files, issues, or instructions.</p>
+<p><strong>Expected Output:</strong> The GitHub Copilot app opens the usage popup and displays plan, session, token, and context information.</p>
+<p><img decoding="async" loading="lazy" src="media/02-sessions-worktrees-context/assets/app-context-information.webp" alt="Usage popup with Usage hidden, session AI credits, token totals, and the expanded Context breakdown"></p>
+<p>The image shows example usage totals. Your totals will differ.</p>
+<ul>
+<li><strong>Plan</strong> shows the percentage of your plan you have used. If <strong>Streamer Mode</strong> is on, this shows <strong>Usage hidden</strong> instead.</li>
+<li><strong>Session</strong> shows the AI credits used by the session.</li>
+<li><strong>Tokens</strong> shows how many tokens the session sent to the model (up arrow) and received from the model (down arrow).</li>
+<li>Expanding <strong>Context</strong> shows how much of the context window is used by the system prompt, tools, and messages. The categories shown can differ with the model and the tools available in the session.</li>
+<li>Select <strong>View usage and plan...</strong> to open your account's usage and billing details.</li>
+</ul>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+The session's working branch, base branch, <strong>Remote control</strong>, <strong>Path</strong>, <strong>Project</strong>, <strong>Session name</strong>, and <strong>Session ID</strong> are available by selecting the session name at the top of the Copilot app window.</p>
+</blockquote>
+</li>
+</ol>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+This practice branch contains an intentional regression. You don't need to create a pull request or merge the fix into <code>main</code>, because <code>main</code> already contains the correct behavior. Ask Copilot to stop this session's development server before continuing.</p>
+</blockquote>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If a session folder, branch, or preview looks wrong, start with <a href="reference-appendices-git-worktrees.html">appendices/git-worktrees.md</a> and the <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a>.</p>
+<details>
+<summary>Session, worktree, and context problems</summary>
+<h3 id="i-dont-see-the-practice-branches">I don't see the practice branches<a class="heading-link" href="#i-dont-see-the-practice-branches" aria-label="Link to I don't see the practice branches">#</a></h3>
+<p>Run the Chapter 00 setup script again, or follow <a href="reference-appendices-training-github-scenarios.html">appendices/training-github-scenarios.md</a>. Confirm you connected your fork, not the upstream course repo.</p>
+<h3 id="the-session-edited-the-wrong-folder">The session edited the wrong folder<a class="heading-link" href="#the-session-edited-the-wrong-folder" aria-label="Link to The session edited the wrong folder">#</a></h3>
+<p>Open the session details and check the worktree path and branch name. Prefer a <strong>new worktree</strong> for course exercises.</p>
+<h3 id="context-or-chronicle-is-missing"><code>/context</code> or <code>/chronicle</code> is missing<a class="heading-link" href="#context-or-chronicle-is-missing" aria-label="Link to /context or /chronicle is missing">#</a></h3>
+<p><code>/context</code> works only after the session has at least one sent prompt. In a new session, submit a prompt first, then try again.</p>
+<p>Type <code>/</code> and use the in-app palette. The official list is in <a href="https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands">Slash commands for the GitHub Copilot app</a>.</p>
+<h3 id="two-previews-collided">Two previews collided<a class="heading-link" href="#two-previews-collided" aria-label="Link to Two previews collided">#</a></h3>
+<p>Worktrees isolate files and branches, not ports. Stop one Vite server or start the second on port <code>5174</code>.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>Sessions are focused agent workspaces with their own branch, diff, and history.</li>
+<li>Worktrees keep session changes separate from your main checkout. A new worktree is the safe default.</li>
+<li>Worktrees isolate files and branches, but not ports, databases, or background processes. Use different ports for parallel previews.</li>
+<li><code>@</code> attaches files and folders, <code>#</code> attaches issues and pull requests, and <code>/</code> runs commands such as <code>/chronicle</code> and <code>/context</code>.</li>
+</ol>
+<hr>
+<h2 id="assignment">Assignment<a class="heading-link" href="#assignment" aria-label="Link to Assignment">#</a></h2>
+<p><img decoding="async" loading="lazy" src="media/assets/assignment.webp" alt="Assignment"></p>
+<p>Use the workflow from this chapter to add a light and dark theme to the Book App in an isolated worktree. The earlier exercise used <code>#</code> to attach an issue; this time, use <code>@</code> to attach the code the agent needs. Keep the work local. Chapter 03 covers the issue and pull request workflow.</p>
+<ol>
+<li>
+<p>In the sidebar, point to the <code>copilot-app-for-beginners</code> project and select <strong>Create from</strong>. On the <strong>Branches</strong> tab, select <code>main</code> to start a new worktree session.</p>
+</li>
+<li>
+<p>Ask Copilot to run <code>samples/book-app-web</code> and open the preview.</p>
+</li>
+<li>
+<p>Select the session name at the top of the window to open the session menu, and inspect the session details. Confirm that the working branch is separate from <code>main</code> and note the worktree path.</p>
+</li>
+<li>
+<p>Inspect the app and confirm that it only supports a light theme.</p>
+</li>
+<li>
+<p>Set the session to <strong>Plan</strong> mode. Type <code>@samples/book-app-web/src</code>, select the folder from the picker, and include the following request:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Plan a light and dark theme toggle for the Book App using the attached source folder.
+
+- The user can switch between light and dark themes.
+- The toggle has a clear, accessible label.
+- Text, controls, cards, and backgrounds remain readable in both themes.
+- Search, filters, and reading statistics keep their current behavior.
+
+Name the files you expect to change and the checks that will show the feature works. Keep the plan small. Do not change any files yet.
+</code></pre>
+</li>
+<li>
+<p>Review the plan and select <strong>Exit plan mode and I will prompt myself</strong>. If the <strong>Review plan</strong> box stays open, select <strong>Continue</strong>. Confirm that the mode is <strong>Interactive</strong>, then ask Copilot to implement the plan.</p>
+</li>
+<li>
+<p>Inspect the diff and confirm that it only contains changes needed for the theme toggle. Reload the browser preview and verify that the toggle switches between readable light and dark themes. Try <code>hobbit</code> and <code>zzzz-no-match</code> in both themes to check the book cards and empty state.</p>
+</li>
+<li>
+<p>Ask Copilot to run the relevant tests and build. Inspect the command output before treating the change as complete. Chapter 03 explains these validation steps in more detail.</p>
+</li>
+<li>
+<p>Submit <code>/chronicle standup</code>. Compare the recap with the diff and checks you observed. It should distinguish completed work from anything still needing attention.</p>
+</li>
+<li>
+<p>Ask Copilot to stop this session's development server. The theme feature remains in its worktree and isn't added to <code>main</code>. You don't need to create an issue or pull request for this assignment.</p>
+</li>
+</ol>
+<p><strong>Success Criteria:</strong> You can identify the session's branch and worktree, explain which context you attached, and show the theme change and its validation evidence without changing <code>main</code>.</p>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>In the next chapter, you'll use isolated sessions for real development work. The inner loop covers review, debug, test, and browser preview. The outer loop covers issues, pull requests, review comments, and checks.</p>
+<p><strong><a href="chapter-01.html">← Back to Chapter 01</a></strong> | <strong><a href="chapter-03.html">Continue to Chapter 03 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/concepts/agents/github-copilot-app">About the GitHub Copilot app</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions">Working with agent sessions</a></li>
+<li><a href="https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands">Slash commands for the GitHub Copilot app</a></li>
+<li><a href="https://github.com/github/app">GitHub Copilot app repository</a></li>
+<li><a href="https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/">GitHub Copilot app generally available</a></li>
+<li><a href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/">GitHub Copilot app product blog</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Do not merge the intentional regression fix into main. The theme-toggle assignment stays local in its own worktree.</p><button type="button" class="button primary" data-complete-chapter="02" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-01.html"><small>Previous · 01</small>Tour the App</a><a href="chapter-03.html"><small>Next · 03</small>Development and GitHub Workflows <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#from-the-studio-one-studio-many-recording-booths">From the Studio: One Studio, Many Recording Booths</a><a href="#core-concepts">Core Concepts</a><a href="#exercise-start-a-session-from-a-branch-and-attach-an-issue">Exercise: Start a Session from a Branch and Attach an Issue</a><a href="#exercise-check-the-session-with-slash-commands">Exercise: Check the Session with Slash Commands</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#assignment">Assignment</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>
