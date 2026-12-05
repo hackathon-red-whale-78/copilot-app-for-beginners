@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Git Worktrees · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>appendices/git-worktrees.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/appendices/git-worktrees.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div><article class="markdown-body"><h1 id="git-worktrees">Git Worktrees<a class="heading-link" href="#git-worktrees" aria-label="Link to Git Worktrees">#</a></h1>
+<p>Git worktrees are one of the most important ideas in the GitHub Copilot app. They let the app run more than one coding session without mixing all changes into the same folder.</p>
+<h2 id="plain-english-definition">Plain-English definition<a class="heading-link" href="#plain-english-definition" aria-label="Link to Plain-English definition">#</a></h2>
+<p>A git worktree is another working folder that is connected to the same repository.</p>
+<p>Think of your repository like a shared source library. A worktree is a separate desk where you can check out a different branch and work without disturbing the main desk.</p>
+<p>In the GitHub Copilot app, a session often gets its own branch and worktree. That means:</p>
+<ul>
+<li>your main checkout can stay clean,</li>
+<li>each session can make changes in its own folder,</li>
+<li>parallel sessions are easier to compare,</li>
+<li>you can inspect a session without accepting its changes.</li>
+</ul>
+<h2 id="worktree-branch-and-session">Worktree, branch, and session<a class="heading-link" href="#worktree-branch-and-session" aria-label="Link to Worktree, branch, and session">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Beginner meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Session</td>
+<td>A GitHub Copilot app workspace where an agent plans, edits, tests, and reports progress</td>
+</tr>
+<tr>
+<td>Branch</td>
+<td>A named line of work in git, usually for one feature or fix</td>
+</tr>
+<tr>
+<td>Worktree</td>
+<td>A separate folder attached to the same repo, often checked out to a session branch</td>
+</tr>
+</tbody>
+</table></div>
+<p>The app names a new session branch with your branch prefix (by default, your GitHub username) and generated words, such as <code>octocat-bookish-invention</code>. The agent can rename the branch to describe the task, such as <code>octocat-fix-unread-count</code>. You can change the prefix in <strong>Settings</strong> &gt; <strong>Sessions</strong>.</p>
+<h2 id="why-the-app-uses-worktrees">Why the app uses worktrees<a class="heading-link" href="#why-the-app-uses-worktrees" aria-label="Link to Why the app uses worktrees">#</a></h2>
+<p>Worktrees help keep agent work inspectable and reversible.</p>
+<p>For example, one session can fix a search bug while another session writes tests. Each session can have its own folder, branch, terminal, browser preview, and diff. You can review each one before deciding what should become a pull request.</p>
+<h2 id="safe-inspection-checklist">Safe inspection checklist<a class="heading-link" href="#safe-inspection-checklist" aria-label="Link to Safe inspection checklist">#</a></h2>
+<p>Use this checklist when you'd like to look at a session worktree.</p>
+<ol>
+<li>Find the session in the GitHub Copilot app.</li>
+<li>Note the branch name and worktree path shown by the app.</li>
+<li>Open the worktree folder only for inspection or careful editing.</li>
+<li>Confirm your editor shows the session branch, not your main branch.</li>
+<li>Avoid deleting, renaming, or moving the worktree while the session is active.</li>
+<li>Use the app's diff view before accepting changes.</li>
+<li>Run validation commands from the session worktree, not from the main checkout.</li>
+</ol>
+<p>For the sample app, validation usually starts here:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">cd samples/book-app-web
+npm install
+npm test -- --run
+npm run build
+</code></pre>
+<p>If you're inside a session worktree, run those commands from that worktree's <code>samples/book-app-web</code> folder.</p>
+<h2 id="what-not-to-do">What not to do<a class="heading-link" href="#what-not-to-do" aria-label="Link to What not to do">#</a></h2>
+<p>Avoid these actions unless you know exactly why they are safe:</p>
+<ul>
+<li>Do not delete an active worktree from Finder, Explorer, or the terminal.</li>
+<li>Do not rename a worktree folder while the app still tracks it.</li>
+<li>Do not manually switch the branch inside an active session worktree.</li>
+<li>Do not copy unreviewed changes from one worktree into another.</li>
+<li>Do not assume worktrees isolate everything on your computer.</li>
+</ul>
+<p>Worktrees isolate files and branches. They do not automatically isolate ports, local databases, Docker containers, cache folders, environment files, or background processes.</p>
+<h2 id="port-and-resource-conflicts">Port and resource conflicts<a class="heading-link" href="#port-and-resource-conflicts" aria-label="Link to Port and resource conflicts">#</a></h2>
+<p>Two sessions can still collide if they use the same outside resource.</p>
+<h3 id="example-web-server-port-conflict">Example: Web server port conflict<a class="heading-link" href="#example-web-server-port-conflict" aria-label="Link to Example: Web server port conflict">#</a></h3>
+<p>The sample web app uses Vite. The default course command uses port <code>5173</code>:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">npm run dev -- --host 127.0.0.1 --port 5173
+</code></pre>
+<p>If two worktrees both start the app on port <code>5173</code>, the second one may fail or choose a different port. Use a different port for the second session:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">npm run dev -- --host 127.0.0.1 --port 5174
+</code></pre>
+<p>Label browser tabs or canvas previews so you know which session you're viewing.</p>
+<h3 id="example-shared-local-files">Example: Shared local files<a class="heading-link" href="#example-shared-local-files" aria-label="Link to Example: Shared local files">#</a></h3>
+<p>If two sessions read the same <code>.env.local</code>, cache folder, or generated file outside the worktree, they can affect each other. Prefer session-local files and avoid putting secrets in course examples.</p>
+<h3 id="example-containers-and-services">Example: Containers and services<a class="heading-link" href="#example-containers-and-services" aria-label="Link to Example: Containers and services">#</a></h3>
+<p>If a chapter later uses containers or local services, give each session a unique service name, container name, database name, or port. Stop unused services before starting another session.</p>
+<h2 id="cleanup">Cleanup<a class="heading-link" href="#cleanup" aria-label="Link to Cleanup">#</a></h2>
+<p>Prefer cleanup from inside the GitHub Copilot app when possible. The app understands which session owns which worktree.</p>
+<p>Before cleanup:</p>
+<ol>
+<li>Review the session diff.</li>
+<li>Save anything you need by committing, opening a PR, or copying only reviewed changes.</li>
+<li>Stop dev servers, terminal tasks, and browser previews tied to that worktree.</li>
+<li>Close editors that are open in the worktree.</li>
+<li>Right-click the session in the sidebar. Select <strong>Archive</strong> to keep the session history, or <strong>Delete</strong> to remove the session and its files. Before deletion, the app backs up uncommitted changes to a recovery branch.</li>
+</ol>
+<p>If a worktree was created outside the app, use normal git commands only after checking the branch and path:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git worktree list
+git worktree remove path/to/worktree
+git branch --delete branch-name
+</code></pre>
+<p>Use <code>git branch --delete</code> only after the work is merged or intentionally discarded. If git refuses to delete the branch, stop and inspect why.</p>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The app cannot find a session folder</td>
+<td>The worktree may have been moved or deleted manually</td>
+</tr>
+<tr>
+<td>Tests pass in one folder but fail in another</td>
+<td>Branch, dependency install status, environment variables, and generated files</td>
+</tr>
+<tr>
+<td>Browser preview shows the wrong change</td>
+<td>Browser tab points to the wrong port or session</td>
+</tr>
+<tr>
+<td>Two sessions edit the same files</td>
+<td>Pause one session, compare diffs, and choose the source of truth</td>
+</tr>
+<tr>
+<td>Cleanup fails</td>
+<td>Stop running processes, close editors, and use the app cleanup path first</td>
+</tr>
+</tbody>
+</table></div>
+<p>Related chapter: <a href="chapter-02.html">Chapter 02: Sessions, Worktrees, and Context</a>.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#plain-english-definition">Plain-English definition</a><a href="#worktree-branch-and-session">Worktree, branch, and session</a><a href="#why-the-app-uses-worktrees">Why the app uses worktrees</a><a href="#safe-inspection-checklist">Safe inspection checklist</a><a href="#what-not-to-do">What not to do</a><a href="#port-and-resource-conflicts">Port and resource conflicts</a><a href="#cleanup">Cleanup</a><a href="#troubleshooting">Troubleshooting</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

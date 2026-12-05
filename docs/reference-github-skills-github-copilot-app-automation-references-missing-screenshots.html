@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Capturing the Course Screenshots · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>.github/skills/github-copilot-app-automation/references/missing-screenshots.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/references/missing-screenshots.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a><span class="label">Course authoring · not a required learner exercise</span></div><article class="markdown-body"><h1 id="capturing-the-course-screenshots">Capturing the Course Screenshots<a class="heading-link" href="#capturing-the-course-screenshots" aria-label="Link to Capturing the Course Screenshots">#</a></h1>
+<p>The chapter READMEs are the <strong>single source of truth</strong> for which app screenshots
+are still needed. Each pending shot is an HTML comment:</p>
+<pre><div class="code-toolbar"><span>html</span><button class="copy-button" type="button" aria-label="Copy html snippet">Copy</button></div><code class="language-html">&lt;!-- app-screenshot: &lt;description&gt; --&gt;
+</code></pre>
+<p>Nothing about the individual shots is hardcoded in this skill — they are
+<strong>discovered dynamically</strong> from those comments, so this workflow keeps working as
+chapters add, edit, or remove placeholders over time.</p>
+<blockquote>
+<p>From the repo root, with:
+<code>SK=.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility</code></p>
+</blockquote>
+<p>Prepare a new persona instance (standard 1920x1080-point window, 150% zoom)
+before each screenshot. Pass the local clone of the training fork:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">COPILOT_PID="$(bash "$SK/prepare-persona.sh" \
+  demo "$HOME/copilot-app-for-beginners" 60)"
+</code></pre>
+<p>Keep this process ID. It prevents capture from selecting another open Copilot
+window.</p>
+<h2 id="1-discover-whats-pending">1. Discover what's pending<a class="heading-link" href="#1-discover-whats-pending" aria-label="Link to 1. Discover what's pending">#</a></h2>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">bash "$SK/screenshots.sh" list
+</code></pre>
+<p>Lists every remaining <code>&lt;!-- app-screenshot: ... --&gt;</code> with its file, line, and
+description. As shots are embedded, they drop off the list automatically.</p>
+<h2 id="2-do-them-one-at-a-time">2. Do them one at a time<a class="heading-link" href="#2-do-them-one-at-a-time" aria-label="Link to 2. Do them one at a time">#</a></h2>
+<p>Capture is semi-automated (a human navigates the app; the CLI has no
+<code>navigate_to</code>), so process one shot per loop:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash"># a) Pick the next pending shot (prints description, a derived slug, assets dir,
+#    and the exact capture/embed commands for THAT shot).
+bash "$SK/screenshots.sh" next          # or: next 13   for a specific index
+
+# b) Read the surrounding course instructions. Decide whether the image shows
+#    two or more controls that the reader must select in order. Use the file and
+#    line that `next` printed; the placeholder has no image name yet.
+python3 "$SK/screenshot-context.py" &lt;chapter&gt;/README.md --line &lt;line&gt;
+
+# c) Prepare the dedicated demo persona and get that instance to the required
+#    state. Run the Node.js setup script first for data shots.
+COPILOT_PID="$(bash "$SK/prepare-persona.sh" \
+  demo "$HOME/copilot-app-for-beginners" 60)"
+
+# d) Capture (PNG + WebP into the chapter's assets/). Use the slug from step (a),
+#    or any name you prefer:
+bash "$SK/capture-window.sh" &lt;assets_dir&gt; &lt;slug&gt; 40 "$COPILOT_PID"
+
+#    For one image that shows multiple ordered actions, append one callout for
+#    each action. Use final 1920x1080 image coordinates (locate-copilot-element
+#    prints them). Use --box for one item and --crop for a detail area:
+bash "$SK/capture-window.sh" &lt;assets_dir&gt; &lt;slug&gt; 40 "$COPILOT_PID" \
+  --callout 1:X:Y --callout 2:X:Y
+
+# e) Confirm the avatar remains, profile text shows "Copilot Dev", and a
+#    matching personal repository owner, path, or branch shows "copilotdev".
+#    Then review for other private data. Confirm that callouts match the
+#    instruction order and do not cover control labels or icons.
+
+# f) Replace the placeholder with the embed:
+bash "$SK/screenshots.sh" embed &lt;file&gt; &lt;line&gt; &lt;slug&gt;.webp "&lt;alt text&gt;"
+</code></pre>
+<p><code>screenshots.sh next</code> prints the ready-to-paste commands for the current shot.
+Re-run <code>screenshots.sh list</code> any time to see what's left.</p>
+<p>Use callouts only when one screenshot shows at least two controls that the
+reader must select in order. Do not add them to single-action screenshots,
+output examples, terminal evidence, or conceptual illustrations.</p>
+<h2 id="which-shots-can-be-done-when">Which shots can be done when<a class="heading-link" href="#which-shots-can-be-done-when" aria-label="Link to Which shots can be done when">#</a></h2>
+<p>Judge each shot from its description — don't rely on a stored list:</p>
+<ul>
+<li><strong>App-chrome shots</strong> (settings tabs, composer, pickers, the new-automation
+form): capturable any time; no seeded data needed. Keep private panels (e.g.,
+the sidebar session list) out of frame, or capture from a clean account.</li>
+<li><strong>Data shots</strong> (Issues and Pull requests views, issue/PR details, diffs,
+failing checks, run history, a live session or canvas): need the <strong>training
+fork</strong> with <code>node .github/scripts/setup-training-scenarios.js --yes</code> run,
+from a sanitized account.</li>
+<li><strong>Policy/build-gated shots</strong> (Agent Merge, cloud automations, canvas authoring):
+capture when available; otherwise leave the placeholder as demo-only.</li>
+</ul>
+<h2 id="filenames">Filenames<a class="heading-link" href="#filenames" aria-label="Link to Filenames">#</a></h2>
+<p>Derived at runtime from each shot's description (<code>screenshots.sh next</code> shows the
+slug); override per shot by passing your own name. The captured <code>.webp</code> lands in
+that chapter's <code>assets/</code>, and the chapter README references the <code>.webp</code>. Keep or
+drop the <code>.png</code> source per the repo's asset convention.</p>
+<h2 id="privacy-reminder">Privacy reminder<a class="heading-link" href="#privacy-reminder" aria-label="Link to Privacy reminder">#</a></h2>
+<p>Real captures expose live project/session names, prompts, diffs, and possibly
+tokens (see the redaction note in <a href="reference-github-skills-github-copilot-app-automation-references-app-ui-map.html">app-ui-map.md</a>). Always capture
+from a sanitized account and review every image before committing.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#1-discover-whats-pending">1. Discover what&#39;s pending</a><a href="#2-do-them-one-at-a-time">2. Do them one at a time</a><a href="#which-shots-can-be-done-when">Which shots can be done when</a><a href="#filenames">Filenames</a><a href="#privacy-reminder">Privacy reminder</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

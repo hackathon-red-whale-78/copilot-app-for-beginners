@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>GitHub Copilot app UI Map · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>.github/skills/github-copilot-app-automation/references/app-ui-map.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/references/app-ui-map.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a><span class="label">Course authoring · not a required learner exercise</span></div><article class="markdown-body"><h1 id="github-copilot-app-ui-map">GitHub Copilot app UI Map<a class="heading-link" href="#github-copilot-app-ui-map" aria-label="Link to GitHub Copilot app UI Map">#</a></h1>
+<ul>
+<li>app_version: 1.1.32 (menus, sidebar, Dashboards, Copilot Fusion, issue filters, Settings, and automations); Customize 1.1.30; other sections 1.1.26</li>
+<li>captured: 2026-09-30, checked again on 2026-10-01 for 1.1.26 (macOS, <code>demo</code>
+persona, Streamer Mode on)</li>
+<li>privacy: project names, session names, pull request titles, and the account name
+are redacted to <code>&lt;placeholder&gt;</code>. Regenerate with
+<a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/skills/github-copilot-app-automation/sample_codes/macos-accessibility/map-app.sh">map-app.sh</a> from a sanitized
+account, then re-redact before committing.</li>
+</ul>
+<p>A factual reference for grounding course steps and screenshots in the app's real
+UI. Menus are always mappable. The other sections were checked with
+Accessibility in a process-scoped persona. Re-run <code>map-app.sh</code> after an app
+update and diff against this file.</p>
+<p>Menus, sidebar, Dashboards, Copilot Fusion, issue filters, Settings, and
+automation controls were checked again on 2026-10-24 in the <code>demo</code> persona.</p>
+<h2 id="menus">Menus<a class="heading-link" href="#menus" aria-label="Link to Menus">#</a></h2>
+<ul>
+<li><strong>GitHub Copilot</strong>: About GitHub Copilot · Settings… · Check for Updates… · Services · Hide… · Quit</li>
+<li><strong>File</strong>: New Session · New Session from Recent · New Chat · Open URL From Clipboard · Create from Local Folder or Repository · Create from GitHub · Create from URL · Close Window</li>
+<li><strong>Edit</strong>: Undo · Redo · Cut · Copy · Paste · Select All · Writing Tools · AutoFill · Start Dictation… · Emoji &amp; Symbols</li>
+<li><strong>View</strong>: Toggle Sidebar · Toggle Panel · Toggle Terminal · Command Palette · Back · Forward · Actual Size · Zoom In · Zoom Out · Enter Full Screen</li>
+<li><strong>Window</strong>: Minimize · Zoom · Bring All to Front</li>
+<li><strong>Help</strong>: Documentation · Keyboard Shortcuts · What's New · Manage Copilot Subscription · Automations · MCP Servers · Skills · Share Feedback · Run Health Check · Show Home Tips Again · Credits</li>
+</ul>
+<h2 id="onboarding-first-run">Onboarding (first run)<a class="heading-link" href="#onboarding-first-run" aria-label="Link to Onboarding (first run)">#</a></h2>
+<ul>
+<li>Sign-in screen: <strong>Sign in to GitHub</strong> · <strong>Sign in to GitHub Enterprise Cloud
+(*.ghe.com)</strong> · Accessibility settings. If the app already has an account,
+it shows <strong>Continue as @<code>&lt;login&gt;</code></strong> and <strong>Use a different account</strong> instead.</li>
+<li><strong>Connect your repositories. We've selected these based on your activity.</strong>:
+Add local repositories · Select from GitHub (suggested repositories, not
+selected) · "Nothing selected yet. Repositories can be added anytime." ·
+<strong>Continue</strong>.</li>
+<li>1.1.25 and 1.1.26 have no theme step. <strong>Continue</strong> opens the New view, and a
+one-time tip about <strong>Customize</strong> can appear. GitHub Docs can still describe a
+theme step.</li>
+<li>The app stores the state in the <code>app_state</code> table of
+<code>&lt;persona home&gt;/.copilot/data.db</code> (key <code>copilot-onboarding</code>, field
+<code>hasCompletedOnboarding</code>). To see onboarding again in the <code>demo</code> persona,
+close it, back up <code>data.db</code>, <code>data.db-wal</code>, and <code>data.db-shm</code>, set the field
+to <code>false</code>, and launch it again. The app sets the field to <code>true</code> when
+onboarding ends.</li>
+</ul>
+<h2 id="sidebar-navigation">Sidebar (navigation)<a class="heading-link" href="#sidebar-navigation" aria-label="Link to Sidebar (navigation)">#</a></h2>
+<ul>
+<li>Toggle sidebar (checkbox) · Search · Back · Forward · Resize sidebar</li>
+<li><strong>Quick links</strong>: New · Pull requests · Issues · Dashboards · Automations · Customize.
+<strong>Dashboards</strong> is in the 1.1.32 check but was not in the 1.1.30 map.
+In 1.1.30 the <strong>More</strong> button (<strong>Edit sidebar...</strong>) is gone, and Settings has
+no option to hide Quick links.</li>
+<li><strong>Sessions</strong> heading (named <strong>Projects</strong> before 1.1.30): <strong>Configure sessions</strong> · <strong>New repository or session</strong> (+)
+<ul>
+<li>Configure sessions: Grouping · Ordering · Show (Project, Branch) · Status ·
+PR · Environment · Source · Reset filters · Collapse all · Mark all as read</li>
+<li>New repository or session (+): Chat · "Start session in" <code>&lt;repository&gt;</code> (one row
+per visible project) · Add GitHub repository · Clone repository · Open folder.
+Its footer shows "New session, Command + N. New chat, Command + Shift + N."</li>
+<li><strong>Chats</strong> row, with <strong>New chat</strong> (+) on hover. In 1.1.26 the row appears
+only when at least one chat exists. <strong>Show</strong> and <strong>Edit sidebar</strong> have no
+option for it. Start the first chat with <strong>+</strong> &gt; <strong>Chat</strong>.</li>
+<li>One row per connected project. On hover: <strong>Create from…</strong> ("Create project
+from pull requests, branches, or issues in <code>&lt;project&gt;</code>") and <strong>New session
+in <code>&lt;project&gt;</code></strong> (+). Right-click: New session · Create from… · Show in
+Finder · Open on GitHub · Settings · Hide · Customize… · Manage sessions ·
+Remove repository</li>
+<li>Session rows (right-click): Rename · Pin · Mark as unread · Show in Finder ·
+Copy · Open in… · Create nested session · Archive · Delete. Chat rows have
+no Open in… or Create nested session, and add Share as secret gist.</li>
+</ul>
+</li>
+<li><strong>User profile and settings</strong> (bottom): "<code>&lt;user&gt;</code>, open user menu" · Share feedback · Settings</li>
+</ul>
+<h2 id="pull-requests-and-issues-views">Pull requests and Issues views<a class="heading-link" href="#pull-requests-and-issues-views" aria-label="Link to Pull requests and Issues views">#</a></h2>
+<ul>
+<li>Heading and <strong>Open detail panel</strong>. Issues also has <strong>New issue</strong>.
+The 1.1.32 header no longer shows the <strong>All repositories</strong> picker.</li>
+<li>Pull requests tabs: Authored by me · Assigned to me · Involves me · Review
+requests · Done · New view (+)</li>
+<li>Issues tabs: Assigned to me · Created by me · Mentioning me · Done · New view (+)</li>
+<li><strong>Filter: <code>&lt;tab&gt;</code></strong> (filter icon) shows or hides a query box with Simple and
+Query modes. Defaults: <code>state:open author:@me</code> (Authored by me) and
+<code>state:open assignee:@me</code> (Assigned to me).</li>
+<li>In <strong>Query filter mode</strong> (<code>&lt;&gt;</code>), add <code>repo:&lt;owner&gt;/&lt;repo&gt;</code> to the existing
+query to limit the results to one repository. The text field is named
+<strong>Edit filter: <code>&lt;tab&gt;</code></strong>. Check the query when changing tabs. Older versions
+had a separate repository picker with <strong>All repositories</strong> and <strong>Custom</strong>.</li>
+<li>Pull request detail: New session (+ New session options: New session, Chat) ·
+Review (Comment, Approve, Request changes) · Ready to merge · Close detail
+panel; tabs Overview and Changes. A failing check shows "Some checks were not
+successful", "Failing (n)", and an options menu (Open on GitHub, Re-run).
+The PR tab in a session's review panel adds a <strong>Check status</strong> heading with
+<strong>Fix failing checks</strong> (options: Fix with instructions).</li>
+<li><strong>Ready to merge</strong> (merge-readiness button in the PR header and the session
+header) opens the <strong>Merge pull request</strong> panel: <strong>Agent merge</strong> toggle
+("Automatically address reviews, fix CI failures, and resolve conflicts."),
+readiness heading, checks with <strong>Fix failing checks</strong>, and comment status.
+Do not press merge controls during capture.</li>
+<li>Issue detail: New session (+ options) · Assignees · Labels · Type · Add
+property · Create sub-issue · Close issue · Comment</li>
+</ul>
+<h2 id="dashboards-view">Dashboards view<a class="heading-link" href="#dashboards-view" aria-label="Link to Dashboards view">#</a></h2>
+<p>Checked on 1.1.32. The sidebar <strong>Dashboards</strong> item sits between Issues and
+Automations.</p>
+<ul>
+<li>Tab group <strong>Dashboards</strong> with one radio tab per dashboard (default <strong>My
+Work</strong>) and <strong>New dashboard</strong> (+). Top right: <strong>Add column</strong> (icon) and
+<strong>Add widget</strong> ("Add widget, Command + Shift + A"). Smaller controls: "Add
+column between columns N and N+1" and "Add widget after <code>&lt;widget&gt;</code>, column N".</li>
+<li><strong>Add widget</strong> menu: data sources GitHub, Sentry, Datadog, and Slack. The
+GitHub list has Issues, Pull requests, Automations, Merge queue, Actions,
+Deployments, Code scanning, Trending repositories, and Trending developers.</li>
+<li><strong>My Work</strong> has five widgets in three columns: Pulls created and Pulls
+mentioned; Issues assigned and Issues mentioned; Requested reviews. An item
+row shows the title and number, the repository, the age, a checks icon (pull
+requests), and an avatar button ("<code>&lt;user&gt;</code>, show username").</li>
+<li>Each widget header has <strong>Select items</strong> · <strong>Filter</strong> · <strong>Options for
+<code>&lt;widget&gt;</code> widget</strong> (Rename · Duplicate · Delete, shown in red). <strong>Select items</strong>
+adds a checkbox to each item. One selected item shows "1 selected", <strong>Open in
+new session</strong>, <strong>Session opening options</strong>, and <strong>Clear</strong>. <strong>Filter</strong> opens
+"<code>&lt;widget&gt;</code> filters" (Simple and Query filter modes, Search…, State, Author,
+Sort, Add filter). An empty widget shows "No pull requests match these
+filters." or "No issues match these filters." and <strong>Edit filters</strong>.</li>
+<li>Press <strong>Filter</strong> again to close its popover. Pressing a dashboard tab does not
+close it. Widgets move with the keyboard (Enter or Space, then arrow keys).</li>
+<li>Do not press <strong>Open in new session</strong> or <strong>New dashboard</strong> during capture.
+The result of <strong>New dashboard</strong> was not checked.</li>
+</ul>
+<h2 id="automations-view">Automations view<a class="heading-link" href="#automations-view" aria-label="Link to Automations view">#</a></h2>
+<ul>
+<li>Heading with <strong>New automation</strong>. Empty state: "Set up automations",
+<strong>Start automating</strong>, template cards, and a Skills list with a
+<strong>New automation</strong> button for each skill.</li>
+<li>After an automation exists: Search automations… · Templates · New automation;
+<strong>Your automations</strong> cards (Trigger, description, Environment, last run, Run)
+and <strong>Recent runs</strong>.</li>
+<li>New automation form: Name · Trigger (default <strong>Daily</strong>; Manual, Hourly,
+Daily, Weekly, CRON, Issue, Automation failed, Automation completed, Code
+scanning alert, Dependabot alert, Discussion comment, Discussion opened,
+Discussion updated, Pull request, Secret scanning alert, Sub issue added,
+Workflow; 17 items, so the last ones need a scroll) · Hours
+(00:00–23:00, default 09:00; multiple hours can be selected) ·
+Minute (:00, :15, :30, :45) · Run in the cloud · Prompt (Mode default
+Autopilot, model) · repository picker ("Select repository"; "Without a repository,
+this automation will run as a chat.") · <strong>Workspace</strong> picker after a repository
+is chosen (New worktree, Current checkout) · Cancel · Create + "Create
+automation options" → Create and run. <strong>Create</strong> stays disabled until the
+prompt has text.</li>
+<li>CRON trigger: <strong>Expression</strong> fields min · hour · day · month · weekday, each
+with a hint, "Evaluated in local time.", a preview such as "Runs at 8:00 AM
+every day.", and errors such as "Invalid CRON, Minute must be 0 to 59."</li>
+<li>Run in the cloud adds <strong>Add another trigger</strong>, <strong>Tools</strong>, <strong>Type</strong> (Personal
+or Shared), and <strong>AI credit limits</strong>. <strong>Tools</strong> initially shows <strong>Select
+tools</strong>. Its list has <strong>Search tools…</strong> and the groups Issues, Pull Requests,
+Discussions, Repos, Actions, Labels, Code Security, and Automations. Selecting
+Read PR, List PRs, and Search PRs shows <strong>3 tools selected</strong>. The list opens
+above or below the button depending on the available space. <strong>Type</strong>
+Personal (default): "Only you can see this
+automation. AI credits are charged to your user. Actions taken on GitHub use
+your identity." Shared: "Visible to everyone with access to this repository.
+AI credits are charged to the repository owner. Actions taken on GitHub use
+Copilot's identity." The form shows "No models available" until a suitable
+repository is selected. No cloud automation was created during this check.</li>
+<li>Automation detail: name button opens <strong>Automation details</strong> (Tokens, Context,
+Session spend, Environment, Schedule, Next run, Runs, Edit automation, Disable
+automation, Delete automation) · Open as chat · Edit · Run automation. Edit
+opens <strong>Edit automation</strong> with <strong>Delete</strong>, <strong>Cancel</strong>, and <strong>Save
+automation</strong>; <strong>Delete</strong> asks "Delete automation?" before it removes the
+automation. In 1.1.32 the popup is about 340 CSS px wide and its
+<strong>Repository</strong> value does not wrap, so a long name such as
+<code>AI-Agent-Sandbox/copilot-app-for-beginners</code> runs past the right edge. A raw
+window capture with no processing shows the same overflow. It is the app's
+layout, not a capture or sanitizer effect.</li>
+</ul>
+<h2 id="customize-view">Customize view<a class="heading-link" href="#customize-view" aria-label="Link to Customize view">#</a></h2>
+<p>Checked on 1.1.30 (2026-10-17). The old tabs (Featured · MCP · Plugins ·
+Skills · Extensions · Canvas · Installed) were replaced.</p>
+<ul>
+<li>Tabs (AXRadioButton in <strong>Customize sections</strong>): <strong>Browse</strong> · <strong>Installed</strong>.
+Top right: <strong>Add</strong> (AXPopUpButton "Add extension": MCP Server… · Plugin… ·
+Skill · Canvas from URL… · Manage marketplaces…). With the <strong>Skills</strong> filter,
+a <strong>Skill folders</strong> button also appears.</li>
+<li>One search field plus <strong>Filter by type</strong> (AXPopUpButton "Filter by type:
+<code>&lt;type&gt;</code>"): All types · MCP ("External tools and data for agents.") ·
+Plugins ("Preconfigured Copilot capabilities.") · Skills ("Resources for
+specialized tasks.") · Extensions ("Extensions from plugins or direct
+installs.") · Canvas ("Agent-driven workflow interfaces."). The placeholder
+follows the filter ("Search MCP servers", "Search plugins", "Search skills",
+"Search installed …"). The search text and filter carry over between tabs.
+Press the filter button with AXPress; AXShowMenu does not always open it.</li>
+<li>Browse: <strong>Editor's picks</strong> cards (badge Canvas or Skill; Install or Enable),
+then <strong>All integrations</strong> with category tabs (All · Plan · Build · Review ·
+Test · Ship · Monitor · Design · Knowledge · Data · Communication). MCP rows
+have <strong>Add server, <code>&lt;name&gt;</code></strong>; plugin rows have <strong>Install <code>&lt;name&gt;</code></strong>. An
+installed item shows its Actions menu, status, and toggle in Browse too.</li>
+<li>MCP <strong>Add server</strong> opens a dialog titled with the server name (About, View
+on GitHub, Configuration: Server name, Server type Local/HTTP/SSE, URL,
+Headers, OAuth Client ID, Timeout; Cancel · Add server). Installed servers
+show <strong>Connected</strong> (green check icon), an enabled toggle, and Actions
+(Edit configuration · Remove; Remove asks "Remove <code>&lt;name&gt;</code>?").</li>
+<li>Plugin "view details" opens a dialog with About and "This plugin is not
+currently installed." (Cancel · Install). It does not show the source
+repository or marketplace. Marketplaces are not grouped in Browse; search
+finds plugins directly. <strong>Manage marketplaces…</strong> has a Source field
+("owner/repo, Git URL, or local path"), <strong>Add</strong>, and a Marketplaces list
+(awesome-copilot, Default).</li>
+<li>Installed: sections <strong>MCP Servers</strong> (Add server) · <strong>Plugins</strong> (Update all,
+Add plugin; rows with Actions and a toggle) · <strong>Extensions</strong> (Browse
+extensions) · <strong>Canvas</strong> (Built-in Editor, Browser, Terminal, then plugin
+and Personal canvases, each with "Open in new session") · <strong>Skills</strong>
+(Browse skills). Skill rows show the source under the name, for example
+"Project: <code>&lt;project&gt;</code>", with a toggle. There is no All · Project · Built-in
+filter.</li>
+</ul>
+<h2 id="session-composer">Session composer<a class="heading-link" href="#session-composer" aria-label="Link to Session composer">#</a></h2>
+<ul>
+<li>AXTextArea <strong>Message</strong> — placeholder: "Ask anything. Use / for commands, @ files, &amp; sessions, # issues..." (in Plan mode: "Plan a task. …")</li>
+<li>AXPopUpButton <strong>Add context &amp; more</strong> · <strong>Mode: <code>&lt;mode&gt;</code></strong> · model and
+reasoning (for example "GPT-6.1 Sol · Medium") · Set up voice dictation · Send message</li>
+<li>Mode menu: Interactive ("Step-by-step collaboration") · Plan ("Plan first,
+execute when ready") · Autopilot ("End-to-end execution without
+interruption") · <strong>Tool permissions</strong> (submenu: Always ask · Assisted
+(Experimental) · Approve all). A new 1.1.26 profile defaults to <strong>Approve
+all</strong> (<code>permission-mode-default-on</code> in <code>app_state</code>).</li>
+<li>Model and reasoning menu (1.1.32): <strong>Copilot Fusion</strong> switch. When enabled,
+<strong>Effort level</strong> offers <strong>Standard</strong>, <strong>High</strong>, and <strong>Max</strong>, followed by
+<strong>Learn more</strong> (<code>https://gh.io/github-copilot-fusion</code>). The composer shows
+<strong>Copilot Fusion · Standard</strong> for the course setting. Turn off the switch
+to choose an individual model with <strong>Model</strong>; <strong>Effort</strong> and <strong>Context
+window</strong> depend on the selected model. Restore the original model choice
+and effort level after a test.</li>
+<li>AXComboBox <strong>Project: <code>&lt;project&gt;</code></strong> (or <strong>Chat</strong>)</li>
+<li>AXPopUpButton <strong>Workspace: <code>&lt;choice&gt;</code>, branch: <code>&lt;branch&gt;</code></strong> — menu heading
+<strong>Where to work</strong>: New worktree ("Separate directory for each session") ·
+Current checkout ("Work in the existing checkout") · Cloud ("Runs in a cloud
+sandbox") · Base branch (submenu). The label reads "New worktree · main".
+The app remembers the last choice across views and restarts. <strong>Create from</strong>
+always makes a new worktree.</li>
+<li><strong>Agent: <code>&lt;agent&gt;</code></strong> picker appears only when a custom agent is loaded (menu:
+Default agent, then custom agents). <code>/agent</code> ("Choose a custom agent for this
+session.") lists Default and custom agents. A new agent file needs an app
+restart before it appears.</li>
+<li><strong>Review plan</strong> replaces the composer after a Plan-mode plan. Options:
+Approve and implement this plan (switches to Autopilot) · Exit plan mode and
+I will prompt myself (returns to Interactive) · Suggest changes to the plan…
+(text field) · Cancel · Continue. Each option shows a short badge, and its
+Accessibility label is the badge, a period, and the option text. Badges have
+changed between versions, so find options by their text, and do not use the
+badge in course text. A mouse click on an option submits it at once. AXPress
+only selects an option, and <strong>Continue</strong> or Return then submits the selected
+option (the first option by default). The plan also opens in a <strong>Plan</strong> tab
+in the review panel. The agent often asks a <strong>Question</strong> first (answer
+options, a free-text answer field, Skip, Continue).</li>
+<li>Items above the composer: <strong>Changes +n −n</strong> (Accessibility label "Open
+changes, Command + Backslash"; it opens the <strong>Changes (n), +n, -n</strong> tab),
+<strong>PR #n</strong>, and <strong>Background n</strong>. <strong>Background n</strong> opens <strong>Background
+activity</strong>: Running and Completed tasks, a Stop button for each running task,
+and a <strong>Detached</strong> label on detached tasks. An attached running task keeps
+the turn open.</li>
+<li><code>/context</code> opens the usage popup: <strong>Plan</strong> (or <strong>Usage hidden</strong> with Streamer
+Mode), <strong>Session</strong> AI credits, <strong>Tokens</strong>, and <strong>Context</strong>, followed by
+<strong>View usage and plan...</strong>. Expand <strong>Context</strong> to see its breakdown.
+It needs an active conversation: as the first message of a new session,
+<strong>Send</strong> and Return do nothing (1.1.26). Select the session name in the header
+for working and base branches, Remote control, Path, Project, Session name,
+and Session ID.</li>
+<li><code>/agent</code> appears in the <code>/</code> list only after a custom agent is loaded.</li>
+</ul>
+<h2 id="session-view-and-review-panel">Session view and review panel<a class="heading-link" href="#session-view-and-review-panel" aria-label="Link to Session view and review panel">#</a></h2>
+<ul>
+<li>Header: <code>&lt;session title&gt; · &lt;repo&gt;/&lt;branch&gt;</code> (long branch names are shortened
+with an ellipsis) · Run · Open in Visual Studio Code · Open in other apps ·
+<strong>Create PR</strong> (with Create PR options) when the branch has changes</li>
+<li><strong>Changes</strong> tab toolbar (1.1.26): scope menu ("Uncommitted n files, changes
+scope": Committed · Uncommitted) on the left; on the right, branch actions
+for <code>&lt;branch&gt;</code> (Commit changes · Push changes · Rename branch) · Collapse all
+files · Diff view options · Show file tree.</li>
+<li><strong>Toggle panel, Command + Option + B</strong> opens the review panel (the View menu
+item is <strong>Toggle Panel</strong>). On the New view, the menu item is
+visible and enabled but does nothing, so submit a first prompt (or use
+<strong>Create from</strong>) before you open the panel. A new panel shows a list:
+Changes · Browser · Terminal · Files · Canvas. <strong>Maximize panel, Command +
+Option + E</strong> widens it.</li>
+<li><strong>Add tab, Command + T</strong> (+): Changes · Terminal · Browser · Files · Side chat ·
+Insights · Canvas. <strong>Canvas</strong> opens a submenu with installed canvases, then
+"Discover more": Import canvas from gist/URL · Import canvas from repo. Before
+the first prompt of a session, the submenu shows only the import items.</li>
+<li>Sidebar session row &gt; right-click &gt; <strong>Delete</strong> opens <strong>Delete session?</strong>
+("Permanently deletes <code>&lt;name&gt;</code> and all its files (about n MB)", "Uncommitted
+changes are backed up to a recovery branch before deletion", Don't ask
+again, Cancel, Delete session). The app then removes the session branch.
+Sessions from <strong>Create from</strong> &gt; <code>main</code> are all named <strong>main</strong>. Identify a row
+by its Accessibility label, which includes "Last updated …".</li>
+<li>Browser tab: URL field, Light/Dark preview theme, <strong>Pick &amp; Polish,
+Command + Shift + C</strong>.</li>
+<li><strong>Resize panel</strong> splitter (AXValue 30–80) responds to Left/Right arrow keys
+when focused.</li>
+</ul>
+<h2 id="new-content">New content<a class="heading-link" href="#new-content" aria-label="Link to New content">#</a></h2>
+<ul>
+<li>Composer for a chat or selected project</li>
+<li>Project picker: Search · Chat · connected projects · Add GitHub repository · Clone repository · Open folder</li>
+<li>Three suggested prompt cards that change between visits</li>
+<li>Footer: "GitHub Copilot uses AI. Check for mistakes."</li>
+</ul>
+<h2 id="settings-dialog">Settings dialog<a class="heading-link" href="#settings-dialog" aria-label="Link to Settings dialog">#</a></h2>
+<ul>
+<li>Standard categories: General · Accounts · Sessions · Themes · Accessibility ·
+Voice dictation · Customize · Model providers · Experimental, then a
+<strong>Repositories</strong> list. A repository page has <strong>Show in sidebar</strong> and sandbox settings.</li>
+<li>The General category can show the current app version. Remove that version
+from course screenshots because it changes frequently.</li>
+<li>Sessions &gt; <strong>Default branch prefix</strong> has a <strong>Reset default branch prefix</strong>
+button that restores <code>%username%-</code>.</li>
+</ul>
+<h2 id="notes-for-the-course">Notes for the course<a class="heading-link" href="#notes-for-the-course" aria-label="Link to Notes for the course">#</a></h2>
+<ul>
+<li>Enable and verify Streamer Mode before mapping or capturing. It hides
+unreleased features that the public cannot access.</li>
+<li>The app's docs can still say "My work". Follow the app: the sidebar has
+separate <strong>Pull requests</strong> and <strong>Issues</strong> views. The default dashboard on the
+<strong>Dashboards</strong> view is named <strong>My Work</strong>.</li>
+<li><strong>Chats</strong> and connected repositories appear under <strong>Sessions</strong>.</li>
+<li>The <strong>+</strong> (<strong>New chat</strong>) on the <strong>Chats</strong> row, and the <strong>+</strong> and <strong>Create
+from</strong> icons on each project row, appear only while the pointer is over that
+row. Screenshots taken without hover do not show these controls, so do not
+report them as missing. Course steps should tell learners to point to the
+row first. The <strong>+</strong> next to the <strong>Sessions</strong> heading is always visible.</li>
+<li>The <strong>Start session in</strong> group of the Sessions <strong>+</strong> menu lists visible
+projects. A first-run learner has no project yet, so hide the project
+(Settings &gt; project &gt; Show in sidebar) to show their menu, then show it again.</li>
+<li><strong>New session</strong> on a project opens the New view with that project selected.
+The session is created when you submit the first prompt.</li>
+<li><code>07-automations/assets/app-automation-schedule.webp</code> shows the <strong>Automation
+details</strong> popup, whose long <strong>Repository</strong> value runs past the card edge in
+the app. The course image fades that text out over the last five characters
+(about 48 px) before the card's right edge, and it restores the edge and
+shadow pixels from a clean row. If a retake still has this overflow, apply
+the same fade. Do not add it if the app already keeps the text inside the card.</li>
+<li>In the <strong>Create from</strong> dialog, Return on a search that matches no branch
+creates a new local branch with the typed text. Check the search text before
+you press Return.</li>
+</ul>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#menus">Menus</a><a href="#onboarding-first-run">Onboarding (first run)</a><a href="#sidebar-navigation">Sidebar (navigation)</a><a href="#pull-requests-and-issues-views">Pull requests and Issues views</a><a href="#dashboards-view">Dashboards view</a><a href="#automations-view">Automations view</a><a href="#customize-view">Customize view</a><a href="#session-composer">Session composer</a><a href="#session-view-and-review-panel">Session view and review panel</a><a href="#new-content">New content</a><a href="#settings-dialog">Settings dialog</a><a href="#notes-for-the-course">Notes for the course</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

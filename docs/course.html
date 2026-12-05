@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>GitHub Copilot app for Beginners · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>README.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/README.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div><article class="markdown-body"><p><img decoding="async" loading="lazy" src="media/assets/github-copilot-app-for-beginners.webp" alt="GitHub Copilot app for Beginners"></p>
+<p><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE"><img decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a> 
+<a href="https://docs.github.com/en/copilot/concepts/agents/github-copilot-app"><img decoding="async" loading="lazy" src="https://img.shields.io/badge/GitHub-Copilot_App_Docs-00a3ee?style=flat-square&logo=github" alt="GitHub Copilot app documentation"></a> 
+<a href="#target-audience"><img decoding="async" loading="lazy" src="https://img.shields.io/badge/Level-Beginner-success?style=flat-square" alt="Course level"></a></p>
+<p>🎯 <a href="#what-youll-learn">What You'll Learn</a>   👥 <a href="#target-audience">Target Audience</a>   🤖 <a href="#understanding-the-github-copilot-family">Copilot Family</a>   📚 <a href="#course-structure">Course Structure</a></p>
+<h1 id="github-copilot-app-for-beginners">GitHub Copilot app for Beginners<a class="heading-link" href="#github-copilot-app-for-beginners" aria-label="Link to GitHub Copilot app for Beginners">#</a></h1>
+<blockquote>
+<p>Learn to direct and orchestrate AI coding agents from a single desktop app.</p>
+</blockquote>
+<p>The GitHub Copilot app is a desktop control center for working with coding agents, giving you one place to direct, observe, and validate their work. Instead of simply asking AI for code, you can give agents a goal, provide the right context, and let them plan and take action while you stay in control of the work.</p>
+<p>The app brings sessions, plans, code changes, tests, browser previews, AI chats, issues, pull requests, and more into one place, making it easier to direct agentic work and review the results without constantly switching between tools.</p>
+<p>Throughout this course, you'll learn to treat Copilot app as a place to guide, review, and validate work, not as a magic code button. You'll practice providing effective context, choosing the right session mode, reviewing evidence, and deciding when automation makes sense and when you should stay more closely involved.</p>
+<p><img decoding="async" loading="lazy" src="media/assets/app-github-copilot-app.webp" alt="GitHub Copilot app"></p>
+<p><a id="what-youll-learn"></a></p>
+<h2 id="what-youll-learn-1">🎯 What You'll Learn<a class="heading-link" href="#what-youll-learn-1" aria-label="Link to 🎯 What You'll Learn">#</a></h2>
+<p>By the end of the course, you'll be able to:</p>
+<ul>
+<li>Install, sign in, and set up the GitHub Copilot app</li>
+<li>Start sessions from prompts, branches, and pull requests, and attach issues as context</li>
+<li>Explain Interactive, Plan, and Autopilot modes</li>
+<li>Use worktree-backed sessions without colliding with your main branch</li>
+<li>Attach and manage agent context</li>
+<li>Review diffs, run tests, preview a web app, and validate changes</li>
+<li>Use the <strong>Issues</strong> and <strong>Pull requests</strong> views for issues, PRs, review comments, and failing checks</li>
+<li>Understand where settings, instructions, skills, custom agents, MCP servers, plugins, canvases, and automations fit</li>
+</ul>
+<p>The main sample used throughout the course can be found at:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">samples/book-app-web
+</code></pre>
+<h2 id="target-audience">Target Audience<a class="heading-link" href="#target-audience" aria-label="Link to Target Audience">#</a></h2>
+<p>This course is designed for:</p>
+<ul>
+<li>Developers who want to orchestrate, guide, and review agent-driven coding work</li>
+<li>Students and self-taught learners who want a guided path</li>
+<li>Teams evaluating how to keep humans in control while agents do more work</li>
+<li>Copilot CLI or IDE Copilot users who want to understand where the desktop app fits</li>
+</ul>
+<p>No agentic development experience is required. Basic GitHub, Git, and software development familiarity will help. The sample app is a small React/Vite project, so basic npm command familiarity helps in the development chapters. Use the current <a href="https://nodejs.org">Node.js LTS</a> for <code>samples/book-app-web</code>.</p>
+<p>The GitHub Copilot app works with a Copilot plan or with your own model provider.</p>
+<p><a id="understanding-the-github-copilot-family"></a></p>
+<h2 id="understanding-the-github-copilot-family-1">🤖 Understanding the GitHub Copilot Family<a class="heading-link" href="#understanding-the-github-copilot-family-1" aria-label="Link to 🤖 Understanding the GitHub Copilot Family">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Where it runs</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub Copilot app (this course)</td>
+<td>Desktop app</td>
+<td>Supervising multi-agent sessions, plans, diffs, browser validation, PRs, canvases, and automations</td>
+</tr>
+<tr>
+<td>GitHub Copilot in IDEs</td>
+<td>VS Code, Visual Studio, JetBrains, and other editors</td>
+<td>Agents, inline suggestions, chat, and editor-centered coding</td>
+</tr>
+<tr>
+<td>GitHub Copilot CLI</td>
+<td>Terminal</td>
+<td>Terminal-native agent work and command-line workflows</td>
+</tr>
+<tr>
+<td>Copilot cloud agent</td>
+<td>GitHub-hosted environment</td>
+<td>Background work on issues and cloud sessions when enabled</td>
+</tr>
+</tbody>
+</table></div>
+<p><img decoding="async" loading="lazy" src="media/assets/copilot-family-comparison.webp" alt="Where the GitHub Copilot app fits across Copilot surfaces"></p>
+<p>This course focuses on the GitHub Copilot app. Along the way, you'll see how it connects to GitHub, local tools, browser previews, terminal output, and cloud capabilities when available.</p>
+<p><a id="course-structure"></a></p>
+<h2 id="course-structure-1">📚 Course Structure<a class="heading-link" href="#course-structure-1" aria-label="Link to 📚 Course Structure">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align:center">Chapter</th>
+<th>Title</th>
+<th>What learners do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">00</td>
+<td><a href="chapter-00.html">Setup</a></td>
+<td>Prepare the course environment</td>
+</tr>
+<tr>
+<td style="text-align:center">01</td>
+<td><a href="chapter-01.html">Tour the App</a></td>
+<td>Learn why you'd use the app, then tour chats, project sessions, modes, models, and settings</td>
+</tr>
+<tr>
+<td style="text-align:center">02</td>
+<td><a href="chapter-02.html">Sessions, Worktrees, and Context</a></td>
+<td>Start isolated worktree sessions and use <code>@</code>, <code>#</code>, and <code>/</code> for context and commands</td>
+</tr>
+<tr>
+<td style="text-align:center">03</td>
+<td><a href="chapter-03.html">Development and GitHub Workflows</a></td>
+<td>Review, debug, test, and preview a change, then move it through issues, PRs, review comments, and checks</td>
+</tr>
+<tr>
+<td style="text-align:center">04</td>
+<td><a href="chapter-04.html">Skills and Custom Agents</a></td>
+<td>Update a review skill, create a read-only custom agent, and validate one skill-guided improvement</td>
+</tr>
+<tr>
+<td style="text-align:center">05</td>
+<td><a href="chapter-05.html">MCP Servers and Plugins</a></td>
+<td>Retrieve documentation through an MCP server and use a plugin's skill for a focused recommendation</td>
+</tr>
+<tr>
+<td style="text-align:center">06</td>
+<td><a href="chapter-06.html">Canvases</a></td>
+<td>Try a community canvas, then use <code>/create-canvas</code> to build boards that keep the plan, progress, and validation evidence visible</td>
+</tr>
+<tr>
+<td style="text-align:center">07</td>
+<td><a href="chapter-07.html">Automations</a></td>
+<td>Create a manual PR review readiness report, schedule it, then learn about event triggers and cloud automations</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-this-course-works">📖 How This Course Works<a class="heading-link" href="#how-this-course-works" aria-label="Link to 📖 How This Course Works">#</a></h2>
+<p>After the setup chapter, each chapter follows the same beginner-friendly pattern:</p>
+<ol>
+<li>An introduction: why the topic matters</li>
+<li>A recording-studio analogy ("From the Studio")</li>
+<li>Core agent-development concepts</li>
+<li>Hands-on exercises using <code>samples/book-app-web</code></li>
+<li>Key takeaways, an assignment (from Chapter 02 on), and source references</li>
+</ol>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+When a chapter shows a model response, remember that model output varies due to the non-deterministic nature of LLMs. Your app version, model, reasoning setting, repository context, and enabled tools can also change the structure of the response.</p>
+</blockquote>
+<h2 id="references">References<a class="heading-link" href="#references" aria-label="Link to References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/copilot/concepts/agents/github-copilot-app">GitHub Copilot app overview</a></li>
+<li><a href="https://www.youtube.com/watch?v=LsA4vIX_3UY&list=PLNBWjViYXaIY">GitHub Copilot app videos</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/getting-started">Getting started with the app</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/agent-sessions">Working with sessions</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests">Issues and pull requests</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/using-automations">Using automations</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/working-with-canvas-extensions">Working with canvas extensions</a></li>
+<li><a href="https://docs.github.com/copilot/how-tos/github-copilot-app/customize-github-copilot-app">Customizing the GitHub Copilot app</a></li>
+<li><a href="https://github.com/github/app">Public app repository</a></li>
+<li><a href="https://github.com/github/app/blob/main/changelog.md">GitHub Copilot app changelog</a></li>
+</ul>
+<h2 id="appendices">Appendices<a class="heading-link" href="#appendices" aria-label="Link to Appendices">#</a></h2>
+<ul>
+<li><a href="reference-glossary.html">Glossary</a></li>
+<li><a href="reference-appendices-git-worktrees.html">Git worktrees</a></li>
+<li><a href="reference-appendices-training-github-scenarios.html">Training GitHub scenarios</a></li>
+<li><a href="reference-appendices-troubleshooting-reference.html">Troubleshooting reference</a></li>
+<li><a href="reference-samples-book-app-web-readme.html">Book App Web sample</a></li>
+</ul>
+<h2 id="license">License<a class="heading-link" href="#license" aria-label="Link to License">#</a></h2>
+<p>This project is licensed under the terms of the MIT open source license. Please refer to the <a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">LICENSE</a> file for the full terms.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#what-youll-learn-1">🎯 What You&#39;ll Learn</a><a href="#target-audience">Target Audience</a><a href="#understanding-the-github-copilot-family-1">🤖 Understanding the GitHub Copilot Family</a><a href="#course-structure-1">📚 Course Structure</a><a href="#how-this-course-works">📖 How This Course Works</a><a href="#references">References</a><a href="#appendices">Appendices</a><a href="#license">License</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

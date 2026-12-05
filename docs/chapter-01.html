@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Tour the App · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="chapter" data-chapter="01">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav active" href="chapter-01.html" aria-current="page"><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="page-heading"><div class="breadcrumb"><a href="index.html">Workshop</a><span>/</span><span>Chapter 01</span></div><h1>Tour the App</h1><p>Find the work surfaces and choose a session, mode, and model for the task.</p><div class="lesson-meta"><span>30 min estimate</span><span>Orient</span><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/01-tour-the-app/README.md">View source</a><a href="instructor.html#01">Teach this chapter <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div></div><div class="lesson-outcome"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m13.28 3.22-7.53 7.53-3.03-3.03-1.06 1.06 3.56 3.56a.75.75 0 0 0 1.06 0l8.06-8.06Z"/></svg><div><strong>What you’ll be able to do</strong><p>Explain chats versus project sessions, and autonomy versus model effort.</p></div></div><article class="markdown-body">
+<blockquote>
+<p><strong>What if you could move from first prompt to pull request without manually piecing together context across multiple tools?</strong></p>
+</blockquote>
+<p>Now that the app is installed and connected to the course repository, this chapter answers why the desktop app helps if you already use GitHub Copilot in an editor or terminal. Then you'll tour the main navigation and compare chats with project sessions. You'll also explore the Projects feature for ongoing goals. You'll learn how session modes control how much the agent does on its own, how to choose a model and reasoning effort, and where to find the app settings.</p>
+<h2 id="learning-objectives">Learning Objectives<a class="heading-link" href="#learning-objectives" aria-label="Link to Learning Objectives">#</a></h2>
+<p>By the end of this chapter, you'll be able to:</p>
+<ul>
+<li>Explain why you should use the GitHub Copilot app compared to using Copilot in an editor or Copilot CLI in the terminal</li>
+<li>Identify key app features and settings</li>
+<li>Choose between a chat and a project session for a task</li>
+<li>Explain how Projects can be used to coordinate work toward an ongoing goal</li>
+<li>Explain the session modes: Interactive, Plan, and Autopilot</li>
+<li>Select a model and reasoning effort based on task complexity</li>
+<li>Use prompt history to reuse and search previous prompts</li>
+<li>Retry a response with a different model or reasoning effort</li>
+<li>Try voice dictation (optional)</li>
+</ul>
+<blockquote>
+<p>⏱️ <strong>Estimated Time</strong>: ~30 minutes</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<p>If you jumped straight here, pause and complete <a href="chapter-00.html">Chapter 00: Setup</a> to install the app and connect your repository.</p>
+<h2 id="why-use-the-github-copilot-app">Why Use the GitHub Copilot app?<a class="heading-link" href="#why-use-the-github-copilot-app" aria-label="Link to Why Use the GitHub Copilot app?">#</a></h2>
+<p>If you already use GitHub Copilot in VS Code or use Copilot CLI in the terminal, why bother with a separate app?</p>
+<p>GitHub Copilot in the editor or terminal is excellent next to the code you already have open. The harder part is supervising agent work end to end: planning, isolated edits, tests, previews, issues, and pull requests. When that work is spread across tools, you have to piece the story together yourself and ask "where was I?"</p>
+<p>The app does not replace your editor. It gives you a single desktop control center to run and review agent work:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>What it feels like</th>
+<th>What the Copilot app adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shared working copy</td>
+<td>Two agent tasks touch the same folder and branch, and the changes blur together</td>
+<td>Project sessions keep focused work separate (Chapter 02 explains worktrees)</td>
+</tr>
+<tr>
+<td>Scattered evidence</td>
+<td>Plan in chat, diff in the editor, tests in a terminal, PR in the browser</td>
+<td>Sessions, diffs, terminal output, browser previews, and GitHub work in one app</td>
+</tr>
+<tr>
+<td>Explore versus change</td>
+<td>A quick question and a real code change feel the same until files start changing</td>
+<td>Chats for safe questions; project sessions when you are ready to work in a repo</td>
+</tr>
+<tr>
+<td>Progress buried in chat</td>
+<td>Plan steps, checks, and notes scroll away in a long chat thread, so you keep asking the agent where things stand</td>
+<td>Canvases give you and the agent a shared board in the side panel that you both update (Chapter 06 covers canvases)</td>
+</tr>
+<tr>
+<td>Repeat work</td>
+<td>You retype the same prompt every week for PR summaries, checks, or cleanup</td>
+<td>Automations save a prompt and run it on demand, on a schedule, or from GitHub events</td>
+</tr>
+</tbody>
+</table></div>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/editor-vs-app.webp" alt="Editor versus GitHub Copilot app"></p>
+<p>Keep VS Code, Visual Studio, JetBrains, or your usual editor for deep editing. From the app, you can open the same project in VS Code any time you want a full editor.</p>
+<h2 id="tour-the-app">Tour the App<a class="heading-link" href="#tour-the-app" aria-label="Link to Tour the App">#</a></h2>
+<p>Open the GitHub Copilot app and notice these areas in the sidebar:</p>
+<h3 id="new">New<a class="heading-link" href="#new" aria-label="Link to New">#</a></h3>
+<p>This is the landing view. You can start a chat without a project, select a connected project for a project session, choose a mode and model, or start from one of the suggested prompts.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-new-page.webp" alt="New view"></p>
+<h3 id="pull-requests">Pull requests<a class="heading-link" href="#pull-requests" aria-label="Link to Pull requests">#</a></h3>
+<p>This view lists the GitHub pull requests that involve you. Tabs such as <strong>Authored by me</strong> and <strong>Review requests</strong> filter the list. Use the filter icon and a <code>repo:OWNER/REPOSITORY</code> query to limit the results to one repository. Chapter 03 shows the steps. Open a pull request to read its checks and comments, or start a session to work on it. The practice pull requests created during the setup chapter appear on the <strong>Authored by me</strong> tab.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-pull-requests-page.webp" alt="Pull requests view"></p>
+<h3 id="issues">Issues<a class="heading-link" href="#issues" aria-label="Link to Issues">#</a></h3>
+<p>This view works the same way for GitHub issues, with tabs such as <strong>Assigned to me</strong> and <strong>Created by me</strong>. You can start a session from an issue, or select <strong>New issue</strong> to create one. The practice issues created during setup are assigned to you, so they appear on the <strong>Assigned to me</strong> tab.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-issues-page.webp" alt="Issues view"></p>
+<h3 id="dashboards">Dashboards<a class="heading-link" href="#dashboards" aria-label="Link to Dashboards">#</a></h3>
+<p>This view shows your GitHub work as a board of widgets, small panels that each show a filtered list. You can see what needs your attention without opening each list. The default <strong>My Work</strong> dashboard has these widgets: <strong>Pulls created</strong>, <strong>Pulls mentioned</strong>, <strong>Issues assigned</strong>, <strong>Issues mentioned</strong>, and <strong>Requested reviews</strong>. The practice pull requests and issues created during the setup chapter appear in <strong>Pulls created</strong> and <strong>Issues assigned</strong>.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-dashboards-page.webp" alt="Dashboards view showing the My Work dashboard with the Pulls created, Issues assigned, Requested reviews, Pulls mentioned, and Issues mentioned widgets"></p>
+<h3 id="automations">Automations<a class="heading-link" href="#automations" aria-label="Link to Automations">#</a></h3>
+<p>The <strong>Automations</strong> view is where you create recurring agent tasks. The view shows templates that can run manually or on a daily or weekly cadence. Automations can also be triggered by events. You choose local or cloud execution when you configure an automation. Chapter 07 covers automations.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-automations-page.webp" alt="Automations view"></p>
+<h3 id="customize">Customize<a class="heading-link" href="#customize" aria-label="Link to Customize">#</a></h3>
+<p>This is where you manage the ways to extend the app: skills, Model Context Protocol (MCP) servers, plugins, extensions, and canvases. You don't need any of them yet. Chapter 04 covers skills and custom agents, Chapter 05 covers MCP servers and plugins, and Chapter 06 introduces canvases.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-customize-page.webp" alt="Customize view with the Browse tab selected, showing the search box, Editor's picks, and a list of MCP servers"></p>
+<h3 id="sessions-and-chats">Sessions and Chats<a class="heading-link" href="#sessions-and-chats" aria-label="Link to Sessions and Chats">#</a></h3>
+<p>The <strong>Sessions</strong> area of the sidebar lists each connected project. After you start your first chat, a <strong>Chats</strong> row also appears there. The <a href="#chats-project-sessions-and-modes">Chats, Project Sessions, and Modes</a> section explains when to use each session type.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-sessions-and-chats.webp" alt="Sessions area of the sidebar showing the Chats row with one chat and the copilot-app-for-beginners project with one session"></p>
+<h3 id="projects">Projects<a class="heading-link" href="#projects" aria-label="Link to Projects">#</a></h3>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+Projects is in <strong>public preview</strong> and can change. It is optional for this course. To turn it on, open <strong>Settings</strong> &gt; <strong>Experimental</strong>, then turn on <strong>Projects</strong>.</p>
+</blockquote>
+<p>A <strong>Project</strong> gives Copilot an ongoing goal. You describe the goal, and Copilot coordinates the work. It can start sessions, create artifacts such as reports, and set up recurring tasks when you ask. A Project can use one repository, several repositories, or no repository. You follow all of its work in one place, not in each session.</p>
+<p>For example, a Project could collect feedback about the course book app, find common problems, and start follow-up work. When you get new feedback, you go back to the same Project and do not start again.</p>
+<p>A Project is different from a <strong>project session</strong>, which is one session in one repository.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-projects-page.webp" alt="Projects view showing a book app Project in the sidebar, its conversation, and the Overview panel with one finished session under Done"></p>
+<details>
+<summary>Learn how to enable and use Projects</summary>
+<p>The course uses <strong>project session</strong> for a session connected to a repository. <strong>Projects</strong> is a separate feature that coordinates work across tasks and sessions. Adding a repository to the app does not create one of these Projects.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Use this</th>
+<th>When you need to...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chat</td>
+<td>Ask a general question without selecting a repository</td>
+</tr>
+<tr>
+<td>Project session</td>
+<td>Inspect, plan, or change code in a specific repository</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>Coordinate related work toward an ongoing goal</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="enable-projects">Enable Projects<a class="heading-link" href="#enable-projects" aria-label="Link to Enable Projects">#</a></h4>
+<p>Open <strong>Settings</strong> with the gear icon at the bottom of the sidebar. Select <strong>Experimental</strong>, then turn on <strong>Projects</strong> under <strong>Orchestration</strong>. To find the switch quickly, type <code>Projects</code> in the <strong>Filter experiments</strong> box.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-enable-projects.webp" alt="Settings with Experimental selected, the experiments filtered to Projects, and the Projects switch turned on under Orchestration"></p>
+<p>Close <strong>Settings</strong>. The <strong>Projects</strong> area appears in the sidebar. If the switch is not available in your app, continue with the rest of the tour.</p>
+<h4 id="start-a-project">Start a Project<a class="heading-link" href="#start-a-project" aria-label="Link to Start a Project">#</a></h4>
+<p>Select <strong>+</strong> next to <strong>Projects</strong> (callout 1) to open <strong>New project</strong>. The page shows starting points such as <strong>Start with one or more repositories</strong>, <strong>Work on parallel tasks</strong>, and <strong>Triage recent issues</strong>.</p>
+<p>Repositories are optional. To add repositories, select <strong>Start with one or more repositories</strong> (callout 2). Under <strong>Which repositories should this project use?</strong>, select a suggestion or search by repository owner and name, then select the repository (callout 3). Select <strong>Continue</strong> (callout 4). Copilot names the Project and asks what you want to work on.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-new-project.webp" alt="New project page with the plus next to Projects, Start with one or more repositories, the selected training repository, and Continue marked with callouts 1 to 4"></p>
+<p>In the prompt box, describe the goal, the first task, the expected result, and any limits. For example:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">Use this project to track improvements to the book app in samples/book-app-web.
+First, explain the current search, filters, and reading statistics.
+List three questions we can use to collect learner feedback.
+Do not change files, open pull requests, or create scheduled tasks.
+</code></pre>
+<p>Sending the prompt starts the work. You do not need to start a Project to complete this tour.</p>
+<h4 id="follow-progress-and-share-context">Follow Progress and Share Context<a class="heading-link" href="#follow-progress-and-share-context" aria-label="Link to Follow Progress and Share Context">#</a></h4>
+<p>The right-hand panel has tabs for the Project's work:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>What you can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Overview</strong></td>
+<td>Review work under <strong>Needs input</strong>, <strong>Open</strong>, <strong>Working</strong>, and <strong>Done</strong>. <strong>Open</strong> contains work with an open pull request. Select a session to inspect its conversation, changes, pull request, or plan. Use <strong>Steer this session</strong> to give that session further direction.</td>
+</tr>
+<tr>
+<td><strong>Library</strong></td>
+<td>Add supporting files and folders, and open generated artifacts. Under <strong>All Files</strong>, <strong>Agent</strong> contains generated artifacts and <strong>User</strong> contains material you added.</td>
+</tr>
+<tr>
+<td><strong>Automations</strong></td>
+<td>Check recurring tasks, their schedules, and their next run times. You can edit a schedule, pause a task, or delete it from its menu.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Open <strong>Overview</strong> to find work that needs your attention. Review <strong>Needs input</strong> for decisions, reviews, and permission requests. In the screenshot at the start of this section, the Project started one read-only session, and that session shows under <strong>Done</strong> when it finishes.</p>
+<p>Open <strong>Library</strong> to share supporting material. Select <strong>+</strong> (<strong>Add to Library</strong>) (callout 1), then <strong>Add file…</strong> or <strong>Add folder…</strong> (callout 2). Tell Copilot which material to use for the task.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-project-library.webp" alt="Library tab with the Add to Library menu open, showing Add file and Add folder, marked with callouts 1 and 2"></p>
+<p>To request recurring work, describe the task and schedule in the Project's conversation. For example, you could ask for a weekly summary of feedback in its Library. Open <strong>Automations</strong> to check the resulting schedule. Until you ask for recurring work, the tab is empty. Chapter 07 covers automations in more detail.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-project-automations.webp" alt="Automations tab of the Project with no recurring tasks yet"></p>
+<p>Return to the Project's conversation to give a follow-up task or change the goal. See <a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects">Working with projects in the GitHub Copilot app</a> for more examples.</p>
+</details>
+<h2 id="chats-project-sessions-and-modes">Chats, Project Sessions, and Modes<a class="heading-link" href="#chats-project-sessions-and-modes" aria-label="Link to Chats, Project Sessions, and Modes">#</a></h2>
+<h3 id="from-the-studio-in-the-control-room">From the Studio: In the Control Room<a class="heading-link" href="#from-the-studio-in-the-control-room" aria-label="Link to From the Studio: In the Control Room">#</a></h3>
+<p>A producer in the control room doesn't handle every song the same way. Some quick questions just need a fast answer. Some instrument takes need close direction. Some need the arrangement charted out first.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/producer-control-room-modes.webp" alt="Producer's control room with a Chat Session and Project Session switch and Interactive, Plan, and Autopilot sections on the mixing desk"></p>
+<p>The GitHub Copilot app works the same way. First you choose the kind of session. Then you choose a mode for how closely you direct the work.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Use this</th>
+<th>When you're trying to...</th>
+<th>Creates branch or worktree?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chat session</td>
+<td>Ask questions, brainstorm, summarize, orient yourself</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Project session</td>
+<td>Plan, inspect, edit, test, or create PR-ready work</td>
+<td>Usually yes, depending on session settings</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="chat-sessions">Chat Sessions<a class="heading-link" href="#chat-sessions" aria-label="Link to Chat Sessions">#</a></h3>
+<blockquote>
+<p>A chat is like asking a musician a quick question.</p>
+</blockquote>
+<p>Chat sessions help you learn and brainstorm without starting a branch. They are useful for general questions before you choose a repository. Try it:</p>
+<ul>
+<li>
+<p>Select <strong>+</strong> next to <strong>Sessions</strong> (callout 1), then select <strong>Chat</strong> (callout 2).
+<img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-quick-chat.webp" alt="Sessions menu with callouts for + and Chat"></p>
+</li>
+<li>
+<p>Confirm that the project picker below the prompt box shows <strong>Chat</strong>.</p>
+</li>
+<li>
+<p>Submit the prompt below:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">In the GitHub Copilot app, explain when I should use a chat and when I should use a project session. Do not create or change files.
+</code></pre>
+</li>
+</ul>
+<p><strong>Expected Output:</strong> The app should explain that chats are useful for general questions and that project sessions provide repository context for code work. It should not change any files, and the app does not create a branch or worktree for a chat.</p>
+<h3 id="project-sessions">Project Sessions<a class="heading-link" href="#project-sessions" aria-label="Link to Project Sessions">#</a></h3>
+<p>Use a project session when the agent needs repository context, needs to change code, or must create an artifact such as a pull request. Most project sessions should use a <strong>New worktree</strong>. Separate worktrees let agents work at the same time without changing the same working copy. The Chapter 00 setup session is an intentional exception because you selected <strong>Current checkout</strong> for the one-time setup. The app remembers that choice for the next session you start with <strong>+</strong>, so you will switch back to <strong>New worktree</strong> in Chapter 02.</p>
+<p>Return to the project session you created earlier. It is listed under <code>copilot-app-for-beginners</code> in the sidebar. Submit this prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">I'm learning the copilot-app-for-beginners course. Give me a beginner-friendly tour of the samples/book-app-web sample before I begin the hands-on exercises. Explain what the app does, the technologies it uses, how its main files are organized, how data flows through it and what the tests cover. Refer to specific file paths and finish with a suggested reading order. Do not change any files.
+</code></pre>
+<p><strong>Expected Output:</strong> The app should describe the sample's purpose, technologies, main files, data flow, and tests. It should refer to paths under <code>samples/book-app-web</code> and leave the files unchanged.</p>
+<blockquote class="admonition note">
+<p><strong class="admonition-title">Note</strong>
+The hands-on exercises throughout the rest of this course focus on <code>samples/book-app-web</code>. This tour gives you a mental model of the sample before you begin working with it.</p>
+</blockquote>
+<h3 id="modes">Modes<a class="heading-link" href="#modes" aria-label="Link to Modes">#</a></h3>
+<blockquote>
+<ul>
+<li><strong>Interactive mode</strong> is like directing an instrument take with frequent check-ins and consistent interactions.</li>
+<li><strong>Plan mode</strong> is like charting the arrangement and approving it before the first take.</li>
+<li><strong>Autopilot</strong> is like giving a clearly defined task to a trusted system and letting it complete it with minimal intervention.</li>
+</ul>
+</blockquote>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/session-mode-decision-ladder.webp" alt="Session modes: Interactive, Plan, and Autopilot, with more autonomy from left to right. Pick the mode that fits the task."></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>How the app interprets it</th>
+<th>Use case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interactive</td>
+<td>"Step-by-step collaboration" <br> Copilot works with you step by step</td>
+<td>You'd like to be involved throughout the entire process</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td>"Plan first, execute when ready" <br> Copilot creates a plan before executing</td>
+<td>The initial approach and project details matter</td>
+</tr>
+<tr>
+<td>Autopilot</td>
+<td>"End-to-end execution without interruption" <br> Copilot works independently</td>
+<td>Tasks that are well defined and have clear outcomes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mode menu also has <strong>Tool permissions</strong>. This setting controls whether the agent asks you before it uses a tool, such as a terminal command. <strong>Always ask</strong> asks each time. <strong>Approve all</strong> runs tools without asking. <strong>Assisted</strong> asks only when a tool request fails an AI safety check. Check this setting so you know when to expect approval requests.</p>
+<h2 id="models-and-reasoning-effort">Models and Reasoning Effort<a class="heading-link" href="#models-and-reasoning-effort" aria-label="Link to Models and Reasoning Effort">#</a></h2>
+<p>The session mode controls how independently the agent works. The model and reasoning settings control how it processes your request.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Model</strong></td>
+<td>The AI model that handles your request. Models differ in capabilities, speed, and usage cost.</td>
+</tr>
+<tr>
+<td><strong>Reasoning effort</strong></td>
+<td>How much reasoning a supported model uses to work through a task. Higher effort can help with complex problems, but can take longer.</td>
+</tr>
+<tr>
+<td><strong>Context window</strong></td>
+<td>How much text the model can hold at once, including the conversation and the files it reads. A larger window can help with long sessions or large codebases, but can use more AI credits.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The model control is below the prompt box, next to the mode selector. It shows <strong>Copilot Fusion</strong> or a model name. The available controls depend on your selection and app version. With an individual model, you can find <strong>Model</strong>, <strong>Effort</strong>, and <strong>Context window</strong>. With <strong>Copilot Fusion</strong>, the menu shows an <strong>Effort level</strong> instead.</p>
+<p>For a repository tour or a short explanation, use <strong>Copilot Fusion</strong> at <strong>Standard</strong>, or keep your current model and its default reasoning effort. For a difficult bug or a change across several files, consider a higher Fusion effort level or a model suited to complex coding. Higher effort does not guarantee a correct answer.</p>
+<p>You do not need a specific model for this course. Available models, effort levels, and context window sizes vary. Some models may not offer an effort or context window setting.</p>
+<h3 id="copilot-fusion">Copilot Fusion<a class="heading-link" href="#copilot-fusion" aria-label="Link to Copilot Fusion">#</a></h3>
+<p><strong>Copilot Fusion</strong> appears in the model control, but it is not a single model. It selects models and a workflow for each request, then returns one response. It can use one model, ask a stronger model to improve a draft, or ask another model to review the result.</p>
+<p>Copilot Fusion is different from <strong>Autopilot</strong>. Fusion controls how models handle your request. Autopilot controls how independently the agent works.</p>
+<p>Open the model control to see the <strong>Copilot Fusion</strong> switch and its effort levels. Turn off the switch if you want to choose an individual model. The following image shows <strong>Standard</strong> selected.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-copilot-fusion-options.webp" alt="Copilot Fusion menu with Standard selected and High and Max effort levels available"></p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Effort level</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Standard</strong></td>
+<td>Everyday coding tasks. Prioritizes versatile models for efficient work. Start here for this course.</td>
+</tr>
+<tr>
+<td><strong>High</strong></td>
+<td>Challenging tasks that need more capable models and deeper reasoning.</td>
+</tr>
+<tr>
+<td><strong>Max</strong></td>
+<td>The most demanding tasks that need the most capable models and complex reasoning.</td>
+</tr>
+</tbody>
+</table></div>
+<p>These levels guide Copilot Fusion's model choices. They are not the reasoning settings of one fixed model. Higher levels can take longer and use more AI credits. They do not guarantee a correct result, so continue to review changes and run tests.</p>
+<p>Availability depends on your app version, plan, and organization policy. You can complete the course with <strong>Copilot Fusion</strong> or another available model.</p>
+<p>The menu's <strong>Learn more</strong> link opens the <a href="https://gh.io/github-copilot-fusion">Copilot Fusion documentation</a>. That page can show older menu labels. Follow the current app controls shown here.</p>
+<h3 id="try-the-controls">Try the Controls<a class="heading-link" href="#try-the-controls" aria-label="Link to Try the Controls">#</a></h3>
+<ol>
+<li>
+<p>Keep the project session open. Select <strong>Interactive</strong> mode below the prompt box.</p>
+</li>
+<li>
+<p>Open the model control. If <strong>Copilot Fusion</strong> is selected, keep <strong>Standard</strong>. Otherwise, use <strong>Model</strong> to select an available model.</p>
+</li>
+<li>
+<p>If <strong>Effort</strong> or a separate reasoning control is available, open it and review the levels. Keep the default for this simple question.</p>
+</li>
+<li>
+<p>Submit this prompt:</p>
+<pre><div class="code-toolbar"><span>text</span><button class="copy-button" type="button" aria-label="Copy text snippet">Copy</button></div><code class="language-text">In samples/book-app-web, explain how filterBooks searches book titles and authors. Does letter case affect the results? Refer to the relevant file. Do not change any files.
+</code></pre>
+</li>
+</ol>
+<p><strong>Expected Output:</strong> The Copilot app should explain that search matches titles and authors without depending on letter case. It should refer to <code>samples/book-app-web/src/App.tsx</code> and leave the files unchanged.</p>
+<p>You can change the model and reasoning effort during a session without changing its mode.</p>
+<h3 id="try-again-with-a-different-model">Try Again with a Different Model<a class="heading-link" href="#try-again-with-a-different-model" aria-label="Link to Try Again with a Different Model">#</a></h3>
+<p>If the agent's response doesn't work for you, you can retry it with a different model or reasoning effort without re-typing your prompt. Look for the <strong>Retry</strong> button that appears below a response in the conversation. Select it to retry with a different model, effort level, or context window. This is useful when the first attempt doesn't quite match your needs or when a higher reasoning effort might help with a tricky problem.</p>
+<h2 id="prompts-and-shortcuts">Prompts and Shortcuts<a class="heading-link" href="#prompts-and-shortcuts" aria-label="Link to Prompts and Shortcuts">#</a></h2>
+<p>You'll spend most of your time typing prompts in the composer box below the session. A few helpful shortcuts and features make prompt writing easier:</p>
+<ul>
+<li><strong>Prompt history</strong>: Press <strong>Ctrl+R</strong> (or <strong>Cmd+R</strong> on macOS) to see your recent prompts across all sessions. You can search through them and reuse a prompt by selecting it. This saves time when you run similar work regularly.</li>
+<li><strong>Attach context</strong>: Type <code>@</code> to attach files and folders, <code>#</code> to attach issues and pull requests, and <code>/</code> to run commands. Chapter 02 covers context in detail.</li>
+</ul>
+<h2 id="settings">Settings<a class="heading-link" href="#settings" aria-label="Link to Settings">#</a></h2>
+<p>Select the gear icon at the bottom of the sidebar to open <strong>Settings</strong>. You do not need to change anything now, but it helps to know where each option lives.</p>
+<p><img decoding="async" loading="lazy" src="media/01-tour-the-app/assets/app-settings.webp" alt="Settings dialog with an arrow that points to the gear icon at the bottom of the sidebar"></p>
+<details>
+<summary>Settings reference: What each area controls</summary>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What you can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General</td>
+<td>- Check for app updates <br> - View or change where repositories are stored <br> - Change the theme and other app preferences</td>
+</tr>
+<tr>
+<td>Accounts</td>
+<td>- View personal and enterprise account information <br> - Add another GitHub account</td>
+</tr>
+<tr>
+<td>Sessions</td>
+<td>- Manage sessions and chats <br> - Set the response style <br> - Set app-wide instructions <br> - Configure branch naming and session behavior</td>
+</tr>
+<tr>
+<td>Themes</td>
+<td>Select and customize the app theme</td>
+</tr>
+<tr>
+<td>Accessibility</td>
+<td>- Display zoom, keyboard shortcuts <br> - Notifications &amp; Announcements</td>
+</tr>
+<tr>
+<td>Voice dictation</td>
+<td>- Microphone settings <br> - Keyboard shortcut setup for activation <br> - Transcription models</td>
+</tr>
+<tr>
+<td>Customize</td>
+<td>Points you to the <strong>Customize</strong> view in the sidebar, where you manage MCP servers, plugins, skills, and canvases</td>
+</tr>
+<tr>
+<td>Model providers</td>
+<td>Configure custom models from other providers using your own API keys</td>
+</tr>
+<tr>
+<td>Experimental</td>
+<td>Try preview features that can change or be removed</td>
+</tr>
+<tr>
+<td>Repositories</td>
+<td>Per-repository settings, such as <strong>Show in sidebar</strong>, sandbox rules, and the default branch</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>Model providers</strong> setting connects the app to additional providers. It does not replace the model picker below the prompt box. You do not need to configure a provider for this exercise if a model is already available.</p>
+</details>
+<details>
+<summary>Optional: Voice dictation</summary>
+<p>Voice dictation turns speech into editable prompt text, which can save time and effort when creating prompts. It is enabled by default, but you can customize your microphone settings and transcription model.</p>
+<p>Go back to the GitHub Copilot app's <strong>Settings</strong> dialog. Select <strong>Voice dictation</strong> to set up your input device and customize the configuration if needed.</p>
+<blockquote>
+<p><strong>Note:</strong> Microphone permission is granted at the operating-system level. Follow your operating system prompts to allow the GitHub Copilot app to use the microphone.</p>
+</blockquote>
+<ol>
+<li>Under <strong>Microphone privacy</strong>, select <strong>Open preferences</strong> and ensure the GitHub Copilot app has the necessary permissions to use the microphone.</li>
+<li>Select <strong>Test mic</strong> to verify that it is working correctly.</li>
+<li>Note the keyboard shortcut for activating voice dictation.</li>
+<li>Exit the <strong>Settings</strong> dialog and return to the main app window.</li>
+<li>Start a new chat (select <strong>+</strong> next to <strong>Sessions</strong>, then <strong>Chat</strong>) and test voice dictation by using the keyboard shortcut.</li>
+</ol>
+</details>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="heading-link" href="#troubleshooting" aria-label="Link to Troubleshooting">#</a></h2>
+<p>If something does not work as expected, check the problems below. The <a href="reference-appendices-troubleshooting-reference.html">Troubleshooting Reference</a> lists problems and fixes for all chapters.</p>
+<details>
+<summary>First navigation problems</summary>
+<h3 id="i-cannot-find-a-setting-shown-in-the-chapter">I cannot find a setting shown in the chapter<a class="heading-link" href="#i-cannot-find-a-setting-shown-in-the-chapter" aria-label="Link to I cannot find a setting shown in the chapter">#</a></h3>
+<p>Settings can vary by app version, operating system, organization policy, and enabled features. Look for the closest matching category, then check the official docs if the screen still does not match.</p>
+<h3 id="voice-dictation-does-not-work">Voice dictation does not work<a class="heading-link" href="#voice-dictation-does-not-work" aria-label="Link to Voice dictation does not work">#</a></h3>
+<p>Check microphone permission, local transcription model download status, shortcut conflicts, and language support.</p>
+<h3 id="a-mode-or-model-option-is-missing">A mode or model option is missing<a class="heading-link" href="#a-mode-or-model-option-is-missing" aria-label="Link to A mode or model option is missing">#</a></h3>
+<p>Check your plan, organization policy, project settings, and app version.</p>
+</details>
+<hr>
+<h2 id="key-takeaways">Key Takeaways<a class="heading-link" href="#key-takeaways" aria-label="Link to Key Takeaways">#</a></h2>
+<ol>
+<li>Keep your editor for deep coding. Open the GitHub Copilot app when agent work needs a clearer place to run and review, and jump back to your editor any time.</li>
+<li>The app is organized around work surfaces: New for starting work, Pull requests and Issues for GitHub items, Dashboards for a board of your GitHub work, Automations for repeatable tasks, Customize for extending the app, and Sessions for projects and chats.</li>
+<li><strong>Chat sessions</strong> are for exploration. <strong>Project sessions</strong> are for focused repository work. <strong>Projects</strong> (public preview) coordinate work toward ongoing goals. <strong>Automations</strong> are for repeatable agent runs.</li>
+<li><strong>Interactive</strong>, <strong>Plan</strong>, and <strong>Autopilot</strong> change the level of autonomy.</li>
+<li>Choose the model and reasoning effort below the prompt box. Keep the defaults for simple tasks; consider higher effort for complex work.</li>
+</ol>
+<h2 id="whats-next">What's Next<a class="heading-link" href="#whats-next" aria-label="Link to What's Next">#</a></h2>
+<p>In the next chapter, you'll solve the "shared working copy" challenge from this chapter: isolated sessions with worktrees, plus focused context with <code>@</code>, <code>#</code>, and <code>/</code>.</p>
+<p><strong><a href="chapter-00.html">← Back to Chapter 00</a></strong> | <strong><a href="chapter-02.html">Continue to Chapter 02 →</a></strong></p>
+<hr>
+<h2 id="source-references">Source References<a class="heading-link" href="#source-references" aria-label="Link to Source References">#</a></h2>
+<ul>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/getting-started">Getting started with the GitHub Copilot app</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions">Working with agent sessions</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects">Working with projects</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions#choosing-a-model">Choosing a model and reasoning effort</a></li>
+<li><a href="https://github.com/github/app/blob/main/changelog.md">GitHub Copilot app changelog</a></li>
+<li><a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app/agent-sessions#using-voice-dictation">Voice dictation in the GitHub Copilot app</a></li>
+<li><a href="https://docs.github.com/en/copilot/reference/ai-models">AI models reference</a></li>
+<li><a href="https://gh.io/github-copilot-fusion">Copilot Fusion documentation</a></li>
+</ul>
+</article><section class="completion-panel"><h2>Ready for the next chapter?</h2><p>Keep the default model effort for simple questions; spend attention on scope and evidence rather than model selection.</p><button type="button" class="button primary" data-complete-chapter="01" aria-pressed="false">Mark chapter complete</button><p class="muted">A personal learning marker, not proof that tests or checks passed.</p></section><nav class="chapter-pagination" aria-label="Previous and next chapter"><a href="chapter-00.html"><small>Previous · 00</small>Setup</a><a href="chapter-02.html"><small>Next · 02</small>Sessions, Worktrees, and Context <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></nav></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#learning-objectives">Learning Objectives</a><a href="#prerequisites">Prerequisites</a><a href="#why-use-the-github-copilot-app">Why Use the GitHub Copilot app?</a><a href="#tour-the-app">Tour the App</a><a href="#chats-project-sessions-and-modes">Chats, Project Sessions, and Modes</a><a href="#models-and-reasoning-effort">Models and Reasoning Effort</a><a href="#prompts-and-shortcuts">Prompts and Shortcuts</a><a href="#settings">Settings</a><a href="#troubleshooting">Troubleshooting</a><a href="#key-takeaways">Key Takeaways</a><a href="#whats-next">What&#39;s Next</a><a href="#source-references">Source References</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

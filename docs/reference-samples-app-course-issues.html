@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Book App Web Course Issues · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>samples/app-course-issues.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/samples/app-course-issues.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div><article class="markdown-body"><h1 id="book-app-web-course-issues">Book App Web Course Issues<a class="heading-link" href="#book-app-web-course-issues" aria-label="Link to Book App Web Course Issues">#</a></h1>
+<p>Use these issue drafts for app sessions, branch practice, and guided fixes. The sample app is stable by default, so each bug scenario includes a small regression setup step. Add the regression on a training branch, then let Copilot diagnose and fix it.</p>
+<h2 id="issue-1-make-search-case-insensitive">Issue 1: Make search case-insensitive<a class="heading-link" href="#issue-1-make-search-case-insensitive" aria-label="Link to Issue 1: Make search case-insensitive">#</a></h2>
+<p>Labels: <code>bug</code>, <code>good first issue</code>, <code>book-app-web</code></p>
+<p>The book search should match titles and authors regardless of letter case.</p>
+<h3 id="training-branch-setup">Training branch setup<a class="heading-link" href="#training-branch-setup" aria-label="Link to Training branch setup">#</a></h3>
+<p>Create a branch named <code>practice-search-case-bug</code>, then introduce the regression in <code>samples/book-app-web/src/App.tsx</code>:</p>
+<pre><div class="code-toolbar"><span>diff</span><button class="copy-button" type="button" aria-label="Copy diff snippet">Copy</button></div><code class="language-diff">- const normalizedSearchTerm = filters.searchTerm.trim().toLowerCase();
++ const normalizedSearchTerm = filters.searchTerm.trim();
+
+  return bookList.filter((book) =&gt; {
+    const matchesSearch =
+      normalizedSearchTerm.length === 0 ||
+-     book.title.toLowerCase().includes(normalizedSearchTerm) ||
+-     book.author.toLowerCase().includes(normalizedSearchTerm);
++     book.title.includes(normalizedSearchTerm) ||
++     book.author.includes(normalizedSearchTerm);
+</code></pre>
+<h3 id="repro-steps">Repro steps<a class="heading-link" href="#repro-steps" aria-label="Link to Repro steps">#</a></h3>
+<ol>
+<li>Open <code>samples/book-app-web</code>.</li>
+<li>Run <code>npm run dev</code>.</li>
+<li>Search for <code>hobbit</code>.</li>
+</ol>
+<h3 id="expected-result">Expected result<a class="heading-link" href="#expected-result" aria-label="Link to Expected result">#</a></h3>
+<p><code>The Hobbit</code> appears in the results.</p>
+<h3 id="learner-goal">Learner goal<a class="heading-link" href="#learner-goal" aria-label="Link to Learner goal">#</a></h3>
+<p>Ask Copilot to find the search logic, write or update a test, and make the smallest safe fix.</p>
+<h2 id="issue-2-keep-unread-stats-correct-when-filters-are-active">Issue 2: Keep unread stats correct when filters are active<a class="heading-link" href="#issue-2-keep-unread-stats-correct-when-filters-are-active" aria-label="Link to Issue 2: Keep unread stats correct when filters are active">#</a></h2>
+<p>Labels: <code>bug</code>, <code>tests</code>, <code>book-app-web</code></p>
+<p>Stats should describe the books currently shown after filters are applied.</p>
+<h3 id="training-branch-setup-1">Training branch setup<a class="heading-link" href="#training-branch-setup-1" aria-label="Link to Training branch setup">#</a></h3>
+<p>Create a branch named <code>practice-unread-count-bug</code>, then introduce the regression in <code>samples/book-app-web/src/App.tsx</code>:</p>
+<pre><div class="code-toolbar"><span>diff</span><button class="copy-button" type="button" aria-label="Copy diff snippet">Copy</button></div><code class="language-diff">- &lt;ReadingStats books={filteredBooks} /&gt;
++ &lt;ReadingStats books={books} /&gt;
+</code></pre>
+<p>This makes the stats ignore active filters.</p>
+<h3 id="repro-steps-1">Repro steps<a class="heading-link" href="#repro-steps-1" aria-label="Link to Repro steps">#</a></h3>
+<ol>
+<li>Filter status to <code>Unread</code>.</li>
+<li>Compare the book cards with the stats row.</li>
+</ol>
+<h3 id="expected-result-1">Expected result<a class="heading-link" href="#expected-result-1" aria-label="Link to Expected result">#</a></h3>
+<p>The unread count matches the visible unread cards.</p>
+<h3 id="learner-goal-1">Learner goal<a class="heading-link" href="#learner-goal-1" aria-label="Link to Learner goal">#</a></h3>
+<p>Practice asking Copilot to trace props from <code>App.tsx</code> to <code>ReadingStats.tsx</code>.</p>
+<h2 id="issue-3-improve-the-empty-state-copy">Issue 3: Improve the empty state copy<a class="heading-link" href="#issue-3-improve-the-empty-state-copy" aria-label="Link to Issue 3: Improve the empty state copy">#</a></h2>
+<p>Labels: <code>accessibility</code>, <code>copy</code>, <code>book-app-web</code></p>
+<p>The empty state should be clear for beginners and screen reader users.</p>
+<h3 id="training-branch-setup-2">Training branch setup<a class="heading-link" href="#training-branch-setup-2" aria-label="Link to Training branch setup">#</a></h3>
+<p>Create a branch named <code>practice-empty-state-copy</code>, then make the empty state less helpful in <code>samples/book-app-web/src/App.tsx</code>:</p>
+<pre><div class="code-toolbar"><span>diff</span><button class="copy-button" type="button" aria-label="Copy diff snippet">Copy</button></div><code class="language-diff">- &lt;h2&gt;No matching books found&lt;/h2&gt;
+- &lt;p&gt;Try a different search term, genre, or reading status.&lt;/p&gt;
++ &lt;h2&gt;No results&lt;/h2&gt;
++ &lt;p&gt;Try again.&lt;/p&gt;
+</code></pre>
+<h3 id="repro-steps-2">Repro steps<a class="heading-link" href="#repro-steps-2" aria-label="Link to Repro steps">#</a></h3>
+<ol>
+<li>Search for text that matches no books.</li>
+<li>Review the empty state.</li>
+</ol>
+<h3 id="expected-result-2">Expected result<a class="heading-link" href="#expected-result-2" aria-label="Link to Expected result">#</a></h3>
+<p>The message explains that no matching books were found and suggests changing filters.</p>
+<h3 id="learner-goal-2">Learner goal<a class="heading-link" href="#learner-goal-2" aria-label="Link to Learner goal">#</a></h3>
+<p>Use a PR conversation comment to request clearer copy, then ask Copilot to address the comment.</p>
+<h2 id="issue-4-polish-book-card-spacing-and-responsive-layout">Issue 4: Polish book card spacing and responsive layout<a class="heading-link" href="#issue-4-polish-book-card-spacing-and-responsive-layout" aria-label="Link to Issue 4: Polish book card spacing and responsive layout">#</a></h2>
+<p>Labels: <code>ui</code>, <code>responsive</code>, <code>book-app-web</code></p>
+<p>Book cards should have clear hierarchy, comfortable spacing, and a useful mobile layout.</p>
+<h3 id="training-branch-setup-3">Training branch setup<a class="heading-link" href="#training-branch-setup-3" aria-label="Link to Training branch setup">#</a></h3>
+<p>Create a branch named <code>practice-card-polish</code>, then use the default app as the baseline. This is a visual improvement scenario, not a failing-test bug. The setup script may add a harmless README note so the branch can be opened as a training PR.</p>
+<h3 id="repro-steps-3">Repro steps<a class="heading-link" href="#repro-steps-3" aria-label="Link to Repro steps">#</a></h3>
+<ol>
+<li>Open the app in the browser.</li>
+<li>Resize the viewport below 560px.</li>
+<li>Inspect the card spacing and status labels.</li>
+</ol>
+<h3 id="expected-result-3">Expected result<a class="heading-link" href="#expected-result-3" aria-label="Link to Expected result">#</a></h3>
+<p>Cards stay readable and controls remain easy to use.</p>
+<h3 id="learner-goal-3">Learner goal<a class="heading-link" href="#learner-goal-3" aria-label="Link to Learner goal">#</a></h3>
+<p>Use browser validation or a Pick and Polish exercise to compare visual changes before accepting them.</p>
+<h2 id="issue-5-simulate-a-failing-stats-test-for-ci-practice">Issue 5: Simulate a failing stats test for CI practice<a class="heading-link" href="#issue-5-simulate-a-failing-stats-test-for-ci-practice" aria-label="Link to Issue 5: Simulate a failing stats test for CI practice">#</a></h2>
+<p>Labels: <code>ci</code>, <code>tests</code>, <code>book-app-web</code></p>
+<p>The default app should pass tests. For this scenario, create a training branch that changes favorite counting incorrectly, then let CI fail on the stats test.</p>
+<h3 id="suggested-intentional-regression">Suggested intentional regression<a class="heading-link" href="#suggested-intentional-regression" aria-label="Link to Suggested intentional regression">#</a></h3>
+<p>Change the favorite count to count only read favorites. That should make the seeded <code>stats.test.tsx</code> expectation fail because unread favorites are valid favorites too.</p>
+<p>Apply this change in <code>samples/book-app-web/src/components/ReadingStats.tsx</code>:</p>
+<pre><div class="code-toolbar"><span>diff</span><button class="copy-button" type="button" aria-label="Copy diff snippet">Copy</button></div><code class="language-diff">- const favoriteCount = books.filter((book) =&gt; book.isFavorite).length;
++ const favoriteCount = books.filter((book) =&gt; book.isFavorite &amp;&amp; book.isRead).length;
+</code></pre>
+<h3 id="learner-goal-4">Learner goal<a class="heading-link" href="#learner-goal-4" aria-label="Link to Learner goal">#</a></h3>
+<p>Practice using Copilot to inspect a failing check, explain the regression, and restore the correct favorite count.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#issue-1-make-search-case-insensitive">Issue 1: Make search case-insensitive</a><a href="#issue-2-keep-unread-stats-correct-when-filters-are-active">Issue 2: Keep unread stats correct when filters are active</a><a href="#issue-3-improve-the-empty-state-copy">Issue 3: Improve the empty state copy</a><a href="#issue-4-polish-book-card-spacing-and-responsive-layout">Issue 4: Polish book card spacing and responsive layout</a><a href="#issue-5-simulate-a-failing-stats-test-for-ci-practice">Issue 5: Simulate a failing stats test for CI practice</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

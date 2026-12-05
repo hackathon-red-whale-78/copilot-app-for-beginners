@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" data-color-mode="dark" data-dark-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An interactive, evidence-first workshop guide to the GitHub Copilot app."><title>Training GitHub Scenarios · Copilot app workshop</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script></head>
+<body data-page="reference">
+<!-- THESIS: An evidence-first workshop inside familiar repository chrome, not a marketing landing page.
+OWN-WORLD: GitHub Primer dark neutrals, blue links, green actions, system type, bordered rows and UnderlineNav.
+STORY: Find the next lesson, practice on a fork, inspect evidence, then repeat safely.
+FIRST VIEWPORT: Repository header, workshop tabs, chapter tree, readable lesson or learning-path table, progress rail.
+FORM: User-pinned github.com repository/documentation composition; full reader and instructor stepper. -->
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="global-header"><a href="index.html" class="brand"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg><strong>Copilot app</strong><span class="header-separator">/</span><span>Workshop</span></a><div class="header-actions"><button class="search-trigger" data-open-search type="button" aria-label="Search this guide"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6.5 1a5.5 5.5 0 1 0 3.36 9.86l3.61 3.61 1.06-1.06-3.61-3.61A5.5 5.5 0 0 0 6.5 1Zm0 1.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg><span>Search this guide</span><kbd>/</kbd></button><a class="repo-link" href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg><span>View repository</span></a></div></header>
+<div class="repo-header"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">copilot-app-for-beginners</a><span class="label">Learning guide</span><span class="repo-caption">Human judgment stays in the loop.</span></div>
+<nav class="tabs" aria-label="Guide views"><a href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Overview</a><a href="chapter-00.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m5.28 3.22-4.5 4.5a.75.75 0 0 0 0 1.06l4.5 4.5 1.06-1.06L2.37 8.25l3.97-3.97Zm5.44 0-1.06 1.06 3.97 3.97-3.97 3.97 1.06 1.06 4.5-4.5a.75.75 0 0 0 0-1.06Z"/></svg>Chapters <span class="counter">8</span></a><a href="resources.html" aria-current="page"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Resources</a><a href="instructor.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 2.75a.75.75 0 0 1 1.14-.64l9 5.25a.75.75 0 0 1 0 1.28l-9 5.25A.75.75 0 0 1 3 13.25Z"/></svg>Instructor</a></nav>
+<div class="layout"><aside class="sidebar"><details class="mobile-nav" open><summary>Workshop navigation</summary><div class="sidebar-inner"><a class="sidebar-overview" href="index.html"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>Workshop overview</a><h2 class="sidebar-heading">Learning path</h2><nav aria-label="Chapters"><a class="chapter-nav" href="chapter-00.html" ><span class="chapter-number" data-progress-icon="00">00</span><span>Setup</span></a><a class="chapter-nav" href="chapter-01.html" ><span class="chapter-number" data-progress-icon="01">01</span><span>Tour the App</span></a><a class="chapter-nav" href="chapter-02.html" ><span class="chapter-number" data-progress-icon="02">02</span><span>Sessions, Worktrees, and Context</span></a><a class="chapter-nav" href="chapter-03.html" ><span class="chapter-number" data-progress-icon="03">03</span><span>Development and GitHub Workflows</span></a><a class="chapter-nav" href="chapter-04.html" ><span class="chapter-number" data-progress-icon="04">04</span><span>Skills and Custom Agents</span></a><a class="chapter-nav" href="chapter-05.html" ><span class="chapter-number" data-progress-icon="05">05</span><span>MCP Servers and Plugins</span></a><a class="chapter-nav" href="chapter-06.html" ><span class="chapter-number" data-progress-icon="06">06</span><span>Canvases</span></a><a class="chapter-nav" href="chapter-07.html" ><span class="chapter-number" data-progress-icon="07">07</span><span>Automations</span></a></nav><div class="sidebar-progress"><div><strong>Your progress</strong><span data-progress-label>0 / 8</span></div><progress data-course-progress max="8" value="0" aria-label="Completed chapters"></progress><p>Saved only in this browser.</p></div><a class="sidebar-link" href="analysis.html">Workshop flow &amp; facilitation</a><a class="sidebar-link" href="reference-glossary.html">Glossary</a><a class="sidebar-link" href="reference-appendices-troubleshooting-reference.html">Troubleshooting</a><a class="sidebar-link" href="resources.html">All repository resources</a><button class="text-button" data-reset-progress type="button">Reset learning progress</button></div></details></aside>
+<main id="main" tabindex="-1"><div class="breadcrumb"><a href="resources.html">Resources</a><span>/</span><span>appendices/training-github-scenarios.md</span></div><div class="reference-source"><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/appendices/training-github-scenarios.md">View original on GitHub <svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m8.78 2.22-1.06 1.06 3.97 3.97H1v1.5h10.69l-3.97 3.97 1.06 1.06 5.25-5.25a.75.75 0 0 0 0-1.06Z"/></svg></a></div><article class="markdown-body"><h1 id="training-github-scenarios">Training GitHub Scenarios<a class="heading-link" href="#training-github-scenarios" aria-label="Link to Training GitHub Scenarios">#</a></h1>
+<p>Chapter 00 covers the normal fork, connect, and setup-script path. This appendix explains what <a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/scripts/setup-training-scenarios.js">the setup script</a> creates and gives manual fallback steps for learners who cannot run it.</p>
+<p>Use a fork or disposable training repository. Do not use a production repository.</p>
+<h2 id="what-youll-create">What you'll create<a class="heading-link" href="#what-youll-create" aria-label="Link to What you'll create">#</a></h2>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Course item</th>
+<th>Details</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nine labels and five issues</td>
+<td><a href="reference-samples-app-course-issues.html">Course issue drafts</a></td>
+<td>Chapters 02, 03</td>
+</tr>
+<tr>
+<td>Seven practice branches</td>
+<td><a href="#manual-fallback-create-practice-branches">Branch names and changes</a></td>
+<td>Chapters 02, 03</td>
+</tr>
+<tr>
+<td>Three pull requests: one with a conversation comment and one with an intentional failing check</td>
+<td><a href="#manual-fallback-create-pull-request-scenarios">Pull request setup</a> and <a href="#manual-fallback-create-a-failing-check-example">failing-check example</a></td>
+<td>Chapters 03, 07</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prerequisites">Prerequisites<a class="heading-link" href="#prerequisites" aria-label="Link to Prerequisites">#</a></h2>
+<ul>
+<li>A GitHub account with permission to create labels and issues, push branches, and open pull requests in the training repository</li>
+<li>A fork of this course repository, or another disposable training copy pushed to GitHub</li>
+<li>GitHub Issues enabled under the repository's <strong>Settings</strong> &gt; <strong>Features</strong> for the manual path. The script enables Issues if needed.</li>
+<li>GitHub Actions enabled for the repository. Open its <strong>Actions</strong> tab and enable workflows if GitHub shows a prompt. The script requires the <strong>Book app web</strong> workflow to be active.</li>
+<li>Git and Node.js LTS available in your terminal, with the cloned fork's root folder as the working directory</li>
+<li>A clean working tree with no uncommitted changes before running the script or creating a practice branch</li>
+<li>For the script path, GitHub CLI (<code>gh</code>) signed in to the account you used to create the fork. The manual steps use <a href="http://GitHub.com">GitHub.com</a> instead of <code>gh</code>.</li>
+</ul>
+<p>If you cannot create issues or pull requests, read the workflows and follow along with the screenshots instead.</p>
+<h2 id="recommended-path-fork-clone-run-the-setup-script">Recommended path: Fork, clone, run the setup script<a class="heading-link" href="#recommended-path-fork-clone-run-the-setup-script" aria-label="Link to Recommended path: Fork, clone, run the setup script">#</a></h2>
+<ol>
+<li>
+<p>Follow <a href="chapter-00.html#connect-to-your-repository">Chapter 00</a> to fork and connect the repository, open a <strong>Current checkout</strong> session, and check your tools and GitHub CLI sign-in in the <strong>Terminal</strong> tab.</p>
+</li>
+<li>
+<p>From the root folder of your cloned fork, preview what the setup script will do:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">node .github/scripts/setup-training-scenarios.js --dry-run
+</code></pre>
+</li>
+<li>
+<p>Confirm that the <code>Repository:</code> line shows your fork, then run the setup:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">node .github/scripts/setup-training-scenarios.js --yes
+</code></pre>
+</li>
+<li>
+<p>Complete the <a href="#quick-readiness-check">readiness check</a> below.</p>
+</li>
+</ol>
+<p>The script targets the repository configured as the local <code>origin</code> remote. It stops before making changes to the upstream course repository or a repository owned by someone other than the signed-in user. For an authorized organization fork, add <code>--allow-shared-repository</code> with <code>--yes</code> only after confirming the target.</p>
+<h2 id="what-the-setup-script-creates">What the setup script creates<a class="heading-link" href="#what-the-setup-script-creates" aria-label="Link to What the setup script creates">#</a></h2>
+<p>On a fresh training fork, the script:</p>
+<ul>
+<li>Enables GitHub Issues if needed, then fetches and updates the local default branch.</li>
+<li>Creates the nine labels and five issues listed below. Each new issue is assigned to the GitHub user authenticated with <code>gh</code>.</li>
+<li>Creates and pushes seven practice branches from the remote default branch. Five change app behavior; two add README notes only.</li>
+<li>Opens three pull requests against the default branch. One intentionally fails the <strong>Book app web</strong> check.</li>
+<li>Adds one conversation comment to <strong>Improve empty-state copy</strong>. This is a comment in the PR conversation, not an inline review thread.</li>
+<li>Returns to the branch that was active when setup started.</li>
+</ul>
+<p>The script reuses existing issues by title, branches by name, pull requests by their source branch, and the matching conversation comment. It updates existing course label colors and descriptions. It does not reset changed practice branches, reopen closed issues or PRs, or restore a failing check that you already fixed.</p>
+<h2 id="manual-fallback-create-the-labels">Manual fallback: Create the labels<a class="heading-link" href="#manual-fallback-create-the-labels" aria-label="Link to Manual fallback: Create the labels">#</a></h2>
+<p>To reproduce the full course setup without the script, complete all the manual sections below. Work in your fork, not the upstream course repository.</p>
+<p>In your fork on <a href="http://GitHub.com">GitHub.com</a>, open <strong>Issues</strong> &gt; <strong>Labels</strong>. Create any missing labels with these names, colors, and descriptions. For existing labels, update their colors and descriptions to match:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Color</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>book-app-web</code></td>
+<td><code>#1f883d</code></td>
+<td>Course sample app scenario</td>
+</tr>
+<tr>
+<td><code>good first issue</code></td>
+<td><code>#7057ff</code></td>
+<td>Beginner-friendly course issue</td>
+</tr>
+<tr>
+<td><code>bug</code></td>
+<td><code>#d73a4a</code></td>
+<td>Intentional course bug scenario</td>
+</tr>
+<tr>
+<td><code>tests</code></td>
+<td><code>#0052cc</code></td>
+<td>Testing or CI scenario</td>
+</tr>
+<tr>
+<td><code>accessibility</code></td>
+<td><code>#0e8a16</code></td>
+<td>Accessibility-focused scenario</td>
+</tr>
+<tr>
+<td><code>copy</code></td>
+<td><code>#5319e7</code></td>
+<td>Content or copy scenario</td>
+</tr>
+<tr>
+<td><code>ui</code></td>
+<td><code>#c2e0c6</code></td>
+<td>User interface scenario</td>
+</tr>
+<tr>
+<td><code>responsive</code></td>
+<td><code>#bfd4f2</code></td>
+<td>Responsive layout scenario</td>
+</tr>
+<tr>
+<td><code>ci</code></td>
+<td><code>#fbca04</code></td>
+<td>Continuous integration scenario</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="manual-fallback-create-the-seeded-issues">Manual fallback: Create the seeded issues<a class="heading-link" href="#manual-fallback-create-the-seeded-issues" aria-label="Link to Manual fallback: Create the seeded issues">#</a></h2>
+<p>Create these five issues in your fork. Use each linked draft's problem description, reproduction steps, expected result, and learner goal. Include its training branch name from the branch table below. Keep the training code changes in the branch, not in the default app.</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Issue title and draft</th>
+<th>Labels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="reference-samples-app-course-issues.html#issue-1-make-search-case-insensitive">Make search case-insensitive</a></td>
+<td><code>bug</code>, <code>good first issue</code>, <code>book-app-web</code></td>
+</tr>
+<tr>
+<td><a href="reference-samples-app-course-issues.html#issue-2-keep-unread-stats-correct-when-filters-are-active">Keep unread stats correct when filters are active</a></td>
+<td><code>bug</code>, <code>tests</code>, <code>book-app-web</code></td>
+</tr>
+<tr>
+<td><a href="reference-samples-app-course-issues.html#issue-3-improve-the-empty-state-copy">Improve the empty state copy</a></td>
+<td><code>accessibility</code>, <code>copy</code>, <code>book-app-web</code></td>
+</tr>
+<tr>
+<td><a href="reference-samples-app-course-issues.html#issue-4-polish-book-card-spacing-and-responsive-layout">Polish book card spacing and responsive layout</a></td>
+<td><code>ui</code>, <code>responsive</code>, <code>book-app-web</code></td>
+</tr>
+<tr>
+<td><a href="reference-samples-app-course-issues.html#issue-5-simulate-a-failing-stats-test-for-ci-practice">Simulate a failing stats test for CI practice</a></td>
+<td><code>ci</code>, <code>tests</code>, <code>book-app-web</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Assign each issue to yourself so it appears on the <strong>Assigned to me</strong> tab of the <strong>Issues</strong> view. Issue and PR numbers can vary. Match items by title rather than by a fixed number.</p>
+<h2 id="manual-fallback-create-practice-branches">Manual fallback: Create practice branches<a class="heading-link" href="#manual-fallback-create-practice-branches" aria-label="Link to Manual fallback: Create practice branches">#</a></h2>
+<p>Create all seven branches below. Start each new branch from the same unchanged default branch, not from another practice branch.</p>
+<p>The commands below assume the default branch is <code>main</code>. If your fork uses a different name, substitute that name. Before starting, run these commands from the repository root:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git status
+git remote -v
+</code></pre>
+<p>Confirm that there are no uncommitted changes and that <code>origin</code> points to your fork. Then update the default branch:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git fetch origin main
+git switch main
+git pull --ff-only origin main
+</code></pre>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>Branch</th>
+<th>Change to make</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>practice-search-case-bug</code></td>
+<td>Apply the case-sensitive search change in <a href="reference-samples-app-course-issues.html#issue-1-make-search-case-insensitive">Issue 1</a>.</td>
+</tr>
+<tr>
+<td><code>practice-unread-count-bug</code></td>
+<td>Pass all books instead of filtered books to <code>ReadingStats</code>, as shown in <a href="reference-samples-app-course-issues.html#issue-2-keep-unread-stats-correct-when-filters-are-active">Issue 2</a>.</td>
+</tr>
+<tr>
+<td><code>practice-empty-state-copy</code></td>
+<td>Use <strong>No results</strong> and <strong>Try again.</strong>, as shown in <a href="reference-samples-app-course-issues.html#issue-3-improve-the-empty-state-copy">Issue 3</a>.</td>
+</tr>
+<tr>
+<td><code>practice-card-polish</code></td>
+<td>Add the <strong>Visual polish practice</strong> README note below. Do not change the app behavior.</td>
+</tr>
+<tr>
+<td><code>practice-failing-stats-check</code></td>
+<td>Count only read favorites, as shown in <a href="reference-samples-app-course-issues.html#issue-5-simulate-a-failing-stats-test-for-ci-practice">Issue 5</a>.</td>
+</tr>
+<tr>
+<td><code>fix-empty-state-copy</code></td>
+<td>Use the empty-state JSX below. This is separate from <code>practice-empty-state-copy</code>.</td>
+</tr>
+<tr>
+<td><code>feature-reading-dashboard</code></td>
+<td>Add the <strong>Training scenario note</strong> below. Do not add a dashboard feature.</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, create the first branch from <code>origin/main</code>:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git switch -c practice-search-case-bug origin/main
+</code></pre>
+<p>Apply only that branch's change from the table. Commit and push it, then return to <code>main</code>:</p>
+<pre><div class="code-toolbar"><span>bash</span><button class="copy-button" type="button" aria-label="Copy bash snippet">Copy</button></div><code class="language-bash">git add samples/book-app-web
+git commit -m "Seed search case practice bug"
+git push -u origin practice-search-case-bug
+git switch main
+</code></pre>
+<p>Repeat this pattern for the other six branches, replacing the branch name and commit message. Always create the next branch from <code>origin/main</code>. If a branch already exists, inspect and reuse it rather than overwriting it.</p>
+<p>For <code>fix-empty-state-copy</code>, replace the empty-state heading and paragraph in <code>samples/book-app-web/src/App.tsx</code> with:</p>
+<pre><div class="code-toolbar"><span>tsx</span><button class="copy-button" type="button" aria-label="Copy tsx snippet">Copy</button></div><code class="language-tsx">&lt;h2&gt;No books found&lt;/h2&gt;
+&lt;p&gt;Adjust your filters and try again.&lt;/p&gt;
+</code></pre>
+<p>For <code>practice-card-polish</code>, append this text to <code>samples/book-app-web/README.md</code>:</p>
+<pre><div class="code-toolbar"><span>markdown</span><button class="copy-button" type="button" aria-label="Copy markdown snippet">Copy</button></div><code class="language-markdown">## Visual polish practice
+
+Use this branch to practice planning responsive card improvements before changing UI code.
+</code></pre>
+<p>For <code>feature-reading-dashboard</code>, append this text to <code>samples/book-app-web/README.md</code>:</p>
+<pre><div class="code-toolbar"><span>markdown</span><button class="copy-button" type="button" aria-label="Copy markdown snippet">Copy</button></div><code class="language-markdown">## Training scenario note
+
+This branch is used for the Agent Merge readiness discussion in the course. It keeps the app behavior stable while giving learners a safe pull request to inspect.
+</code></pre>
+<h2 id="manual-fallback-create-pull-request-scenarios">Manual fallback: Create pull request scenarios<a class="heading-link" href="#manual-fallback-create-pull-request-scenarios" aria-label="Link to Manual fallback: Create pull request scenarios">#</a></h2>
+<p>On <a href="http://GitHub.com">GitHub.com</a>, open three pull requests using the branches you already pushed. Set the base branch to <code>main</code>, or your fork's default branch. Use these exact titles and the linked scenario summaries:</p>
+<div aria-label="Scrollable table" role="region" tabindex="0" class="table-scroll"><table>
+<thead>
+<tr>
+<th>PR title</th>
+<th>Source branch</th>
+<th>Scenario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Improve empty-state copy</td>
+<td><code>fix-empty-state-copy</code></td>
+<td><a href="reference-samples-app-course-pr-scenarios.html#pr-scenario-1-review-comment-asks-for-clearer-empty-state-copy">PR scenario 1</a></td>
+</tr>
+<tr>
+<td>Failing stats check practice</td>
+<td><code>practice-failing-stats-check</code></td>
+<td><a href="reference-samples-app-course-pr-scenarios.html#pr-scenario-2-failing-ci-points-to-the-stats-test">PR scenario 2</a></td>
+</tr>
+<tr>
+<td>Reading dashboard merge-readiness practice</td>
+<td><code>feature-reading-dashboard</code></td>
+<td><a href="reference-samples-app-course-pr-scenarios.html#pr-scenario-3-agent-merge-waits-on-checks-and-review-state">PR scenario 3</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>On <strong>Improve empty-state copy</strong>, add this comment in the PR's <strong>Conversation</strong> tab:</p>
+<blockquote>
+<p>The copy is better, but can we make it more helpful for a first-time learner? Please mention that they can change the search term, genre, or reading status.</p>
+</blockquote>
+<p>This matches the script's conversation comment. Do not create an inline review thread for this setup. Leave all three PRs open for the course exercises.</p>
+<h2 id="manual-fallback-create-a-failing-check-example">Manual fallback: Create a failing check example<a class="heading-link" href="#manual-fallback-create-a-failing-check-example" aria-label="Link to Manual fallback: Create a failing check example">#</a></h2>
+<p>The repository includes the <a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/.github/workflows/book-app-web.yml">Book app web workflow</a>. It uses Node.js 24, installs dependencies with <code>npm ci</code>, runs <code>npm test -- --run</code>, and builds <code>samples/book-app-web</code> with <code>npm run build</code>.</p>
+<p>The <strong>Failing stats check practice</strong> PR created above is the failing-check example. Do not create a second branch or PR for it.</p>
+<ol>
+<li>Open that PR and wait for the <strong>Book app web</strong> check to finish.</li>
+<li>Confirm that it fails in <code>src/tests/stats.test.tsx</code> because the favorite count excludes unread favorites.</li>
+<li>Leave the intentional failure in place for Chapter 03. Do not weaken the test or fix the branch during setup.</li>
+</ol>
+<p>On a fresh training fork, the other two seeded PRs should pass. If no check starts, confirm that workflows are enabled in the fork's <strong>Actions</strong> tab.</p>
+<h2 id="keep-the-training-repo-safe">Keep the training repo safe<a class="heading-link" href="#keep-the-training-repo-safe" aria-label="Link to Keep the training repo safe">#</a></h2>
+<ul>
+<li>Use a fork or disposable training repository.</li>
+<li>Keep one regression per branch.</li>
+<li>Do not merge intentional regression branches into the default branch.</li>
+<li>Do not add secrets, production data, or private customer data.</li>
+<li>Delete training branches after the course if you no longer need them.</li>
+</ul>
+<h2 id="quick-readiness-check">Quick readiness check<a class="heading-link" href="#quick-readiness-check" aria-label="Link to Quick readiness check">#</a></h2>
+<p>Before starting Chapter 02 on a fresh training fork, confirm:</p>
+<ul>
+<li>[ ] All nine course labels exist.</li>
+<li>[ ] All five issues exist, have the listed labels, and are assigned to you.</li>
+<li>[ ] All seven practice branches are pushed to your fork.</li>
+<li>[ ] All three PRs are open against the default branch.</li>
+<li>[ ] <strong>Improve empty-state copy</strong> has the conversation comment shown above.</li>
+<li>[ ] <strong>Failing stats check practice</strong> has the expected failing <strong>Book app web</strong> check, and the other two PRs pass.</li>
+<li>[ ] You can see your fork's issues and PRs in the <strong>Issues</strong> and <strong>Pull requests</strong> views of the GitHub Copilot app.</li>
+</ul>
+<p>If you already completed an exercise, its PR state or check result may have changed. Rerunning the script does not undo that work.</p>
+</article></main><aside class="toc"><nav aria-label="On this page"><h2>On this page</h2><a href="#what-youll-create">What you&#39;ll create</a><a href="#prerequisites">Prerequisites</a><a href="#recommended-path-fork-clone-run-the-setup-script">Recommended path: Fork, clone, run the setup script</a><a href="#what-the-setup-script-creates">What the setup script creates</a><a href="#manual-fallback-create-the-labels">Manual fallback: Create the labels</a><a href="#manual-fallback-create-the-seeded-issues">Manual fallback: Create the seeded issues</a><a href="#manual-fallback-create-practice-branches">Manual fallback: Create practice branches</a><a href="#manual-fallback-create-pull-request-scenarios">Manual fallback: Create pull request scenarios</a><a href="#manual-fallback-create-a-failing-check-example">Manual fallback: Create a failing check example</a><a href="#keep-the-training-repo-safe">Keep the training repo safe</a><a href="#quick-readiness-check">Quick readiness check</a></nav></aside></div>
+<footer class="site-footer"><span><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1H6.5c.97 0 1.87.46 2.5 1.1C9.63 1.46 10.53 1 11.5 1h3.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H11.5a2.5 2.5 0 0 0-2.5 0 2.5 2.5 0 0 0-2.5 0H.75a.75.75 0 0 1-.75-.75Zm1.5.75v11h5c.62 0 1.21.14 1.75.4V4A1.75 1.75 0 0 0 6.5 2.5Zm9.99 0A1.75 1.75 0 0 0 9.75 4v9.9a4 4 0 0 1 1.75-.4h3v-11Z"/></svg>GitHub Copilot app for Beginners</span><a href="reference-support.html">Support</a><a href="reference-security.html">Security</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners/blob/main/LICENSE">MIT license</a><a href="https://github.com/hackathon-red-whale-78/copilot-app-for-beginners">Source repository</a><span class="footer-note">A course guide, not the GitHub product.</span></footer>
+<dialog class="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Search the workshop</h2><button type="button" data-close-dialog aria-label="Close search">Close <kbd>Esc</kbd></button></div><label class="sr-only" for="guide-search">Search chapters and references</label><input id="guide-search" type="search" placeholder="Try worktrees, Clear filters, or failing checks" autocomplete="off"><p id="search-status" role="status">Search all chapters and repository references.</p><div id="search-results"></div></dialog>
+<dialog class="image-dialog" aria-labelledby="image-caption"><button data-close-dialog type="button">Close <kbd>Esc</kbd></button><img alt=""><p id="image-caption"></p></dialog>
+<dialog class="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Reset learning progress?</h2><p>This clears completed chapters and exercise checkboxes in this browser. It does not change repository files or GitHub items.</p><div class="actions"><button data-confirm-reset class="button danger" type="button">Reset progress</button><button data-close-dialog class="button" type="button">Cancel</button></div></dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>
