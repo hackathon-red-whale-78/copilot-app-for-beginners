@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "copilot-workshop-guide",
+      "displayName": "Copilot Workshop Guide",
+      "description": "Primer-dark workshop control room: full instructor stepping, scoped local session launches, and durable evidence-backed progress.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "runId": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$" }
+        },
+        "additionalProperties": false
+      },
+      "actions": [
+        {
+          "name": "snapshot",
+          "description": "Read curriculum, selected step, session requests, and evidence; includes the local preview URL via open_canvas.",
+          "inputSchema": { "type": "object", "additionalProperties": false }
+        },
+        {
+          "name": "navigate",
+          "description": "Select one canonical instructor section.",
+          "inputSchema": {
+            "type": "object",
+            "properties": { "section": { "type": "integer", "minimum": 0 } },
+            "required": ["section"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "request_session",
+          "description": "Queue a bounded local lab launch or continuation through the coordinating agent; not proof of session creation.",
+          "inputSchema": {
+            "type": "object",
+            "properties": { "labId": { "type": "string", "minLength": 1 } },
+            "required": ["labId"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "record_session",
+          "description": "Record an app-confirmed session for an outstanding launch request. Use IDs and app URLs returned by app tools.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "requestId": { "type": "string", "minLength": 1 },
+              "sessionId": { "type": "string", "minLength": 1 },
+              "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+              "appUrl": { "type": "string", "maxLength": 2048 },
+              "workspace": { "type": "string", "maxLength": 2048 }
+            },
+            "required": ["requestId", "sessionId", "name"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "record_evidence",
+          "description": "Attach observed lab evidence, not inferred success; every passing check requires a source citation. Human review remains separate.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "requestId": { "type": "string", "minLength": 1 },
+              "sessionId": { "type": "string", "minLength": 1 },
+              "checks": {
+                "type": "array",
+                "maxItems": 20,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "status": { "type": "string", "enum": ["passed", "failed", "blocked", "not-run"] },
+                    "detail": { "type": "string", "minLength": 1, "maxLength": 4000 },
+                    "source": { "type": "string", "minLength": 1, "maxLength": 2000 }
+                  },
+                  "required": ["id", "status", "detail", "source"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["requestId", "sessionId", "checks"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "record_blocker",
+          "description": "Record an explicit launch or exercise blocker without silently retrying or claiming completion.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "requestId": { "type": "string", "minLength": 1 },
+              "detail": { "type": "string", "minLength": 1, "maxLength": 4000 }
+            },
+            "required": ["requestId", "detail"],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ]
+}

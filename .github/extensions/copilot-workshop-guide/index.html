@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>Copilot Workshop Guide</title>
+  <link rel="stylesheet" href="canvas.css">
+  <script src="canvas.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#stage">Skip to workshop step</a>
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 1 2 6v12l10 5 10-5V6L12 1Zm0 2.2L19.8 7 12 10.9 4.2 7 12 3.2ZM4 8.9l7 3.5v8L4 17V8.9Zm9 11.5v-8l7-3.5V17l-7 3.4Z"/></svg>
+      <div><strong>Copilot Workshop Guide</strong><span>Control room / beginner workshop</span></div>
+    </div>
+    <div class="top-actions">
+      <span class="connection" id="connection" role="status">Connecting</span>
+      <button type="button" id="presenter" aria-pressed="false">Presenter view</button>
+      <a class="button" href="export" download>Export run</a>
+    </div>
+  </header>
+  <div id="error" role="alert" hidden></div>
+  <div id="announce" class="sr-only" role="status" aria-live="polite"></div>
+  <div class="loading" id="loading">Loading the canonical workshop and saved run…</div>
+  <div class="workspace" id="workspace" hidden>
+    <aside class="agenda" aria-label="Workshop agenda">
+      <div class="agenda-title"><strong>Workshop explorer</strong><span class="badge" id="section-count"></span></div>
+      <label class="search-label" for="search">Find course content</label>
+      <input type="search" id="search" placeholder="Search steps, prompts, labs…" autocomplete="off">
+      <nav id="chapters" aria-label="Chapters and instructor sections"></nav>
+      <p class="muted small">380–400 min of chapter estimates, before breaks and assignments. Arrow keys step through; typing is never intercepted.</p>
+      <a href="guide/analysis.html" target="_blank" rel="noreferrer">Workshop flow and safety analysis ↗</a>
+    </aside>
+    <main id="stage" tabindex="-1">
+      <div class="run-heading"><span class="eyebrow">LOCAL WORKSHOP · <span id="run-name"></span></span><span class="badge">Evidence, then review</span></div>
+      <div class="metrics" id="metrics" aria-label="Workshop progress"></div>
+      <div class="phase-map" id="phase-map" aria-label="Learning flow"></div>
+      <div class="step-heading">
+        <div><p class="eyebrow" id="chapter-label"></p><h1 id="step-title"></h1><p id="step-position" class="muted"></p></div>
+        <div class="step-controls"><button type="button" id="previous" aria-label="Previous instructor step">←</button><button type="button" id="next">Next step →</button></div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Workshop view">
+        <button type="button" role="tab" id="tab-instructor" aria-controls="content" aria-selected="true" tabindex="0" data-tab="instructor">Instructor</button>
+        <button type="button" role="tab" id="tab-labs" aria-controls="content" aria-selected="false" tabindex="-1" data-tab="labs">Local labs</button>
+        <button type="button" role="tab" id="tab-evidence" aria-controls="content" aria-selected="false" tabindex="-1" data-tab="evidence">Evidence ledger</button>
+      </div>
+      <section id="content" role="tabpanel" aria-labelledby="tab-instructor"></section>
+    </main>
+    <aside class="rail" aria-label="Instructor controls and session handoffs">
+      <section class="panel timer-panel" aria-labelledby="timer-heading">
+        <div class="panel-title"><h2 id="timer-heading">Session clock</h2><span class="badge">Facilitation only</span></div>
+        <output id="clock" aria-label="Workshop elapsed time">00:00</output>
+        <div class="button-row"><button type="button" id="clock-toggle">Start</button><button type="button" id="clock-reset">Reset</button></div>
+        <p class="muted small">Elapsed time is not task or validation evidence.</p>
+      </section>
+      <section class="panel" aria-labelledby="handoff-heading">
+        <div class="panel-title"><h2 id="handoff-heading">App sessions</h2><button type="button" id="inspect">Inspect</button></div>
+        <p class="muted small">Launches queue in chat. Sessions are linked only after app confirmation; inspection requests do not imply completion.</p>
+        <div id="sessions"></div>
+      </section>
+      <section class="panel" aria-labelledby="notes-heading">
+        <h2 id="notes-heading">Instructor notes</h2>
+        <label for="notes" class="muted small">Private notes for <span id="notes-chapter"></span>. Do not add credentials.</label>
+        <textarea id="notes" rows="5" maxlength="10000" placeholder="Questions, decisions, next handoff…"></textarea>
+        <details id="note-conflict" hidden><summary>Current saved note — reconcile before saving</summary><pre id="saved-note"></pre></details>
+        <div class="button-row"><button type="button" id="save-notes">Save notes</button><span id="notes-status" class="muted small" role="status"></span></div>
+      </section>
+      <section class="panel" aria-labelledby="activity-heading"><h2 id="activity-heading">Activity trail</h2><ol id="activity" class="activity"></ol></section>
+    </aside>
+  </div>
+  <dialog id="image-dialog" aria-labelledby="image-title">
+    <div class="dialog-heading"><h2 id="image-title">Course screenshot</h2><button type="button" id="close-image">Close</button></div>
+    <div id="image-content"></div>
+  </dialog>
+</body>
+</html>
