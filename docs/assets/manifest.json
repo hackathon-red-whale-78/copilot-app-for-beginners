@@ -144,6 +144,11 @@
       "source": ".github/copilot-instructions.md"
     },
     {
+      "path": "reference-github-extensions-copilot-workshop-guide-readme.html",
+      "title": "Copilot Workshop Guide",
+      "source": ".github/extensions/copilot-workshop-guide/README.md"
+    },
+    {
       "path": "reference-github-extensions-release-checklist-readme.html",
       "title": "Release Checklist Canvas Concept",
       "source": ".github/extensions/release-checklist/README.md"
@@ -157,6 +162,11 @@
       "path": "reference-github-skills-check-screenshots-content-skill.html",
       "title": "Check Screenshots Content",
       "source": ".github/skills/check-screenshots-content/SKILL.md"
+    },
+    {
+      "path": "reference-github-skills-copilot-workshop-guide-skill.html",
+      "title": "Copilot Workshop Guide",
+      "source": ".github/skills/copilot-workshop-guide/SKILL.md"
     },
     {
       "path": "reference-github-skills-create-svg-image-skill.html",
@@ -326,6 +336,19 @@
     ".github/aw/actions-lock.json",
     ".github/copilot-instructions.md",
     ".github/dependabot.yml",
+    ".github/extensions/copilot-workshop-guide/.source-write.lock",
+    ".github/extensions/copilot-workshop-guide/browser.config.mjs",
+    ".github/extensions/copilot-workshop-guide/browser.spec.mjs",
+    ".github/extensions/copilot-workshop-guide/canvas.css",
+    ".github/extensions/copilot-workshop-guide/canvas.js",
+    ".github/extensions/copilot-workshop-guide/curriculum.mjs",
+    ".github/extensions/copilot-workshop-guide/extension.json",
+    ".github/extensions/copilot-workshop-guide/extension.mjs",
+    ".github/extensions/copilot-workshop-guide/index.html",
+    ".github/extensions/copilot-workshop-guide/README.md",
+    ".github/extensions/copilot-workshop-guide/server.mjs",
+    ".github/extensions/copilot-workshop-guide/workshop.mjs",
+    ".github/extensions/copilot-workshop-guide/workshop.test.mjs",
     ".github/extensions/release-checklist/README.md",
     ".github/ISSUE_TEMPLATE/bug-report.yml",
     ".github/ISSUE_TEMPLATE/feature-request.yml",
@@ -333,6 +356,7 @@
     ".github/skills/book-app-reviewer/SKILL.md",
     ".github/skills/check-screenshots-content/sample_codes/list-app-screenshots.sh",
     ".github/skills/check-screenshots-content/SKILL.md",
+    ".github/skills/copilot-workshop-guide/SKILL.md",
     ".github/skills/create-svg-image/sample_codes/create-svg-badge.sh",
     ".github/skills/create-svg-image/SKILL.md",
     ".github/skills/github-copilot-app-automation/references/app-ui-map.md",
@@ -376,6 +400,7 @@
     ".github/workflows/traffic-updater.lock.yml",
     ".github/workflows/traffic-updater.md",
     ".gitignore",
+    ".impeccable/hook.cache.json",
     "00-setup/assets/app-add-project.webp",
     "00-setup/assets/app-current-checkout-workspace-selector.webp",
     "00-setup/assets/app-sign-in.webp",
