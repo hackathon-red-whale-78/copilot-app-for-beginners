@@ -38,6 +38,17 @@ async function accessibility(page) {
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBeTruthy();
 }
 
+test("the kickoff control downloads the published deck from the local canvas", async ({ page }) => {
+  await open(page);
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("link", { name: "Download kickoff PowerPoint" }).click(),
+  ]);
+  expect(download.suggestedFilename()).toBe("Copilot-App-Workshop-Kickoff.pptx");
+  const deck = await readFile(new URL("../../../docs/assets/Copilot-App-Workshop-Kickoff.pptx", import.meta.url));
+  expect((await readFile(await download.path())).equals(deck)).toBe(true);
+});
+
 test("full instructor flow is accessible on desktop, intermediate and narrow panels", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await open(page);

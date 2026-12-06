@@ -48,6 +48,7 @@ npm run test:browser
 - Full-text search, resource filtering, snippet copying, and screenshot enlargement.
 - Local chapter progress and task checkboxes; reset requires confirmation.
 - Instructor sections with chapter/section selectors, keyboard navigation, notes, and an elapsed timer.
+- A kickoff PowerPoint on the Overview and Instructor pages and in the Workshop Guide canvas. Download it, then open it in PowerPoint to present.
 - An analysis of the workshop flow, dependencies, training scenarios, optional paths, and evidence gates.
 
 Progress stays in the current browser. It does not synchronize, report grades, run

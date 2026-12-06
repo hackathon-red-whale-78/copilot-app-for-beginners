@@ -58,6 +58,14 @@ test("local page links, fragments, and images resolve at a project-site base pat
   assert.deepEqual(failures, []);
 });
 
+test("overview and instructor pages offer the same kickoff deck for download", async () => {
+  for (const file of ["index.html", "instructor.html"]) {
+    const document = await documentFor(file);
+    const deck = document.querySelector('a[download][href="assets/Copilot-App-Workshop-Kickoff.pptx"]');
+    assert.equal(deck?.textContent, "Download kickoff PowerPoint", file);
+  }
+});
+
 test("instructor sections retain prompts, images, and evidence boundaries", () => {
   assert.ok(slides.some((slide) => slide.html.includes("Generate plan") && slide.chapter === "06"));
   assert.ok(slides.some((slide) => slide.html.includes("npm test -- --run")));
